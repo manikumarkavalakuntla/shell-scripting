@@ -1,0 +1,357 @@
+Script started on 2025-12-03 19:12:41+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="133" LINES="33"]
+[?2004h]0;root@manu: ~/Linuxroot@manu:~/Linux# clear
+[?2004l[H[2J[3J[?2004h]0;root@manu: ~/Linuxroot@manu:~/Linux# ls -l
+[?2004ltotal 192
+-rw-r--r-- 1 root root 141986 Dec  3 18:36 Folder_structure.txt
+-rw-r--r-- 1 root root      0 Dec  3 19:12 file_management.txt
+-rw-r--r-- 1 root root  46146 Dec  3 19:03 user_management.txt
+[?2004h]0;root@manu: ~/Linuxroot@manu:~/Linux# cd /home
+[?2004l[?2004h]0;root@manu: /homeroot@manu:/home# ls -l
+[?2004ltotal 12
+drwxr-x--- 2      1007      1007 4096 Dec  3 18:40 [0m[01;34mBaludu[0m
+drwxr-x--- 2 baludu    baludu    4096 Dec  3 18:50 [01;34mbaludu[0m
+drwxr-x--- 6 kaval5095 kaval5095 4096 Aug 18 17:43 [01;34mkaval5095[0m
+[?2004h]0;root@manu: /homeroot@manu:/home# 
+[?2004l[?2004h]0;root@manu: /homeroot@manu:/home# cd /
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls  -l
+[?2004ltotal 2744
+drwxr-xr-x   2 root root    4096 Nov  4 17:38 [0m[01;34mLinux[0m
+lrwxrwxrwx   1 root root       7 Apr 22  2024 [01;36mbin[0m -> [01;34musr/bin[0m
+drwxr-xr-x   2 root root    4096 Feb 26  2024 [01;34mbin.usr-is-merged[0m
+drwxr-xr-x   2 root root    4096 Apr 22  2024 [01;34mboot[0m
+drwxr-xr-x  15 root root    3860 Dec  3 18:20 [01;34mdev[0m
+drwxr-xr-x  90 root root    4096 Dec  3 19:02 [01;34metc[0m
+drwxr-xr-x   5 root root    4096 Dec  3 18:55 [01;34mhome[0m
+-rwxrwxrwx   1 root root 2724480 Jun  9 18:32 [01;32minit[0m
+lrwxrwxrwx   1 root root       7 Apr 22  2024 [01;36mlib[0m -> [01;34musr/lib[0m
+drwxr-xr-x   2 root root    4096 Apr  8  2024 [01;34mlib.usr-is-merged[0m
+lrwxrwxrwx   1 root root       9 Apr 22  2024 [01;36mlib64[0m -> [01;34musr/lib64[0m
+drwx------   2 root root   16384 Aug 11 19:17 [01;34mlost+found[0m
+drwxr-xr-x   2 root root    4096 Aug  5 16:55 [01;34mmedia[0m
+drwxr-xr-x   5 root root    4096 Aug 11 19:17 [01;34mmnt[0m
+drwxr-xr-x   2 root root    4096 Aug  5 16:55 [01;34mopt[0m
+dr-xr-xr-x 252 root root       0 Dec  3 18:20 [01;34mproc[0m
+drwx------   5 root root    4096 Dec  3 19:01 [01;34mroot[0m
+drwxr-xr-x  20 root root     640 Dec  3 18:47 [01;34mrun[0m
+lrwxrwxrwx   1 root root       8 Apr 22  2024 [01;36msbin[0m -> [01;34musr/sbin[0m
+drwxr-xr-x   2 root root    4096 Mar 31  2024 [01;34msbin.usr-is-merged[0m
+drwxr-xr-x   2 root root    4096 Aug 11 19:18 [01;34msnap[0m
+drwxr-xr-x   2 root root    4096 Aug  5 16:55 [01;34msrv[0m
+dr-xr-xr-x  13 root root       0 Dec  3 18:21 [01;34msys[0m
+drwxrwxrwt   9 root root    4096 Dec  3 18:45 [30;42mtmp[0m
+drwxr-xr-x  12 root root    4096 Aug  5 16:55 [01;34musr[0m
+drwxr-xr-x  13 root root    4096 Aug 11 19:18 [01;34mvar[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# pwd
+[?2004l/
+[?2004h]0;root@manu: /root@manu:/# cd /opt/
+[?2004l[?2004h]0;root@manu: /optroot@manu:/opt# cd /home/kaval5095/
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# l[Kpwd
+[?2004l/home/kaval5095
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# cd ..
+[?2004l[?2004h]0;root@manu: /homeroot@manu:/home# 
+[?2004l[?2004h]0;root@manu: /homeroot@manu:/home# cd /home/kaval5095/
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls
+[?2004l[0m[01;34mmyproject[0m
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# mkdir -p creating_f[Kdir
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rmdir creating_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrhtrmdir creating_dir/mkdir -p creating_dir[1P creating_dir[1P creating_dir[1Pcreating_dir
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lhrt
+[?2004ltotal 8.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+drwxr-xr-x 2 root      root      4.0K Dec  3 19:17 [01;34mcreating_dir[0m
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lhrtmkdir creating_dir[10Pls -lrhtrmdir creating_dir/mkdir -p creating_dir[2Prmdir creating_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rmdir creating_dir/[11Pls -lhrt
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# touch mani.txt
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lhrt
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+-rw-r--r-- 1 root      root         0 Dec  3 19:17 mani.txt
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm mani.txt 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls [K[K[Kor[K[Kroutb[K[K[K[K[Ktouch a.txt b.txt c.txt
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 c.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 b.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 a.txt
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm -rf a.txt 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 c.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 b.txt
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm [K[K[Kmkdir -p example
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# cd example/
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# cd example/mkdir -p example[8Pls -lrhtrm -rf a.txt [5Pls -lrhttouch a.txt b.txt c.txt
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# cd ..
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm -[Kexample/
+[?2004lrm: cannot remove 'example/': Is a directory
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm example/d example/i example/r example/
+[?2004lrmdir: failed to remove 'example/': Directory not empty
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm -rf example/
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rm -rf example/[1Pdir[C[C[C[C[C[C[C[C[C[3P example/[6Pcd ..touch a.txt b.txt c.txtcd ..[Krm example/[6Pcd ..touch a.txt b.txt c.txt[12Pcd example/mkdir -p example[8Pls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 c.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 b.txt
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrhtrm -rf example/[1Pdir[C[C[C[C[C[C[C[C[C[3P example/[6Pcd ..touch a.txt b.txt c.txt[12Pcd example/mkdir -p example
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# mkdir -p example[8Pls -lrhtrm -rf example/[1Pdir[C[C[C[C[C[C[C[C[C[3P example/[6Pcd ..touch a.txt b.txt c.txt[12Pcd example/
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# cd example/mkdir -p example[8Pls -lrhtrm -rf example/[1Pdir[C[C[C[C[C[C[C[C[C[3P example/[6Pcd ..touch a.txt b.txt c.txt
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/exampleroot@manu:/home/kaval5095/example# cd ..
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rmdir -r em[Kxample/
+[?2004lrmdir: invalid option -- 'r'
+Try 'rmdir --help' for more information.
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rmdir -r example/[C[C[Cf example/
+[?2004lrmdir: invalid option -- 'r'
+Try 'rmdir --help' for more information.
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# rmdir -rf example/[1P[1P[1P
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 c.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 b.txt
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# cp -r [K[K[Kc.txt a.txt
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 kaval5095 kaval5095 4.0K Aug 18 18:12 [0m[01;34mmyproject[0m
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 c.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:18 b.txt
+-rw-r--r-- 1 root      root         0 Dec  3 19:20 a.txt
+[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# mkdri [K[K[Kir -p copy_dir
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# cd copy_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095/copy_dirroot@manu:/home/kaval5095/copy_dir# touch a.txt b.txt.[K c.txt
+[?2004l[?2004h]0;root@manu: /home/kaval5095/copy_dirroot@manu:/home/kaval5095/copy_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/copy_dirroot@manu:/home/kaval5095/copy_dir# cd ..
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# cp -r copy_dir/ [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kmkdir -p pase[Kte_dir
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# p[Kco[Kp -r copy_dir/ paste_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095root@manu:/home/kaval5095# cd paste_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# ls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 2 root root 4.0K Dec  3 19:21 [0m[01;34mcopy_dir[0m
+[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# cd[Kp -r copy_dir/ copied_dir
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# ls -lrht
+[?2004ltotal 8.0K
+drwxr-xr-x 2 root root 4.0K Dec  3 19:21 [0m[01;34mcopy_dir[0m
+drwxr-xr-x 2 root root 4.0K Dec  3 19:21 [01;34mcopied_dir[0m
+[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# mv cp[Kopy_dir/ cope[Kied_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# sl[K[Kls -lrht
+[?2004ltotal 4.0K
+drwxr-xr-x 3 root root 4.0K Dec  3 19:21 [0m[01;34mcopied_dir[0m
+[?2004h]0;root@manu: /home/kaval5095/paste_dirroot@manu:/home/kaval5095/paste_dir# cd copied_dir/
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# ls -rlth
+[?2004ltotal 4.0K
+drwxr-xr-x 2 root root 4.0K Dec  3 19:21 [0m[01;34mcopy_dir[0m
+-rw-r--r-- 1 root root    0 Dec  3 19:21 c.txt
+-rw-r--r-- 1 root root    0 Dec  3 19:21 b.txt
+-rw-r--r-- 1 root root    0 Dec  3 19:21 a.txt
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# cat a.txt 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# vi a.txt 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;33r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[33;1H"a.txt" 0L, 0B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[2;1H[94m~                                                                                                                                    [3;1H~                                                                                                                                    [4;1H~                                                                                                                                    [5;1H~                                                                                                                                    [6;1H~                                                                                                                                    [7;1H~                                                                                                                                    [8;1H~                                                                                                                                    [9;1H~                                                                                                                                    [10;1H~                                                                                                                                    [11;1H~                                                                                                                                    [12;1H~                                                                                                                                    [13;1H~                                                                                                                                    [14;1H~                                                                                                                                    [15;1H~                                                                                                                                    [16;1H~                                                                                                                                    [17;1H~                                                                                                                                    [18;1H~                                                                                                                                    [19;1H~                                                                                                                                    [20;1H~                                                                                                                                    [21;1H~                                                                                                                                    [22;1H~                                                                                                                                    [23;1H~                                                                                                                                    [24;1H~                                                                                                                                    [25;1H~                                                                                                                                    [26;1H~                                                                                                                                    [27;1H~                                                                                                                                    [28;1H~                                                                                                                                    [29;1H~                                                                                                                                    [30;1H~                                                                                                                                    [31;1H~                                                                                                                                    [32;1H~                                                                                                                                    [m[33;116H0,0-1[9CAll[1;1H[?25h[?4m[?12$p[?25l[33;106H/[1;1H[33;107Hc[1;1H[33;108Hc[1;1H[33;109Hc[1;1H[33;110Hc[1;1H[33;111H/[1;1H[33;112Hc[1;1H[33;113Hc[1;1H[33;114Hc[1;1H[33;115Hc[1;1H[33;106H          [1;1H[?25h[?25l[33;106Hg[1;1H[33;107Hb[1;1H[33;108H:[1;1H[33;109H0[1;1H[33;110Hc[1;1H[33;111H0[1;1H[33;112Hc[1;1H[33;113H/[1;1H[33;114H0[1;1H[33;115Hc[1;1H[33;106H          [1;1H[33;106H/[1;1H[33;107H0[1;1H[33;108Hc[1;1H[33;109H0[1;1H[33;110Hc[1;1H[33;111H/[1;1H[33;112H0[1;1H[33;113Hc[1;1H[33;114H0[1;1H[33;115Hc[1;1H[33;106H          [1;1H[27m[23m[29m[m[H[2J[2;1H[94m~                                                                                                                                    [3;1H~                                                                                                                                    [4;1H~                                                                                                                                    [5;1H~                                                                                                                                    [6;1H~                                                                                                                                    [7;1H~                                                                                                                                    [8;1H~                                                                                                                                    [9;1H~                                                                                                                                    [10;1H~                                                                                                                                    [11;1H~                                                                                                                                    [12;1H~                                                                                                                                    [13;1H~                                                                                                                                    [14;1H~                                                                                                                                    [15;1H~                                                                                                                                    [16;1H~                                                                                                                                    [17;1H~                                                                                                                                    [18;1H~                                                                                                                                    [19;1H~                                                                                                                                    [20;1H~                                                                                                                                    [21;1H~                                                                                                                                    [22;1H~                                                                                                                                    [23;1H~                                                                                                                                    [24;1H~                                                                                                                                    [25;1H~                                                                                                                                    [26;1H~                                                                                                                                    [27;1H~                                                                                                                                    [28;1H~                                                                                                                                    [29;1H~                                                                                                                                    [30;1H~                                                                                                                                    [31;1H~                                                                                                                                    [32;1H~                                                                                                                                    [m[33;116H0,0-1[9CAll"a.txt" 0L, 0B[1;1H[?25h[?25l[33;106Hi[1;1H[33;106H [1;1H[33;1H[1m-- INSERT --[m[33;13H[K[33;116H0,1[11CAll[1;1H[?25h[?25lH[33;116H1,2[1;2H[?25h[?25li[33;118H3[1;3H[?25h[?25l[33;118H4[1;4H[?25h[?25lm[33;118H5[1;5H[?25h[?25la[33;118H6[1;6H[?25h[?25ln[33;118H7[1;7H[?25h[?25li[33;118H8[1;8H[?25h[?25lk[33;118H9[1;9H[?25h[?25lu[33;118H10[1;10H[?25h[?25ln[33;119H1[1;11H[?25h[?25la[33;119H2[1;12H[?25h[?25l[1;11H[K[33;119H1[1;11H[?25h[?25lm[33;119H2[1;12H[?25h[?25la[33;119H3[1;13H[?25h[?25l[1;12H[K[33;119H2[1;12H[?25h[?25l[1;11H[K[33;119H1[1;11H[?25h[?25l[1;10H[K[33;119H0[1;10H[?25h[?25lm[33;119H1[1;11H[?25h[?25la[33;119H2[1;12H[?25h[?25l[33;119H3[1;13H[?25h[?25l[33;119H2[1;12H[?25h[?25lr[33;119H3[1;13H[?25h[?25l[33;119H4[1;14H[?25h[?25lw[33;119H5[1;15H[?25h[?25le[33;119H6[1;16H[?25h[?25ll[33;119H7[1;17H[?25h[?25lc[33;119H8[1;18H[?25h[?25lo[33;119H9[1;19H[?25h[?25lm[33;118H20[1;20H[?25h[?25le[33;119H1[1;21H[?25h[?25l[33;119H2[1;22H[?25h[?25lt[33;119H3[1;23H[?25h[?25lo[33;119H4[1;24H[?25h[?25l[33;119H5[1;25H[?25h[?25ll[33;119H6[1;26H[?25h[?25li[33;119H7[1;27H[?25h[?25ln[33;119H8[1;28H[?25h[?25lu[33;119H9[1;29H[?25h[?25lx[33;118H30[1;30H[?25h[?25l[33;119H1[1;31H[?25h[?25ls[33;119H2[1;32H[?25h[?25ly[33;119H3[1;33H[?25h[?25ls[33;119H4[1;34H[?25h[?25lt[33;119H5[1;35H[?25h[?25le[33;119H6[1;36H[?25h[?25lm[33;119H7[1;37H[?25h[33;1H[K[1;36H[?25l[33;106H^[[1;36H[33;106H  [1;37H[33;116H1,36[10CAll[1;36H[?25h[?25l[33;106H:[1;36H[33;106H[K[33;1H:[?25hwq[?25l[?2004l[>4;m"a.txt" 1L, 37B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# cat a.txt 
+[?2004lHi manikumar welcome to linux system
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# tac a.txt 
+[?2004lHi manikumar welcome to linux system
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# tac a.txt cat[C[C[C[C[C[C[C[1Pvi[C[C[C[C[C[C[C
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;33r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[33;1H"a.txt" 1L, 37B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1HHi manikumar welcome to linux system
+[94m~                                                                                                                                    [3;1H~                                                                                                                                    [4;1H~                                                                                                                                    [5;1H~                                                                                                                                    [6;1H~                                                                                                                                    [7;1H~                                                                                                                                    [8;1H~                                                                                                                                    [9;1H~                                                                                                                                    [10;1H~                                                                                                                                    [11;1H~                                                                                                                                    [12;1H~                                                                                                                                    [13;1H~                                                                                                                                    [14;1H~                                                                                                                                    [15;1H~                                                                                                                                    [16;1H~                                                                                                                                    [17;1H~                                                                                                                                    [18;1H~                                                                                                                                    [19;1H~                                                                                                                                    [20;1H~                                                                                                                                    [21;1H~                                                                                                                                    [22;1H~                                                                                                                                    [23;1H~                                                                                                                                    [24;1H~                                                                                                                                    [25;1H~                                                                                                                                    [26;1H~                                                                                                                                    [27;1H~                                                                                                                                    [28;1H~                                                                                                                                    [29;1H~                                                                                                                                    [30;1H~                                                                                                                                    [31;1H~                                                                                                                                    [32;1H~                                                                                                                                    [m[33;116H1,36[10CAll[1;36H[?25h[?4m[?12$p[?25l[33;106H/[1;36H[33;107Hc[1;36H[33;108Hc[1;36H[33;109Hc[1;36H[33;110Hc[1;36H[33;111H/[1;36H[33;112Hc[1;36H[33;113Hc[1;36H[33;114Hc[1;36H[33;115Hc[1;36H[33;106H          [1;36H[33;106Hg[1;36H[33;107Hb[1;36H[33;108H:[1;36H[33;109H0[1;36H[33;110Hc[1;36H[33;111H0[1;36H[33;112Hc[1;36H[33;113H/[1;36H[33;114H0[1;36H[33;115Hc[1;36H[33;106H          [1;36H[33;106H/[1;36H[33;107H0[1;36H[33;108Hc[1;36H[33;109H0[1;36H[33;110Hc[1;36H[33;111H/[1;36H[33;112H0[1;36H[33;113Hc[1;36H[33;114H0[1;36H[33;115Hc[1;36H[33;106H          [1;36H[27m[23m[29m[m[H[2J[1;1HHi manikumar welcome to linux system
+[94m~                                                                                                                                    [3;1H~                                                                                                                                    [4;1H~                                                                                                                                    [5;1H~                                                                                                                                    [6;1H~                                                                                                                                    [7;1H~                                                                                                                                    [8;1H~                                                                                                                                    [9;1H~                                                                                                                                    [10;1H~                                                                                                                                    [11;1H~                                                                                                                                    [12;1H~                                                                                                                                    [13;1H~                                                                                                                                    [14;1H~                                                                                                                                    [15;1H~                                                                                                                                    [16;1H~                                                                                                                                    [17;1H~                                                                                                                                    [18;1H~                                                                                                                                    [19;1H~                                                                                                                                    [20;1H~                                                                                                                                    [21;1H~                                                                                                                                    [22;1H~                                                                                                                                    [23;1H~                                                                                                                                    [24;1H~                                                                                                                                    [25;1H~                                                                                                                                    [26;1H~                                                                                                                                    [27;1H~                                                                                                                                    [28;1H~                                                                                                                                    [29;1H~                                                                                                                                    [30;1H~                                                                                                                                    [31;1H~                                                                                                                                    [32;1H~                                                                                                                                    [m[33;116H1,36[10CAll"a.txt" 1L, 37B[1;36H[?25h[?25l[33;106H~@k[1;36H[33;106H   [1;36H[?25h[?25l[33;106Hi[1;36H[33;106H [1;36H[33;1H[1m-- INSERT --[m[33;13H[K[33;116H1,36[10CAll[1;36H[?25h[?25l[33;119H7[1;37H[?25h[?25l[2;1H[K[33;116H2,1 [2;1H[?25h[?25l[3;1H[K[33;116H3[3;1H[?25h[?25lh[33;118H2[3;2H[?25h[?25la[33;118H3[3;3H[?25h[?25lp[33;118H4[3;4H[?25h[?25lp[33;118H5[3;5H[?25h[?25ly[33;118H6[3;6H[?25h[?25l[33;118H7[3;7H[?25h[?25ll[33;118H8[3;8H[?25h[?25ll[33;118H9[3;9H[?25h[?25le[33;118H10[3;10H[?25h[?25la[33;119H1[3;11H[?25h[?25l[3;10H[K[33;119H0[3;10H[?25h[?25l[3;9H[K[33;118H9 [3;9H[?25h[?25l[3;8H[K[33;118H8[3;8H[?25h[?25le[33;118H9[3;9H[?25h[?25la[33;118H10[3;10H[?25h[?25lr[33;119H1[3;11H[?25h[?25ln[33;119H2[3;12H[?25h[?25li[33;119H3[3;13H[?25h[?25ln[33;119H4[3;14H[?25h[?25lg[33;119H5[3;15H[?25h[?25l[4;1H[K[33;116H4,1 [4;1H[?25h[?25l[5;1H[K[33;116H5[5;1H[?25h[?25lk[33;118H2[5;2H[?25h[?25le[33;118H3[5;3H[?25h[?25le[33;118H4[5;4H[?25h[?25lp[33;118H5[5;5H[?25h[?25l[33;118H6[5;6H[?25h[?25lo[33;118H7[5;7H[?25h[?25l[5;6H[K[33;118H6[5;6H[?25h[?25lg[33;118H7[5;7H[?25h[?25lo[33;118H8[5;8H[?25h[?25li[33;118H9[5;9H[?25h[?25ln[33;118H10[5;10H[?25h[?25lg[33;119H1[5;11H[?25h[?25l[33;119H2[5;12H[?25h[?25l[6;1H[K[33;116H6,1 [6;1H[?25h[?25l[7;1H[K[33;116H7[7;1H[?25h[?25ls[33;118H2[7;2H[?25h[?25ll[33;118H3[7;3H[?25h[?25lo[33;118H4[7;4H[?25h[?25lw[33;118H5[7;5H[?25h[?25l[33;118H6[7;6H[?25h[?25lp[33;118H7[7;7H[?25h[?25lr[33;118H8[7;8H[?25h[?25lo[33;118H9[7;9H[?25h[?25lf[33;118H10[7;10H[?25h[?25l[7;9H[K[33;118H9 [7;9H[?25h[?25lg[33;118H10[7;10H[?25h[?25lr[33;119H1[7;11H[?25h[?25le[33;119H2[7;12H[?25h[?25ls[33;119H3[7;13H[?25h[?25ls[33;119H4[7;14H[?25h[?25l[33;119H5[7;15H[?25h[?25li[33;119H6[7;16H[?25h[?25ls[33;119H7[7;17H[?25h[?25l[33;119H8[7;18H[?25h[?25le[33;119H9[7;19H[?25h[?25l[7;18H[K[33;119H8[7;18H[?25h[?25lb[33;119H9[7;19H[?25h[?25le[33;118H20[7;20H[?25h[?25lt[33;119H1[7;21H[?25h[?25lt[33;119H2[7;22H[?25h[?25le[33;119H3[7;23H[?25h[?25lr[33;119H4[7;24H[?25h[?25l[33;119H5[7;25H[?25h[?25lt[33;119H6[7;26H[?25h[?25lh[33;119H7[7;27H[?25h[?25la[33;119H8[7;28H[?25h[?25ln[33;119H9[7;29H[?25h[?25l[33;118H30[7;30H[?25h[?25ln[33;119H1[7;31H[?25h[?25lo[33;119H2[7;32H[?25h[?25l[33;119H3[7;33H[?25h[?25lp[33;119H4[7;34H[?25h[?25lo[33;119H5[7;35H[?25h[?25l[7;34H[K[33;119H4[7;34H[?25h[?25lr[33;119H5[7;35H[?25h[?25lo[33;119H6[7;36H[?25h[?25lg[33;119H7[7;37H[?25h[?25lr[33;119H8[7;38H[?25h[?25le[33;119H9[7;39H[?25h[?25ls[33;118H40[7;40H[?25h[?25l[8;1H[K[33;116H8,1 [8;1H[?25h[?25l[94m~                                                                                                                                    [m[33;116H7,40[7;40H[?25h[?25ls[33;119H1[7;41H[?25h[?25l[8;1H[K[33;116H8,1 [8;1H[?25h[33;1H[K[8;1H[?25l[33;106H^[[8;1H[33;106H  [8;1H[33;116H8,0-1[9CAll[8;1H[?25h[?25l[33;106H:[8;1H[33;106H[K[33;1H:[?25hwq[?25l[?2004l[>4;m"a.txt" 8L, 109B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# cat a.txt 
+[?2004lHi manikumar welcome to linux system
+
+happy learning
+
+keep going 
+
+slow progress is better than no progress
+
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# tac a.txt 
+[?2004l
+slow progress is better than no progress
+
+keep going 
+
+happy learning
+
+Hi manikumar welcome to linux system
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# less a.txt 
+[?2004l[?1049h[22;0;0t[?1h=Hi manikumar welcome to linux system
+
+happy learning
+
+keep going 
+
+slow progress is better than no progress
+
+[7ma.txt (END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K...skipping...
+Hi manikumar welcome to linux system
+
+happy learning
+
+keep going 
+
+slow progress is better than no progress
+
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[1m~[0m
+[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KBB[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[KOO[KAA[K[K[7m(END)[27m[K[K [KESCESC[K::[K[7m(END)[27m[K[K[?1l>[?1049l[23;0;0t[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# more a.txt 
+[?2004lHi manikumar welcome to linux system
+
+happy learning
+
+keep going 
+
+slow progress is better than no progress
+
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# head -10 a.txt 
+[?2004lHi manikumar welcome to linux system
+
+happy learning
+
+keep going 
+
+slow progress is better than no progress
+
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# taail-1[K[K[K[K[Kil -2 a.txt 
+[?2004lslow progress is better than no progress
+
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# head -n 2[K3 a.txt 
+[?2004lHi manikumar welcome to linux system
+
+happy learning
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# nano a.txt 
+[?2004l[?2004h[?1049h[22;0;0t[1;33r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[31;60H(B[0;7m[ Reading... ](B[m[31;59H(B[0;7m[ Read 8 lines ](B[m[H(B[0;7m  GNU nano 7.2                                                    a.txt                                                              [1;132H(B[m[32d(B[0;7m^G(B[m Help[32;17H(B[0;7m^O(B[m Write Out    (B[0;7m^W(B[m Where Is     (B[0;7m^K(B[m Cut[32;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo[32;113H(B[0;7mM-A(B[m Set Mark[33d(B[0;7m^X(B[m Exit[33;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[33;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo[33;113H(B[0;7mM-6(B[m Copy[2dHi manikumar welcome to linux system[4dhappy learning[6dkeep going[8dslow progress is better than no progress[2d[?12l[?25h[?25l[31d[J[33d[?12l[?25h[33;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# vi a.txt 
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;33r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[33;1H"a.txt" 8L, 109B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1HHi manikumar welcome to linux system[2;1H[K[3;1Hhappy learning[3;15H[K[5;1Hkeep going
+
+slow progress is better than no progress
+
+[94m~                                                                                                                                    [10;1H~                                                                                                                                    [11;1H~                                                                                                                                    [12;1H~                                                                                                                                    [13;1H~                                                                                                                                    [14;1H~                                                                                                                                    [15;1H~                                                                                                                                    [16;1H~                                                                                                                                    [17;1H~                                                                                                                                    [18;1H~                                                                                                                                    [19;1H~                                                                                                                                    [20;1H~                                                                                                                                    [21;1H~                                                                                                                                    [22;1H~                                                                                                                                    [23;1H~                                                                                                                                    [24;1H~                                                                                                                                    [25;1H~                                                                                                                                    [26;1H~                                                                                                                                    [27;1H~                                                                                                                                    [28;1H~                                                                                                                                    [29;1H~                                                                                                                                    [30;1H~                                                                                                                                    [31;1H~                                                                                                                                    [32;1H~                                                                                                                                    [m[33;116H8,0-1[9CAll[8;1H[?25h[?4m[?12$p[?25l[33;106Hg[8;1H[33;107Hb[8;1H[33;108H:[8;1H[33;109H0[8;1H[33;110Hc[8;1H[33;111H0[8;1H[33;112Hc[8;1H[33;113H/[8;1H[33;114H0[8;1H[33;115Hc[8;1H[33;106H          [8;1H[27m[23m[29m[m[H[2J[1;1HHi manikumar welcome to linux system
+
+happy learning
+
+keep going
+
+slow progress is better than no progress
+
+[94m~                                                                                                                                    [10;1H~                                                                                                                                    [11;1H~                                                                                                                                    [12;1H~                                                                                                                                    [13;1H~                                                                                                                                    [14;1H~                                                                                                                                    [15;1H~                                                                                                                                    [16;1H~                                                                                                                                    [17;1H~                                                                                                                                    [18;1H~                                                                                                                                    [19;1H~                                                                                                                                    [20;1H~                                                                                                                                    [21;1H~                                                                                                                                    [22;1H~                                                                                                                                    [23;1H~                                                                                                                                    [24;1H~                                                                                                                                    [25;1H~                                                                                                                                    [26;1H~                                                                                                                                    [27;1H~                                                                                                                                    [28;1H~                                                                                                                                    [29;1H~                                                                                                                                    [30;1H~                                                                                                                                    [31;1H~                                                                                                                                    [32;1H~                                                                                                                                    [m[33;116H8,0-1[9CAll"a.txt" 8L, 109B[8;1H[?25h[?25l[33;106H^[[8;1H[33;106H  [8;1H[33;106H^[[8;1H[33;106H  [8;1H[?25h[?25l[33;106H:[8;1H[33;1H[K[33;1H:[?25hq[?25l[?2004l[>4;m[23;2t[23;1t[33;1H[K[33;1H[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# echo "Hello m[Kmm[K[KManikumar"
+[?2004lHello Manikumar
+[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# 
+[?2004l[?2004h]0;root@manu: /home/kaval5095/paste_dir/copied_dirroot@manu:/home/kaval5095/paste_dir/copied_dir# exit
+[?2004lexit
+
+Script done on 2025-12-03 19:27:19+00:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,1979 @@
+Script started on 2025-12-03 18:25:23+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="120" LINES="30"]
+[?2004h]0;root@manu: ~/Linuxroot@manu:~/Linux# clear
+[?2004l[H[2J[3J[?2004h]0;root@manu: ~/Linuxroot@manu:~/Linux# ls -lrht[K[K[K[K[K[K[K[Kcd /
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt
+[?2004ltotal 2.7M
+drwxr-xr-x   2 root root 4.0K Feb 26  2024 [0m[01;34mbin.usr-is-merged[0m
+drwxr-xr-x   2 root root 4.0K Mar 31  2024 [01;34msbin.usr-is-merged[0m
+drwxr-xr-x   2 root root 4.0K Apr  8  2024 [01;34mlib.usr-is-merged[0m
+lrwxrwxrwx   1 root root    8 Apr 22  2024 [01;36msbin[0m -> [01;34musr/sbin[0m
+lrwxrwxrwx   1 root root    9 Apr 22  2024 [01;36mlib64[0m -> [01;34musr/lib64[0m
+lrwxrwxrwx   1 root root    7 Apr 22  2024 [01;36mlib[0m -> [01;34musr/lib[0m
+drwxr-xr-x   2 root root 4.0K Apr 22  2024 [01;34mboot[0m
+lrwxrwxrwx   1 root root    7 Apr 22  2024 [01;36mbin[0m -> [01;34musr/bin[0m
+-rwxrwxrwx   1 root root 2.6M Jun  9 18:32 [01;32minit[0m
+drwxr-xr-x   2 root root 4.0K Aug  5 16:55 [01;34msrv[0m
+drwxr-xr-x   2 root root 4.0K Aug  5 16:55 [01;34mopt[0m
+drwxr-xr-x   2 root root 4.0K Aug  5 16:55 [01;34mmedia[0m
+drwxr-xr-x  12 root root 4.0K Aug  5 16:55 [01;34musr[0m
+drwx------   2 root root  16K Aug 11 19:17 [01;34mlost+found[0m
+drwxr-xr-x   5 root root 4.0K Aug 11 19:17 [01;34mmnt[0m
+drwxr-xr-x  13 root root 4.0K Aug 11 19:18 [01;34mvar[0m
+drwxr-xr-x   2 root root 4.0K Aug 11 19:18 [01;34msnap[0m
+drwxr-xr-x   3 root root 4.0K Nov  4 17:35 [01;34mhome[0m
+drwxr-xr-x   2 root root 4.0K Nov  4 17:38 [01;34mLinux[0m
+dr-xr-xr-x 275 root root    0 Dec  3 18:20 [01;34mproc[0m
+drwxr-xr-x  15 root root 3.8K Dec  3 18:20 [01;34mdev[0m
+drwxr-xr-x  90 root root 4.0K Dec  3 18:21 [01;34metc[0m
+drwxrwxrwt   8 root root 4.0K Dec  3 18:21 [30;42mtmp[0m
+drwxr-xr-x  19 root root  580 Dec  3 18:21 [01;34mrun[0m
+dr-xr-xr-x  13 root root    0 Dec  3 18:21 [01;34msys[0m
+drwx------   4 root root 4.0K Dec  3 18:24 [01;34mroot[0m
+[?2004h]0;root@manu: /root@manu:/# ls -lhrt /s[K[Ksbin/
+[?2004ltotal 13M
+-rwxr-xr-x 1 root root   1.8K Aug  2  2022 [0m[01;32mvalidlocale[0m
+-rwxr-xr-x 1 root root   9.2K Oct  6  2022 [01;32mupdate-catalog[0m
+-rwxr-xr-x 1 root root   4.5K Oct  6  2022 [01;32minstall-sgmlcatalog[0m
+-rwxr-xr-x 1 root root    19K Jul  5  2023 [01;32mdeluser[0m
+lrwxrwxrwx 1 root root      7 Jul  5  2023 [01;36mdelgroup[0m -> [01;32mdeluser[0m
+-rwxr-xr-x 1 root root    54K Jul  5  2023 [01;32madduser[0m
+lrwxrwxrwx 1 root root      7 Jul  5  2023 [01;36maddgroup[0m -> [01;32madduser[0m
+-rwxr-xr-x 1 root root   1.5K Nov 28  2023 [01;32mupdate-motd[0m
+-rwxr-xr-x 1 root root    17K Dec  6  2023 [01;32minvoke-rc.d[0m
+-rwxr-xr-x 1 root root    18K Dec  6  2023 [01;32mupdate-rc.d[0m
+-rwxr-xr-x 1 root root   8.9K Dec  6  2023 [01;32mservice[0m
+-rwxr-xr-x 1 root root    17K Dec 12  2023 [01;32mupdate-xmlcatalog[0m
+-rwxr-xr-x 1 root root    936 Jan  1  2024 [01;32mtarcat[0m
+-rwxr-xr-x 1 root root   1.7K Jan 13  2024 [01;32mupdate-info-dir[0m
+-rwxr-xr-x 1 root root   5.4K Feb  4  2024 [01;32mupdate-ca-certificates[0m
+-rwxr-xr-x 1 root root    59K Mar 31  2024 [01;32mcron[0m
+-rwxr-xr-x 1 root root   179K Mar 31  2024 [01;32msgdisk[0m
+-rwxr-xr-x 1 root root   199K Mar 31  2024 [01;32mgdisk[0m
+-rwxr-xr-x 1 root root    59K Mar 31  2024 [01;32mfixparts[0m
+-rwxr-xr-x 1 root root   167K Mar 31  2024 [01;32mcgdisk[0m
+-rwxr-xr-x 1 root root   3.9K Mar 31  2024 [01;32mupdate-shells[0m
+-rwxr-xr-x 1 root root   1.1K Mar 31  2024 [01;32mremove-shell[0m
+-rwxr-xr-x 1 root root   2.6K Mar 31  2024 [01;32minstallkernel[0m
+-rwxr-xr-x 1 root root   1.1K Mar 31  2024 [01;32madd-shell[0m
+-rwxr-xr-x 1 root root    15K Mar 31  2024 [01;32mvcstime[0m
+-rwxr-xr-x 1 root root    15K Mar 31  2024 [01;32msetvtrgb[0m
+-rwxr-xr-x 1 root root    15K Mar 31  2024 [01;32msetvesablank[0m
+-rwxr-xr-x 1 root root    19K Mar 31  2024 [01;32mkbdrate[0m
+-rwxr-xr-x 1 root root    39K Apr  5  2024 [01;32mchroot[0m
+-rwxr-xr-x 1 root root    15K Apr  8  2024 [01;32maccessdb[0m
+-rwxr-xr-x 1 root root    35K Apr  8  2024 [01;32mupdate-passwd[0m
+-rwxr-xr-x 1 root root   652K Apr  8  2024 [01;32methtool[0m
+-rwxr-xr-x 1 root root    19K Apr  8  2024 [01;32mmount.fuse3[0m
+lrwxrwxrwx 1 root root     11 Apr  8  2024 [01;36mmount.fuse[0m -> [01;32mmount.fuse3[0m
+-rwxr-xr-x 1 root root    95K Apr  8  2024 [01;32mlogrotate[0m
+-rwxr-xr-x 1 root root    27K Apr  8  2024 [01;32mkillall5[0m
+-rwxr-xr-x 1 root root    15K Apr  8  2024 [01;32mfstab-decode[0m
+-rwxr-xr-x 1 root root    55K Apr  8  2024 [01;32mrmt-tar[0m
+lrwxrwxrwx 1 root root     21 Apr  8  2024 [01;36mrmt[0m -> [01;32m/etc/alternatives/rmt[0m
+-rwxr-xr-x 1 root root    137 Apr 12  2024 [01;32maa-teardown[0m
+-rwxr-xr-x 1 root root   4.5K Apr 12  2024 [01;32mdpkg-reconfigure[0m
+-rwxr-xr-x 1 root root   4.3K Apr 12  2024 [01;32mdpkg-preconfigure[0m
+-rwxr-xr-x 1 root root   111K Apr 28  2024 [01;32mtune2fs[0m
+-rwxr-xr-x 1 root root    71K Apr 28  2024 [01;32mresize2fs[0m
+-rwxr-xr-x 1 root root    15K Apr 28  2024 [01;32mmklost+found[0m
+lrwxrwxrwx 1 root root      6 Apr 28  2024 [01;36mmkfs.ext4[0m -> [01;32mmke2fs[0m
+lrwxrwxrwx 1 root root      6 Apr 28  2024 [01;36mmkfs.ext3[0m -> [01;32mmke2fs[0m
+lrwxrwxrwx 1 root root      6 Apr 28  2024 [01;36mmkfs.ext2[0m -> [01;32mmke2fs[0m
+-rwxr-xr-x 1 root root   131K Apr 28  2024 [01;32mmke2fs[0m
+-rwxr-xr-x 1 root root    15K Apr 28  2024 [01;32mlogsave[0m
+lrwxrwxrwx 1 root root      6 Apr 28  2024 [01;36mfsck.ext4[0m -> [01;32me2fsck[0m
+lrwxrwxrwx 1 root root      6 Apr 28  2024 [01;36mfsck.ext3[0m -> [01;32me2fsck[0m
+lrwxrwxrwx 1 root root      6 Apr 28  2024 [01;36mfsck.ext2[0m -> [01;32me2fsck[0m
+-rwxr-xr-x 1 root root    19K Apr 28  2024 [01;32mfilefrag[0m
+-rwxr-xr-x 1 root root    35K Apr 28  2024 [01;32me4defrag[0m
+-rwxr-xr-x 1 root root    31K Apr 28  2024 [01;32me4crypt[0m
+-rwxr-xr-x 1 root root    23K Apr 28  2024 [01;32me2undo[0m
+-rwxr-xr-x 1 root root   5.3K Apr 28  2024 [01;32me2scrub_all[0m
+-rwxr-xr-x 1 root root   7.2K Apr 28  2024 [01;32me2scrub[0m
+lrwxrwxrwx 1 root root      8 Apr 28  2024 [01;36me2mmpstatus[0m -> [01;32mdumpe2fs[0m
+lrwxrwxrwx 1 root root      7 Apr 28  2024 [01;36me2label[0m -> [01;32mtune2fs[0m
+-rwxr-xr-x 1 root root    43K Apr 28  2024 [01;32me2image[0m
+-rwxr-xr-x 1 root root   365K Apr 28  2024 [01;32me2fsck[0m
+-rwxr-xr-x 1 root root    19K Apr 28  2024 [01;32me2freefrag[0m
+-rwxr-xr-x 1 root root    35K Apr 28  2024 [01;32mdumpe2fs[0m
+-rwxr-xr-x 1 root root   226K Apr 28  2024 [01;32mdebugfs[0m
+-rwxr-xr-x 1 root root    35K Apr 28  2024 [01;32mbadblocks[0m
+-rwxr-xr-x 1 root root   396K May  7  2024 [01;32mdhcpcd[0m
+-rwxr-xr-x 1 root root   2.3K May  7  2024 [01;32mshadowconfig[0m
+-rwxr-xr-x 1 root root    61K May 30  2024 [01;32mvipw[0m
+lrwxrwxrwx 1 root root      4 May 30  2024 [01;36mvigr[0m -> [01;32mvipw[0m
+-rwxr-xr-x 1 root root   128K May 30  2024 [01;32musermod[0m
+-rwxr-xr-x 1 root root    92K May 30  2024 [01;32muserdel[0m
+-rwxr-xr-x 1 root root   140K May 30  2024 [01;32museradd[0m
+-rwxr-xr-x 1 root root    47K May 30  2024 [01;32mpwunconv[0m
+-rwxr-xr-x 1 root root    47K May 30  2024 [01;32mpwconv[0m
+-rwxr-xr-x 1 root root    55K May 30  2024 [01;32mpwck[0m
+-rwxr-xr-x 1 root root    15K May 30  2024 [01;32mnologin[0m
+-rwxr-xr-x 1 root root    87K May 30  2024 [01;32mnewusers[0m
+-rwxr-xr-x 1 root root    51K May 30  2024 [01;32mgrpunconv[0m
+-rwxr-xr-x 1 root root    51K May 30  2024 [01;32mgrpconv[0m
+-rwxr-xr-x 1 root root    59K May 30  2024 [01;32mgrpck[0m
+-rwxr-xr-x 1 root root    72K May 30  2024 [01;32mgroupmod[0m
+-rwxr-xr-x 1 root root    59K May 30  2024 [01;32mgroupmems[0m
+-rwxr-xr-x 1 root root    63K May 30  2024 [01;32mgroupdel[0m
+-rwxr-xr-x 1 root root    72K May 30  2024 [01;32mgroupadd[0m
+-rwxr-xr-x 1 root root    49K May 30  2024 [01;32mcppw[0m
+lrwxrwxrwx 1 root root      4 May 30  2024 [01;36mcpgr[0m -> [01;32mcppw[0m
+-rwxr-xr-x 1 root root    55K May 30  2024 [01;32mchpasswd[0m
+-rwxr-xr-x 1 root root    59K May 30  2024 [01;32mchgpasswd[0m
+-rwxr-xr-x 1 root root    48K Jul 17  2024 [01;32mstart-stop-daemon[0m
+-rwxr-xr-x 1 root root   3.0K Aug  8  2024 [01;32mupdate-locale[0m
+-rwxr-xr-x 1 root root   4.3K Aug  8  2024 [01;32mlocale-gen[0m
+-rwxr-xr-x 1 root root    31K Sep 26  2024 [01;32msysctl[0m
+lrwxrwxrwx 1 root root     11 Oct  2  2024 [01;36mrmmod[0m -> [01;32m../bin/kmod[0m
+lrwxrwxrwx 1 root root     11 Oct  2  2024 [01;36mmodprobe[0m -> [01;32m../bin/kmod[0m
+lrwxrwxrwx 1 root root     11 Oct  2  2024 [01;36mmodinfo[0m -> [01;32m../bin/kmod[0m
+lrwxrwxrwx 1 root root     11 Oct  2  2024 [01;36mlsmod[0m -> [01;32m../bin/kmod[0m
+lrwxrwxrwx 1 root root     11 Oct  2  2024 [01;36minsmod[0m -> [01;32m../bin/kmod[0m
+lrwxrwxrwx 1 root root     11 Oct  2  2024 [01;36mdepmod[0m -> [01;32m../bin/kmod[0m
+lrwxrwxrwx 1 root root      7 Nov 27  2024 [01;36mdmstats[0m -> [01;32mdmsetup[0m
+-rwxr-xr-x 1 root root   172K Nov 27  2024 [01;32mdmsetup[0m
+-rwxr-xr-x 1 root root    16K Nov 27  2024 [01;32mblkdeactivate[0m
+-rwxr-xr-x 1 root root    596 Jan 27  2025 [01;32mupdate-icon-caches[0m
+-rwxr-xr-x 1 root root    15K Feb 20  2025 [01;32msetcap[0m
+-rwxr-xr-x 1 root root    15K Feb 20  2025 [01;32mgetpcaps[0m
+-rwxr-xr-x 1 root root    15K Feb 20  2025 [01;32mgetcap[0m
+-rwxr-xr-x 1 root root    58K Feb 20  2025 [01;32mcapsh[0m
+-rwxr-xr-x 1 root root   2.9K Mar  5  2025 [01;32mpam_getenv[0m
+-rwxr-xr-x 1 root root    21K Mar  5  2025 [01;32mpam-auth-update[0m
+-rwxr-xr-x 1 root root   772K Mar 11  2025 [01;32mrsyslogd[0m
+lrwxrwxrwx 1 root root      9 Mar 19  2025 [01;36mapparmor_status[0m -> [01;32maa-status[0m
+-rwxr-xr-x 1 root root   1.6M Mar 19  2025 [01;32mapparmor_parser[0m
+-rwxr-xr-x 1 root root    40K Mar 19  2025 [01;32maa-status[0m
+-rwxr-xr-x 1 root root   3.2K Mar 19  2025 [01;32maa-remove-unknown[0m
+-rwxr-xr-x 1 root root    39K Mar 19  2025 [01;32maa-load[0m
+lrwxrwxrwx 1 root root     31 Apr 17  2025 [01;36mnetplan[0m -> [01;32m../share/netplan/netplan.script[0m
+-rwxr-xr-x 1 root root    55K Jun  5 12:17 [01;32mzramctl[0m
+-rwxr-xr-x 1 root root    39K Jun  5 12:17 [01;32mwipefs[0m
+-rwxr-xr-x 1 root root    31K Jun  5 12:17 [01;32muuidd[0m
+-rwxr-xr-x 1 root root    23K Jun  5 12:17 [01;32mswitch_root[0m
+-rwxr-xr-x 1 root root    43K Jun  5 12:17 [01;32mswapon[0m
+-rwxr-xr-x 1 root root    23K Jun  5 12:17 [01;32mswapoff[0m
+-rwxr-xr-x 1 root root    19K Jun  5 12:17 [01;32mswaplabel[0m
+-rwxr-xr-x 1 root root    43K Jun  5 12:17 [01;32msulogin[0m
+-rwxr-xr-x 1 root root   107K Jun  5 12:17 [01;32msfdisk[0m
+-rwxr-xr-x 1 root root    55K Jun  5 12:17 [01;32mrunuser[0m
+-rwxr-xr-x 1 root root    35K Jun  5 12:17 [01;32mrtcwake[0m
+-rwxr-xr-x 1 root root    23K Jun  5 12:17 [01;32mreadprofile[0m
+-rwxr-xr-x 1 root root    15K Jun  5 12:17 [01;32mpivot_root[0m
+-rwxr-xr-x 1 root root    51K Jun  5 12:17 [01;32mmkswap[0m
+-rwxr-xr-x 1 root root    43K Jun  5 12:17 [01;32mmkfs.minix[0m
+-rwxr-xr-x 1 root root    35K Jun  5 12:17 [01;32mmkfs.cramfs[0m
+-rwxr-xr-x 1 root root    23K Jun  5 12:17 [01;32mmkfs.bfs[0m
+-rwxr-xr-x 1 root root    15K Jun  5 12:17 [01;32mmkfs[0m
+-rwxr-xr-x 1 root root    75K Jun  5 12:17 [01;32mlosetup[0m
+-rwxr-xr-x 1 root root    27K Jun  5 12:17 [01;32mldattach[0m
+-rwxr-xr-x 1 root root    15K Jun  5 12:17 [01;32misosize[0m
+lrwxrwxrwx 1 root root      6 Jun  5 12:17 [01;36mgetty[0m -> [01;32magetty[0m
+-rwxr-xr-x 1 root root    43K Jun  5 12:17 [01;32mfstrim[0m
+-rwxr-xr-x 1 root root    15K Jun  5 12:17 [01;32mfsfreeze[0m
+-rwxr-xr-x 1 root root    55K Jun  5 12:17 [01;32mfsck.minix[0m
+-rwxr-xr-x 1 root root    31K Jun  5 12:17 [01;32mfsck.cramfs[0m
+-rwxr-xr-x 1 root root    43K Jun  5 12:17 [01;32mfsck[0m
+-rwxr-xr-x 1 root root    15K Jun  5 12:17 [01;32mfindfs[0m
+-rwxr-xr-x 1 root root   115K Jun  5 12:17 [01;32mfdisk[0m
+-rwxr-xr-x 1 root root    15K Jun  5 12:17 [01;32mctrlaltdel[0m
+-rwxr-xr-x 1 root root    35K Jun  5 12:17 [01;32mchmem[0m
+-rwxr-xr-x 1 root root    31K Jun  5 12:17 [01;32mchcpu[0m
+-rwxr-xr-x 1 root root    95K Jun  5 12:17 [01;32mcfdisk[0m
+-rwxr-xr-x 1 root root    35K Jun  5 12:17 [01;32mblockdev[0m
+-rwxr-xr-x 1 root root    35K Jun  5 12:17 [01;32mblkzone[0m
+-rwxr-xr-x 1 root root    55K Jun  5 12:17 [01;32mblkid[0m
+-rwxr-xr-x 1 root root    23K Jun  5 12:17 [01;32mblkdiscard[0m
+-rwxr-xr-x 1 root root    60K Jun  5 12:17 [01;32magetty[0m
+-rwxr-xr-x 1 root root    35K Jun 12 14:45 [01;32munix_update[0m
+-rwxr-sr-x 1 root shadow  31K Jun 12 14:45 [30;43munix_chkpwd[0m
+-rwxr-xr-x 1 root root    23K Jun 12 14:45 [01;32mpwhistory_helper[0m
+-rwxr-xr-x 1 root root    15K Jun 12 14:45 [01;32mpam_timestamp_check[0m
+-rwxr-xr-x 1 root root    467 Jun 12 14:45 [01;32mpam_namespace_helper[0m
+-rwxr-xr-x 1 root root    35K Jun 12 14:45 [01;32mpam_extrausers_update[0m
+-rwxr-sr-x 1 root shadow  27K Jun 12 14:45 [30;43mpam_extrausers_chkpwd[0m
+-rwxr-xr-x 1 root root    23K Jun 12 14:45 [01;32mmkhomedir_helper[0m
+-rwxr-xr-x 1 root root    23K Jun 12 14:45 [01;32mfaillock[0m
+-rwxr-xr-x 1 root root   253K Jun 25 12:42 [01;32mvisudo[0m
+-rwxr-xr-x 1 root root   132K Jun 25 12:42 [01;32msudo_sendlog[0m
+-rwxr-xr-x 1 root root   249K Jun 25 12:42 [01;32msudo_logsrvd[0m
+-rwxr-xr-x 1 root root   2.2K Jun 26 13:17 [01;32mapplygnupgdefaults[0m
+-rwxr-xr-x 1 root root   3.1K Jun 26 13:17 [01;32maddgnupghome[0m
+lrwxrwxrwx 1 root root     16 Jul  2 14:04 [01;36mtelinit[0m -> [01;32m../bin/systemctl[0m
+lrwxrwxrwx 1 root root     16 Jul  2 14:04 [01;36mshutdown[0m -> [01;32m../bin/systemctl[0m
+lrwxrwxrwx 1 root root     16 Jul  2 14:04 [01;36mrunlevel[0m -> [01;32m../bin/systemctl[0m
+lrwxrwxrwx 1 root root     17 Jul  2 14:04 [01;36mresolvconf[0m -> [01;32m../bin/resolvectl[0m
+lrwxrwxrwx 1 root root     16 Jul  2 14:04 [01;36mreboot[0m -> [01;32m../bin/systemctl[0m
+lrwxrwxrwx 1 root root     16 Jul  2 14:04 [01;36mpoweroff[0m -> [01;32m../bin/systemctl[0m
+lrwxrwxrwx 1 root root     22 Jul  2 14:04 [01;36minit[0m -> [01;32m../lib/systemd/systemd[0m
+lrwxrwxrwx 1 root root     16 Jul  2 14:04 [01;36mhalt[0m -> [01;32m../bin/systemctl[0m
+-rwxr-xr-x 1 root root    67K Jul  9 16:47 [01;32mzic[0m
+-rwxr-xr-x 1 root root   1.1M Jul  9 16:47 [01;32mldconfig.real[0m
+-rwxr-xr-x 1 root root    387 Jul  9 16:47 [01;32mldconfig[0m
+-rwxr-xr-x 1 root root    35K Jul  9 16:47 [01;32miconvconfig[0m
+-rwxr-xr-x 1 root root    35K Jul 10 14:46 [01;32mvdpa[0m
+-rwxr-xr-x 1 root root    91K Jul 10 14:46 [01;32mtipc[0m
+-rwxr-xr-x 1 root root   631K Jul 10 14:46 [01;32mtc[0m
+-rwxr-xr-x 1 root root   117K Jul 10 14:46 [01;32mrtmon[0m
+-rwxr-xr-x 1 root root    29K Jul 10 14:46 [01;32mrtacct[0m
+lrwxrwxrwx 1 root root      7 Jul 10 14:46 [01;36mip[0m -> [01;32m/bin/ip[0m
+-rwxr-xr-x 1 root root   121K Jul 10 14:46 [01;32mgenl[0m
+-rwxr-xr-x 1 root root   151K Jul 10 14:46 [01;32mdevlink[0m
+-rwxr-xr-x 1 root root    81K Jul 10 14:46 [01;32mdcb[0m
+-rwxr-xr-x 1 root root   109K Jul 10 14:46 [01;32mbridge[0m
+-rwxr-xr-x 1 root root    27K Jul 10 14:46 [01;32marpd[0m
+lrwxrwxrwx 1 root root      5 Aug 11 19:17 [01;36mmount.drvfs[0m -> [01;32m/init[0m
+[?2004h]0;root@manu: /root@manu:/# [K]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /b[K[Kbin/
+[?2004ltotal 131M
+-rwxr-xr-x 1 root root     1.8K Jan 24  2020  [0m[01;32mjsonpointer[0m
+-rwxr-xr-x 1 root root      454 Nov 17  2020  [01;32mc99-gcc[0m
+lrwxrwxrwx 1 root root       21 Nov 17  2020  [01;36mc99[0m -> [01;32m/etc/alternatives/c99[0m
+-rwxr-xr-x 1 root root      428 Nov 17  2020  [01;32mc89-gcc[0m
+lrwxrwxrwx 1 root root       21 Nov 17  2020  [01;36mc89[0m -> [01;32m/etc/alternatives/c89[0m
+-rwxr-xr-x 1 root root     4.8K Nov 27  2021  [01;32mbzexe[0m
+-rwxr-xr-x 1 root root     6.8K Jun  3  2022  [01;32mvcs-run[0m
+-rwxr-xr-x 1 root root      30K Jun  3  2022  [01;32mgrowpart[0m
+-rwxr-xr-x 1 root root     8.4K Jun  3  2022  [01;32mec2metadata[0m
+lrwxrwxrwx 1 root root        7 Jul 29  2022  [01;36mrun-this-one[0m -> [01;32mrun-one[0m
+lrwxrwxrwx 1 root root        7 Jul 29  2022  [01;36mrun-one-until-success[0m -> [01;32mrun-one[0m
+lrwxrwxrwx 1 root root        7 Jul 29  2022  [01;36mrun-one-until-failure[0m -> [01;32mrun-one[0m
+lrwxrwxrwx 1 root root        7 Jul 29  2022  [01;36mrun-one-constantly[0m -> [01;32mrun-one[0m
+-rwxr-xr-x 1 root root     3.6K Jul 29  2022  [01;32mrun-one[0m
+lrwxrwxrwx 1 root root        7 Jul 29  2022  [01;36mkeep-one-running[0m -> [01;32mrun-one[0m
+-rwxr-xr-x 1 root root     2.6K Nov 14  2022  [01;32mpbput[0m
+-rwxr-xr-x 1 root root      17K Nov 14  2022  [01;32mpastebinit[0m
+lrwxrwxrwx 1 root root        5 Nov 14  2022  [01;36mpbputs[0m -> [01;32mpbput[0m
+lrwxrwxrwx 1 root root        5 Nov 14  2022  [01;36mpbget[0m -> [01;32mpbput[0m
+-rwxr-xr-x 1 root root      11K Jan 27  2023  [01;32mucfr[0m
+-rwxr-xr-x 1 root root      19K Jan 27  2023  [01;32mucfq[0m
+-rwxr-xr-x 1 root root      41K Jan 27  2023  [01;32mucf[0m
+-rwxr-xr-x 1 root root     7.7K Jan 27  2023  [01;32mlcf[0m
+-rwxr-xr-x 1 root root     8.9K Feb 12  2023  [01;32mlesspipe[0m
+-rwxr-xr-x 1 root root     1.1K Apr  4  2023  [01;32mlspgpot[0m
+-rwxr-xr-x 1 root root     4.5K Apr 17  2023  [01;32mdh_bash-completion[0m
+-rwxr-xr-x 1 root root      20K Apr 24  2023  [01;32mnetworkd-dispatcher[0m
+-rwxr-xr-x 1 root root      220 Jun 19  2023  [01;32mmarkdown-it[0m
+-rwxr-xr-x 1 root root     2.6K Jul  5  2023  [01;32mlsb_release[0m
+-rwxr-xr-x 1 root root       30 Jul 21  2023  [01;32mrgrep[0m
+-rwxr-xr-x 1 root root      213 Aug 14  2023  [01;32mjsonschema[0m
+-rwxr-xr-x 1 root root      221 Aug 20  2023  [01;32mchardetect[0m
+lrwxrwxrwx 1 root root       10 Aug 20  2023  [01;36mchardet[0m -> [01;32mchardetect[0m
+-rwxr-xr-x 1 root root     3.8K Aug 21  2023  [01;32mjsonpatch[0m
+lrwxrwxrwx 1 root root       26 Aug 21  2023  [01;36mjsondiff[0m -> [01;32m/etc/alternatives/jsondiff[0m
+-rwxr-xr-x 1 root root     1004 Aug 21  2023  [01;32mjson-patch-jsondiff[0m
+-rwxr-xr-x 1 root root      956 Nov 24  2023  [01;32mpybabel-python3[0m
+lrwxrwxrwx 1 root root       25 Nov 24  2023  [01;36mpybabel[0m -> [01;32m/etc/alternatives/pybabel[0m
+-rwxr-xr-x 1 root root      969 Nov 24  2023  [01;32mpyserial-ports[0m
+-rwxr-xr-x 1 root root      975 Nov 24  2023  [01;32mpyserial-miniterm[0m
+-rwxr-xr-x 1 root root      24K Dec  6  2023  [01;32mdeb-systemd-helper[0m
+-rwxr-xr-x 1 root root     7.0K Dec  6  2023  [01;32mdeb-systemd-invoke[0m
+-rwxr-xr-x 1 root root     9.3K Dec 12  2023  [01;32mdh_installxmlcatalogs[0m
+-rwxr-xr-x 1 root root      13K Dec 18  2023  [01;32mssh-copy-id[0m
+-rwxr-xr-x 1 root root      984 Jan  2  2024  [01;32mautomat-visualize3[0m
+-rwxr-xr-x 1 root root     3.9K Jan 21  2024  [01;32mfakeroot-tcp[0m
+-rwxr-xr-x 1 root root     4.0K Jan 21  2024  [01;32mfakeroot-sysv[0m
+lrwxrwxrwx 1 root root       26 Jan 21  2024  [01;36mfakeroot[0m -> [01;32m/etc/alternatives/fakeroot[0m
+-rwxr-xr-x 1 root root      35K Jan 21  2024  [01;32mfaked-tcp[0m
+-rwxr-xr-x 1 root root      31K Jan 21  2024  [01;32mfaked-sysv[0m
+lrwxrwxrwx 1 root root       28 Jan 31  2024  [01;36mx86_64-linux-gnu-lto-dump[0m -> [01;32mx86_64-linux-gnu-lto-dump-13[0m
+lrwxrwxrwx 1 root root       29 Jan 31  2024  [01;36mx86_64-linux-gnu-gcov-tool[0m -> [01;32mx86_64-linux-gnu-gcov-tool-13[0m
+lrwxrwxrwx 1 root root       29 Jan 31  2024  [01;36mx86_64-linux-gnu-gcov-dump[0m -> [01;32mx86_64-linux-gnu-gcov-dump-13[0m
+lrwxrwxrwx 1 root root       24 Jan 31  2024  [01;36mx86_64-linux-gnu-gcov[0m -> [01;32mx86_64-linux-gnu-gcov-13[0m
+lrwxrwxrwx 1 root root       30 Jan 31  2024  [01;36mx86_64-linux-gnu-gcc-ranlib[0m -> [01;32mx86_64-linux-gnu-gcc-ranlib-13[0m
+lrwxrwxrwx 1 root root       26 Jan 31  2024  [01;36mx86_64-linux-gnu-gcc-nm[0m -> [01;32mx86_64-linux-gnu-gcc-nm-13[0m
+lrwxrwxrwx 1 root root       26 Jan 31  2024  [01;36mx86_64-linux-gnu-gcc-ar[0m -> [01;32mx86_64-linux-gnu-gcc-ar-13[0m
+lrwxrwxrwx 1 root root       23 Jan 31  2024  [01;36mx86_64-linux-gnu-gcc[0m -> [01;32mx86_64-linux-gnu-gcc-13[0m
+lrwxrwxrwx 1 root root       23 Jan 31  2024  [01;36mx86_64-linux-gnu-g++[0m -> [01;32mx86_64-linux-gnu-g++-13[0m
+lrwxrwxrwx 1 root root       23 Jan 31  2024  [01;36mx86_64-linux-gnu-cpp[0m -> [01;32mx86_64-linux-gnu-cpp-13[0m
+lrwxrwxrwx 1 root root       11 Jan 31  2024  [01;36mlto-dump[0m -> [01;32mlto-dump-13[0m
+lrwxrwxrwx 1 root root       12 Jan 31  2024  [01;36mgcov-tool[0m -> [01;32mgcov-tool-13[0m
+lrwxrwxrwx 1 root root       12 Jan 31  2024  [01;36mgcov-dump[0m -> [01;32mgcov-dump-13[0m
+lrwxrwxrwx 1 root root        7 Jan 31  2024  [01;36mgcov[0m -> [01;32mgcov-13[0m
+lrwxrwxrwx 1 root root       13 Jan 31  2024  [01;36mgcc-ranlib[0m -> [01;32mgcc-ranlib-13[0m
+lrwxrwxrwx 1 root root        9 Jan 31  2024  [01;36mgcc-nm[0m -> [01;32mgcc-nm-13[0m
+lrwxrwxrwx 1 root root        9 Jan 31  2024  [01;36mgcc-ar[0m -> [01;32mgcc-ar-13[0m
+lrwxrwxrwx 1 root root        6 Jan 31  2024  [01;36mgcc[0m -> [01;32mgcc-13[0m
+lrwxrwxrwx 1 root root        6 Jan 31  2024  [01;36mg++[0m -> [01;32mg++-13[0m
+lrwxrwxrwx 1 root root        6 Jan 31  2024  [01;36mcpp[0m -> [01;32mcpp-13[0m
+lrwxrwxrwx 1 root root       20 Jan 31  2024  [01;36mcc[0m -> [01;32m/etc/alternatives/cc[0m
+lrwxrwxrwx 1 root root       21 Jan 31  2024  [01;36mc++[0m -> [01;32m/etc/alternatives/c++[0m
+-rwxr-xr-x 1 root root      215 Feb  2  2024  [01;32mpygmentize[0m
+-rwxr-xr-x 1 root root     1.2K Feb  4  2024  [01;32msensible-terminal[0m
+-rwxr-xr-x 1 root root      921 Feb  4  2024  [01;32msensible-pager[0m
+-rwxr-xr-x 1 root root     1.6K Feb  4  2024  [01;32msensible-editor[0m
+-rwxr-xr-x 1 root root     1.6K Feb  4  2024  [01;32msensible-browser[0m
+-rwxr-xr-x 1 root root     2.4K Feb  4  2024  [01;32mselect-editor[0m
+-rwxr-xr-x 1 root root     2.1K Feb 10  2024  [01;32mwifi-status[0m
+-rwxr-xr-x 1 root root     2.6K Feb 10  2024  [01;32mvigpg[0m
+-rwxr-xr-x 1 root root     1.2K Feb 10  2024  [01;32mpurge-old-kernels[0m
+-rwxr-xr-x 1 root root     1.9K Feb 10  2024  [01;32mmanifest[0m
+-rwxr-xr-x 1 root root      960 Feb 10  2024  [01;32mctail[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol9[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol8[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol7[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol6[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol5[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol4[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol3[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mcol2[0m -> [01;32mcol1[0m
+-rwxr-xr-x 1 root root      963 Feb 10  2024  [01;32mcol1[0m
+-rwxr-xr-x 1 root root      12K Feb 10  2024  [01;32mbyobu-ulevel[0m
+-rwxr-xr-x 1 root root     4.6K Feb 10  2024  [01;32mbyobu-ugraph[0m
+lrwxrwxrwx 1 root root        5 Feb 10  2024  [01;36mbyobu-tmux[0m -> [01;32mbyobu[0m
+-rwxr-xr-x 1 root root     1.2K Feb 10  2024  [01;32mbyobu-status-detail[0m
+-rwxr-xr-x 1 root root     5.9K Feb 10  2024  [01;32mbyobu-status[0m
+-rwxr-xr-x 1 root root     1.3K Feb 10  2024  [01;32mbyobu-silent[0m
+-rwxr-xr-x 1 root root     1.7K Feb 10  2024  [01;32mbyobu-shell[0m
+-rwxr-xr-x 1 root root     1012 Feb 10  2024  [01;32mbyobu-select-session[0m
+-rwxr-xr-x 1 root root     5.1K Feb 10  2024  [01;32mbyobu-select-profile[0m
+-rwxr-xr-x 1 root root     1.5K Feb 10  2024  [01;32mbyobu-select-backend[0m
+lrwxrwxrwx 1 root root        5 Feb 10  2024  [01;36mbyobu-screen[0m -> [01;32mbyobu[0m
+-rwxr-xr-x 1 root root     3.3K Feb 10  2024  [01;32mbyobu-reconnect-sockets[0m
+-rwxr-xr-x 1 root root     1.4K Feb 10  2024  [01;32mbyobu-quiet[0m
+-rwxr-xr-x 1 root root     1.2K Feb 10  2024  [01;32mbyobu-prompt[0m
+-rwxr-xr-x 1 root root     3.3K Feb 10  2024  [01;32mbyobu-layout[0m
+-rwxr-xr-x 1 root root     1.6K Feb 10  2024  [01;32mbyobu-launcher-uninstall[0m
+-rwxr-xr-x 1 root root     2.5K Feb 10  2024  [01;32mbyobu-launcher-install[0m
+-rwxr-xr-x 1 root root     1.9K Feb 10  2024  [01;32mbyobu-launcher[0m
+-rwxr-xr-x 1 root root     3.3K Feb 10  2024  [01;32mbyobu-launch[0m
+-rwxr-xr-x 1 root root     1.5K Feb 10  2024  [01;32mbyobu-keybindings[0m
+-rwxr-xr-x 1 root root     7.1K Feb 10  2024  [01;32mbyobu-janitor[0m
+-rwxr-xr-x 1 root root     1.4K Feb 10  2024  [01;32mbyobu-export[0m
+-rwxr-xr-x 1 root root     1.5K Feb 10  2024  [01;32mbyobu-enable-prompt[0m
+-rwxr-xr-x 1 root root     1.2K Feb 10  2024  [01;32mbyobu-enable[0m
+-rwxr-xr-x 1 root root     1.4K Feb 10  2024  [01;32mbyobu-disable-prompt[0m
+-rwxr-xr-x 1 root root     1.3K Feb 10  2024  [01;32mbyobu-disable[0m
+-rwxr-xr-x 1 root root     4.7K Feb 10  2024  [01;32mbyobu-ctrl-a[0m
+-rwxr-xr-x 1 root root      996 Feb 10  2024  [01;32mbyobu-config[0m
+-rwxr-xr-x 1 root root     8.5K Feb 10  2024  [01;32mbyobu[0m
+lrwxrwxrwx 1 root root        4 Feb 10  2024  [01;36mNF[0m -> [01;32mcol1[0m
+lrwxrwxrwx 1 root root       18 Feb 12  2024  [01;36munattended-upgrades[0m -> [01;32munattended-upgrade[0m
+-rwxr-xr-x 1 root root      98K Feb 12  2024  [01;32munattended-upgrade[0m
+-rwxr-xr-x 1 root root       89 Feb 17  2024  [01;32mred[0m
+-rwxr-xr-x 1 root root      59K Feb 17  2024  [01;32med[0m
+-rwxr-xr-x 1 root root      41K Feb 26  2024  [01;32msetupcon[0m
+-rwxr-xr-x 1 root root     148K Feb 26  2024  [01;32mckbcomp[0m
+-rwxr-xr-x 1 root root     3.1K Mar  1  2024  [01;32mmigrate-pubring-from-classic-gpg[0m
+-rwxr-xr-x 1 root root      48K Mar 30  2024  [01;32minstall-info[0m
+lrwxrwxrwx 1 root root       29 Mar 30  2024  [01;36minfobrowser[0m -> [01;32m/etc/alternatives/infobrowser[0m
+-rwxr-xr-x 1 root root     242K Mar 30  2024  [01;32minfo[0m
+lrwxrwxrwx 1 root root       12 Mar 30  2024  [01;36mginstall-info[0m -> [01;32minstall-info[0m
+-rwxr-sr-x 1 root crontab   39K Mar 31  2024  [30;43mcrontab[0m
+lrwxrwxrwx 1 root root       22 Mar 31  2024  [01;36mview[0m -> [01;32m/etc/alternatives/view[0m
+lrwxrwxrwx 1 root root       20 Mar 31  2024  [01;36mvi[0m -> [01;32m/etc/alternatives/vi[0m
+lrwxrwxrwx 1 root root       23 Mar 31  2024  [01;36mrview[0m -> [01;32m/etc/alternatives/rview[0m
+lrwxrwxrwx 1 root root       20 Mar 31  2024  [01;36mex[0m -> [01;32m/etc/alternatives/ex[0m
+lrwxrwxrwx 1 root root       24 Mar 31  2024  [01;36meditor[0m -> [01;32m/etc/alternatives/editor[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-validate[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-scan[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-query[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-pattern[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-match[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-list[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfc-conflist[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32mfc-cat[0m
+-rwxr-xr-x 1 root root      23K Mar 31  2024  [01;32mfc-cache[0m
+-rwxr-xr-x 1 root root     6.8K Mar 31  2024  [01;32mgawkbug[0m
+-rwxr-xr-x 1 root root     723K Mar 31  2024  [01;32mgawk[0m
+-rwxr-xr-x 1 root root      31K Mar 31  2024  [01;32mfile[0m
+-rwxr-xr-x 1 root root      31K Mar 31  2024  [01;32mwhiptail[0m
+lrwxrwxrwx 1 root root        4 Mar 31  2024  [01;36mrbash[0m -> [01;32mbash[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mclear_console[0m
+-rwxr-xr-x 1 root root     6.9K Mar 31  2024  [01;32mbashbug[0m
+-rwxr-xr-x 1 root root     1.4M Mar 31  2024  [01;32mbash[0m
+lrwxrwxrwx 1 root root        4 Mar 31  2024  [01;36msh[0m -> [01;32mdash[0m
+-rwxr-xr-x 1 root root     127K Mar 31  2024  [01;32mdash[0m
+-rwxr-xr-x 1 root root     1.1K Mar 31  2024  [01;32mwhich.debianutils[0m
+lrwxrwxrwx 1 root root       23 Mar 31  2024  [01;36mwhich[0m -> [01;32m/etc/alternatives/which[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mtempfile[0m
+-rwxr-xr-x 1 root root      11K Mar 31  2024  [01;32msavelog[0m
+-rwxr-xr-x 1 root root      27K Mar 31  2024  [01;32mrun-parts[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mischroot[0m
+-rwxr-xr-x 1 root root     727K Mar 31  2024  [01;32mtroff[0m
+-rwxr-xr-x 1 root root     135K Mar 31  2024  [01;32mtbl[0m
+-rwxr-xr-x 1 root root      35K Mar 31  2024  [01;32msoelim[0m
+-rwxr-xr-x 1 root root      59K Mar 31  2024  [01;32mpreconv[0m
+-rwxr-xr-x 1 root root     197K Mar 31  2024  [01;32mpic[0m
+-rwxr-xr-x 1 root root     5.6K Mar 31  2024  [01;32mnroff[0m
+-rwxr-xr-x 1 root root      913 Mar 31  2024  [01;32mneqn[0m
+lrwxrwxrwx 1 root root        3 Mar 31  2024  [01;36mgtbl[0m -> [01;32mtbl[0m
+-rwxr-xr-x 1 root root     119K Mar 31  2024  [01;32mgrotty[0m
+-rwxr-xr-x 1 root root     163K Mar 31  2024  [01;32mgrops[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32mgrog[0m
+-rwxr-xr-x 1 root root      95K Mar 31  2024  [01;32mgroff[0m
+lrwxrwxrwx 1 root root        3 Mar 31  2024  [01;36mgpic[0m -> [01;32mpic[0m
+lrwxrwxrwx 1 root root        3 Mar 31  2024  [01;36mgeqn[0m -> [01;32meqn[0m
+-rwxr-xr-x 1 root root     189K Mar 31  2024  [01;32meqn[0m
+-rwxr-xr-x 1 root root      528 Mar 31  2024  [01;32municode_stop[0m
+-rwxr-xr-x 1 root root     2.8K Mar 31  2024  [01;32municode_start[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32msplitfont[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32mshowkey[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32mshowconsolefont[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32msetmetamode[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32msetlogcons[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32msetleds[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32msetkeycodes[0m
+-rwxr-xr-x 1 root root      55K Mar 31  2024  [01;32msetfont[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mscreendump[0m
+-rwxr-xr-x 1 root root      27K Mar 31  2024  [01;32mresizecons[0m
+-rwxr-xr-x 1 root root      23K Mar 31  2024  [01;32mpsfxtable[0m
+lrwxrwxrwx 1 root root        9 Mar 31  2024  [01;36mpsfstriptable[0m -> [01;32mpsfxtable[0m
+lrwxrwxrwx 1 root root        9 Mar 31  2024  [01;36mpsfgettable[0m -> [01;32mpsfxtable[0m
+lrwxrwxrwx 1 root root        9 Mar 31  2024  [01;36mpsfaddtable[0m -> [01;32mpsfxtable[0m
+-rwxr-xr-x 1 root root      23K Mar 31  2024  [01;32mopenvt[0m
+-rwxr-xr-x 1 root root      16K Mar 31  2024  [01;32mmk_modmap[0m
+-rwxr-xr-x 1 root root      31K Mar 31  2024  [01;32mmapscrn[0m
+-rwxr-xr-x 1 root root      35K Mar 31  2024  [01;32mloadunimap[0m
+-rwxr-xr-x 1 root root     203K Mar 31  2024  [01;32mloadkeys[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32mkbdinfo[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mkbd_mode[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mgetkeycodes[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mfgconsole[0m
+-rwxr-xr-x 1 root root     163K Mar 31  2024  [01;32mdumpkeys[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mdeallocvt[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mcodepage[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mchvt[0m
+-rwxr-xr-x 1 root root     958K Mar 31  2024  [01;32mlshw[0m
+-rwxr-xr-x 1 root root     172K Mar 31  2024  [01;32mlsof[0m
+-rwxr-xr-x 1 root root      59K Mar 31  2024  [01;32mpinentry-curses[0m
+lrwxrwxrwx 1 root root       26 Mar 31  2024  [01;36mpinentry[0m -> [01;32m/etc/alternatives/pinentry[0m
+lrwxrwxrwx 1 root root        6 Mar 31  2024  [01;36mpstree.x11[0m -> [01;32mpstree[0m
+-rwxr-xr-x 1 root root      36K Mar 31  2024  [01;32mpstree[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mpslog[0m
+-rwxr-xr-x 1 root root      19K Mar 31  2024  [01;32mprtstat[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2024  [01;32mpeekfd[0m
+-rwxr-xr-x 1 root root      32K Mar 31  2024  [01;32mkillall[0m
+-rwxr-xr-x 1 root root      40K Mar 31  2024  [01;32mfuser[0m
+-rwxr-xr-x 1 root root      23K Mar 31  2024  [01;32msession-migration[0m
+-rwxr-xr-x 1 root root      75K Apr  1  2024  [01;32mupdate-mime-database[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32myes[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mwhoami[0m
+-rwxr-xr-x 1 root root      59K Apr  5  2024  [01;32mwho[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mwc[0m
+-rwxr-xr-x 1 root root     139K Apr  5  2024  [01;32mvdir[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32musers[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32munlink[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32muniq[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32munexpand[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32muname[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mtty[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mtsort[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mtruncate[0m
+-rwxr-xr-x 1 root root      27K Apr  5  2024  [01;32mtrue[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mtr[0m
+-rwxr-xr-x 1 root root      95K Apr  5  2024  [01;32mtouch[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mtimeout[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mtest[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mtee[0m
+-rwxr-xr-x 1 root root      63K Apr  5  2024  [01;32mtail[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mtac[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32msync[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32msum[0m
+-rwxr-xr-x 1 root root      79K Apr  5  2024  [01;32mstty[0m
+-rwxr-xr-x 1 root root      51K Apr  5  2024  [01;32mstdbuf[0m
+-rwxr-xr-x 1 root root      87K Apr  5  2024  [01;32mstat[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32msplit[0m
+-rwxr-xr-x 1 root root     103K Apr  5  2024  [01;32msort[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32msleep[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mshuf[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mshred[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32msha512sum[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32msha384sum[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32msha256sum[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32msha224sum[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32msha1sum[0m
+-rwxr-xr-x 1 root root      51K Apr  5  2024  [01;32mseq[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mruncon[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mrmdir[0m
+-rwxr-xr-x 1 root root      59K Apr  5  2024  [01;32mrm[0m
+-rwxr-xr-x 1 root root      43K Apr  5  2024  [01;32mrealpath[0m
+-rwxr-xr-x 1 root root      43K Apr  5  2024  [01;32mreadlink[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mpwd[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mptx[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mprintf[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mprintenv[0m
+-rwxr-xr-x 1 root root      71K Apr  5  2024  [01;32mpr[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mpinky[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mpathchk[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mpaste[0m
+-rwxr-xr-x 1 root root      71K Apr  5  2024  [01;32mod[0m
+-rwxr-xr-x 1 root root      59K Apr  5  2024  [01;32mnumfmt[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mnproc[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mnohup[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mnl[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mnice[0m
+-rwxr-xr-x 1 root root     135K Apr  5  2024  [01;32mmv[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mmktemp[0m
+-rwxr-xr-x 1 root root      43K Apr  5  2024  [01;32mmknod[0m
+-rwxr-xr-x 1 root root      43K Apr  5  2024  [01;32mmkfifo[0m
+-rwxr-xr-x 1 root root      75K Apr  5  2024  [01;32mmkdir[0m
+lrwxrwxrwx 1 root root        6 Apr  5  2024  [01;36mmd5sum.textutils[0m -> [01;32mmd5sum[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mmd5sum[0m
+-rwxr-xr-x 1 root root     139K Apr  5  2024  [01;32mls[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mlogname[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mln[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mlink[0m
+-rwxr-xr-x 1 root root      51K Apr  5  2024  [01;32mjoin[0m
+-rwxr-xr-x 1 root root     143K Apr  5  2024  [01;32minstall[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mid[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mhostid[0m
+-rwxr-xr-x 1 root root      43K Apr  5  2024  [01;32mhead[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mgroups[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mfold[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mfmt[0m
+-rwxr-xr-x 1 root root      27K Apr  5  2024  [01;32mfalse[0m
+-rwxr-xr-x 1 root root      63K Apr  5  2024  [01;32mfactor[0m
+-rwxr-xr-x 1 root root      43K Apr  5  2024  [01;32mexpr[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mexpand[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32menv[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mecho[0m
+-rwxr-xr-x 1 root root      99K Apr  5  2024  [01;32mdu[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mdirname[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mdircolors[0m
+-rwxr-xr-x 1 root root     139K Apr  5  2024  [01;32mdir[0m
+-rwxr-xr-x 1 root root      88K Apr  5  2024  [01;32mdf[0m
+-rwxr-xr-x 1 root root      71K Apr  5  2024  [01;32mdd[0m
+-rwxr-xr-x 1 root root     107K Apr  5  2024  [01;32mdate[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mcut[0m
+-rwxr-xr-x 1 root root      51K Apr  5  2024  [01;32mcsplit[0m
+-rwxr-xr-x 1 root root     139K Apr  5  2024  [01;32mcp[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mcomm[0m
+-rwxr-xr-x 1 root root     103K Apr  5  2024  [01;32mcksum[0m
+-rwxr-xr-x 1 root root      59K Apr  5  2024  [01;32mchown[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mchmod[0m
+-rwxr-xr-x 1 root root      59K Apr  5  2024  [01;32mchgrp[0m
+-rwxr-xr-x 1 root root      59K Apr  5  2024  [01;32mchcon[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mcat[0m
+-rwxr-xr-x 1 root root      47K Apr  5  2024  [01;32mbasenc[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32mbasename[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mbase64[0m
+-rwxr-xr-x 1 root root      39K Apr  5  2024  [01;32mbase32[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024  [01;32mb2sum[0m
+-rwxr-xr-x 1 root root      35K Apr  5  2024  [01;32march[0m
+-rwxr-xr-x 1 root root      55K Apr  5  2024 [01;32m'['[0m
+-rwxr-xr-x 1 root root      125 Apr  5  2024  [01;32mperldoc[0m
+-rwxr-xr-x 1 root root      91K Apr  8  2024  [01;32mbc[0m
+-rwxr-xr-x 1 root root     139K Apr  8  2024  [01;32mappstreamcli[0m
+-rwxr-xr-x 1 root root      48K Apr  8  2024  [01;32mwhatis[0m
+-rwxr-xr-x 1 root root      27K Apr  8  2024  [01;32mmanpath[0m
+-rwxr-xr-x 1 root root     144K Apr  8  2024  [01;32mmandb[0m
+-rwxr-xr-x 1 root root      36K Apr  8  2024  [01;32mman-recode[0m
+-rwxr-xr-x 1 root root     126K Apr  8  2024  [01;32mman[0m
+-rwxr-xr-x 1 root root     100K Apr  8  2024  [01;32mlexgrog[0m
+-rwxr-xr-x 1 root root      31K Apr  8  2024  [01;32mcatman[0m
+lrwxrwxrwx 1 root root        6 Apr  8  2024  [01;36mapropos[0m -> [01;32mwhatis[0m
+-rwxr-xr-x 1 root root      51K Apr  8  2024  [01;32msdiff[0m
+-rwxr-xr-x 1 root root      59K Apr  8  2024  [01;32mdiff3[0m
+-rwxr-xr-x 1 root root     135K Apr  8  2024  [01;32mdiff[0m
+-rwxr-xr-x 1 root root      43K Apr  8  2024  [01;32mcmp[0m
+-rwxr-xr-x 1 root root      27K Apr  8  2024  [01;32mubuntu-distro-info[0m
+lrwxrwxrwx 1 root root       18 Apr  8  2024  [01;36mdistro-info[0m -> [01;32mubuntu-distro-info[0m
+-rwxr-xr-x 1 root root      31K Apr  8  2024  [01;32mdebian-distro-info[0m
+-rwxr-xr-x 1 root root      63K Apr  8  2024  [01;32mxargs[0m
+-rwxr-xr-x 1 root root     200K Apr  8  2024  [01;32mfind[0m
+-rwsr-xr-x 1 root root      39K Apr  8  2024  [37;41mfusermount3[0m
+lrwxrwxrwx 1 root root       11 Apr  8  2024  [01;36mfusermount[0m -> [37;41mfusermount3[0m
+-rwxr-xr-x 1 root root      35K Apr  8  2024  [01;32mngettext[0m
+-rwxr-xr-x 1 root root     5.1K Apr  8  2024  [01;32mgettext.sh[0m
+-rwxr-xr-x 1 root root      35K Apr  8  2024  [01;32mgettext[0m
+-rwxr-xr-x 1 root root      35K Apr  8  2024  [01;32menvsubst[0m
+-rwxr-xr-x 1 root root     183K Apr  8  2024  [01;32mgrep[0m
+-rwxr-xr-x 1 root root       41 Apr  8  2024  [01;32mfgrep[0m
+-rwxr-xr-x 1 root root       41 Apr  8  2024  [01;32megrep[0m
+lrwxrwxrwx 1 root root        8 Apr  8  2024  [01;36mypdomainname[0m -> [01;32mhostname[0m
+lrwxrwxrwx 1 root root        8 Apr  8  2024  [01;36mnisdomainname[0m -> [01;32mhostname[0m
+-rwxr-xr-x 1 root root      23K Apr  8  2024  [01;32mhostname[0m
+lrwxrwxrwx 1 root root        8 Apr  8  2024  [01;36mdomainname[0m -> [01;32mhostname[0m
+lrwxrwxrwx 1 root root        8 Apr  8  2024  [01;36mdnsdomainname[0m -> [01;32mhostname[0m
+-rwxr-xr-x 1 root root     4.8K Apr  8  2024  [01;32mmake-first-existing-target[0m
+-rwxr-xr-x 1 root root     254K Apr  8  2024  [01;32mmake[0m
+lrwxrwxrwx 1 root root        4 Apr  8  2024  [01;36mgmake[0m -> [01;32mmake[0m
+lrwxrwxrwx 1 root root       22 Apr  8  2024  [01;36mnawk[0m -> [01;32m/etc/alternatives/nawk[0m
+-rwxr-xr-x 1 root root     167K Apr  8  2024  [01;32mmawk[0m
+lrwxrwxrwx 1 root root       21 Apr  8  2024  [01;36mawk[0m -> [01;32m/etc/alternatives/awk[0m
+-rwxr-xr-x 1 root root      27K Apr  8  2024  [01;32mtset[0m
+-rwxr-xr-x 1 root root      27K Apr  8  2024  [01;32mtput[0m
+-rwxr-xr-x 1 root root      23K Apr  8  2024  [01;32mtoe[0m
+-rwxr-xr-x 1 root root      91K Apr  8  2024  [01;32mtic[0m
+-rwxr-xr-x 1 root root      19K Apr  8  2024  [01;32mtabs[0m
+lrwxrwxrwx 1 root root        4 Apr  8  2024  [01;36mreset[0m -> [01;32mtset[0m
+lrwxrwxrwx 1 root root        3 Apr  8  2024  [01;36minfotocap[0m -> [01;32mtic[0m
+-rwxr-xr-x 1 root root      67K Apr  8  2024  [01;32minfocmp[0m
+-rwxr-xr-x 1 root root      15K Apr  8  2024  [01;32mclear[0m
+lrwxrwxrwx 1 root root        3 Apr  8  2024  [01;36mcaptoinfo[0m -> [01;32mtic[0m
+lrwxrwxrwx 1 root root       24 Apr  8  2024  [01;36mnetcat[0m -> [01;32m/etc/alternatives/netcat[0m
+-rwxr-xr-x 1 root root      39K Apr  8  2024  [01;32mnc.openbsd[0m
+lrwxrwxrwx 1 root root       20 Apr  8  2024  [01;36mnc[0m -> [01;32m/etc/alternatives/nc[0m
+-rwxr-xr-x 1 root root     183K Apr  8  2024  [01;32mpatch[0m
+-rwxr-xr-x 1 root root      95K Apr  8  2024  [01;32mrpcgen[0m
+-rwxr-xr-x 1 root root     111K Apr  8  2024  [01;32msed[0m
+-rwxr-xr-x 1 root root     148K Apr  8  2024  [01;32munsquashfs[0m
+lrwxrwxrwx 1 root root       10 Apr  8  2024  [01;36msqfstar[0m -> [01;32mmksquashfs[0m
+lrwxrwxrwx 1 root root       10 Apr  8  2024  [01;36msqfscat[0m -> [01;32munsquashfs[0m
+-rwxr-xr-x 1 root root     287K Apr  8  2024  [01;32mmksquashfs[0m
+lrwxrwxrwx 1 root root       16 Apr  8  2024  [01;36mpidof[0m -> [01;32m../sbin/killall5[0m
+-rwxr-xr-x 1 root root     422K Apr  8  2024  [01;32mtar[0m
+-rwxr-xr-x 1 root root      27K Apr  8  2024  [01;32mtime[0m
+-rwxr-xr-x 1 root root      55K Apr  8  2024  [01;32mxauth[0m
+-rwxr-xr-x 1 root root      27K Apr  8  2024  [01;32mxdg-user-dirs-update[0m
+-rwxr-xr-x 1 root root      234 Apr  8  2024  [01;32mxdg-user-dir[0m
+lrwxrwxrwx 1 root root        1 Apr  8  2024  [01;36mX11[0m -> [01;34m.[0m
+-rwxr-xr-x 1 root root     2.8K Apr  8  2024  [01;32meatmydata[0m
+lrwxrwxrwx 1 root root       23 Apr  9  2024  [01;36mpager[0m -> [01;32m/etc/alternatives/pager[0m
+-rwxr-xr-x 1 root root     1.8K Apr 12  2024  [01;32mdebconf-show[0m
+-rwxr-xr-x 1 root root     3.2K Apr 12  2024  [01;32mdebconf-set-selections[0m
+-rwxr-xr-x 1 root root      668 Apr 12  2024  [01;32mdebconf-escape[0m
+-rwxr-xr-x 1 root root     1.7K Apr 12  2024  [01;32mdebconf-copydb[0m
+-rwxr-xr-x 1 root root      623 Apr 12  2024  [01;32mdebconf-communicate[0m
+-rwxr-xr-x 1 root root      12K Apr 12  2024  [01;32mdebconf-apt-progress[0m
+-rwxr-xr-x 1 root root     2.9K Apr 12  2024  [01;32mdebconf[0m
+-rwxr-xr-x 1 root root     2.3K Apr 18  2024  [01;32mapport-bug[0m
+-rwxr-xr-x 1 root root      24K Apr 28  2024  [01;32mlesskey[0m
+lrwxrwxrwx 1 root root        8 Apr 28  2024  [01;36mlessfile[0m -> [01;32mlesspipe[0m
+-rwxr-xr-x 1 root root      15K Apr 28  2024  [01;32mlessecho[0m
+-rwxr-xr-x 1 root root     191K Apr 28  2024  [01;32mless[0m
+-rwxr-xr-x 1 root root      15K Apr 28  2024  [01;32mlsattr[0m
+-rwxr-xr-x 1 root root      15K Apr 28  2024  [01;32mchattr[0m
+lrwxrwxrwx 1 root root        6 May 30  2024  [01;36msg[0m -> [37;41mnewgrp[0m
+-rwsr-xr-x 1 root root      63K May 30  2024  [37;41mpasswd[0m
+-rwsr-xr-x 1 root root      40K May 30  2024  [37;41mnewgrp[0m
+-rwxr-xr-x 1 root root      52K May 30  2024  [01;32mlogin[0m
+-rwxr-xr-x 1 root root      28K May 30  2024  [01;32mlastlog[0m
+-rwsr-xr-x 1 root root      75K May 30  2024  [37;41mgpasswd[0m
+-rwxr-xr-x 1 root root      23K May 30  2024  [01;32mfaillog[0m
+-rwxr-sr-x 1 root shadow    27K May 30  2024  [30;43mexpiry[0m
+-rwsr-xr-x 1 root root      44K May 30  2024  [37;41mchsh[0m
+-rwsr-xr-x 1 root root      72K May 30  2024  [37;41mchfn[0m
+-rwxr-sr-x 1 root shadow    71K May 30  2024  [30;43mchage[0m
+-rwxr-xr-x 1 root root     460K Jun 19  2024  [01;32mwget[0m
+-rwxr-xr-x 1 root root     1.1M Jul 10  2024  [01;32mtmux[0m
+-rwxr-xr-x 1 root root      59K Jul 17  2024  [01;32mupdate-alternatives[0m
+-rwxr-xr-x 1 root root     3.2K Jul 17  2024  [01;32mdpkg-vendor[0m
+-rwxr-xr-x 1 root root      43K Jul 17  2024  [01;32mdpkg-trigger[0m
+-rwxr-xr-x 1 root root      51K Jul 17  2024  [01;32mdpkg-statoverride[0m
+-rwxr-xr-x 1 root root      99K Jul 17  2024  [01;32mdpkg-split[0m
+-rwxr-xr-x 1 root root      24K Jul 17  2024  [01;32mdpkg-source[0m
+-rwxr-xr-x 1 root root      32K Jul 17  2024  [01;32mdpkg-shlibdeps[0m
+-rwxr-xr-x 1 root root     9.2K Jul 17  2024  [01;32mdpkg-scansources[0m
+-rwxr-xr-x 1 root root     8.5K Jul 17  2024  [01;32mdpkg-scanpackages[0m
+-rwxr-xr-x 1 root root     4.1K Jul 17  2024  [01;32mdpkg-realpath[0m
+-rwxr-xr-x 1 root root     135K Jul 17  2024  [01;32mdpkg-query[0m
+-rwxr-xr-x 1 root root     4.9K Jul 17  2024  [01;32mdpkg-parsechangelog[0m
+-rwxr-xr-x 1 root root     6.7K Jul 17  2024  [01;32mdpkg-name[0m
+-rwxr-xr-x 1 root root     8.9K Jul 17  2024  [01;32mdpkg-mergechangelogs[0m
+-rwxr-xr-x 1 root root      21K Jul 17  2024  [01;32mdpkg-maintscript-helper[0m
+-rwxr-xr-x 1 root root      11K Jul 17  2024  [01;32mdpkg-gensymbols[0m
+-rwxr-xr-x 1 root root      15K Jul 17  2024  [01;32mdpkg-gencontrol[0m
+-rwxr-xr-x 1 root root      18K Jul 17  2024  [01;32mdpkg-genchanges[0m
+-rwxr-xr-x 1 root root      19K Jul 17  2024  [01;32mdpkg-genbuildinfo[0m
+-rwxr-xr-x 1 root root     119K Jul 17  2024  [01;32mdpkg-divert[0m
+-rwxr-xr-x 1 root root     2.8K Jul 17  2024  [01;32mdpkg-distaddfile[0m
+-rwxr-xr-x 1 root root     143K Jul 17  2024  [01;32mdpkg-deb[0m
+-rwxr-xr-x 1 root root     7.5K Jul 17  2024  [01;32mdpkg-checkbuilddeps[0m
+-rwxr-xr-x 1 root root     1.9K Jul 17  2024  [01;32mdpkg-buildtree[0m
+-rwxr-xr-x 1 root root      35K Jul 17  2024  [01;32mdpkg-buildpackage[0m
+-rwxr-xr-x 1 root root     8.2K Jul 17  2024  [01;32mdpkg-buildflags[0m
+-rwxr-xr-x 1 root root     1.8K Jul 17  2024  [01;32mdpkg-buildapi[0m
+-rwxr-xr-x 1 root root      15K Jul 17  2024  [01;32mdpkg-architecture[0m
+-rwxr-xr-x 1 root root     311K Jul 17  2024  [01;32mdpkg[0m
+-rwxr-xr-x 1 root root     1.5K Jul 30  2024  [01;32mssh-argv0[0m
+lrwxrwxrwx 1 root root       34 Aug  7  2024  [01;36mx86_64-linux-gnu-python3-config[0m -> [01;32mx86_64-linux-gnu-python3.12-config[0m
+lrwxrwxrwx 1 root root       17 Aug  7  2024  [01;36mpython3-config[0m -> [01;32mpython3.12-config[0m
+lrwxrwxrwx 1 root root       10 Aug  7  2024  [01;36mpython3[0m -> [01;32mpython3.12[0m
+lrwxrwxrwx 1 root root       13 Aug  7  2024  [01;36mpygettext3[0m -> [01;32mpygettext3.12[0m
+lrwxrwxrwx 1 root root        9 Aug  7  2024  [01;36mpydoc3[0m -> [01;32mpydoc3.12[0m
+lrwxrwxrwx 1 root root       31 Aug  7  2024  [01;36mpy3versions[0m -> [01;32m../share/python3/py3versions.py[0m
+-rwxr-xr-x 1 root root      13K Aug  7  2024  [01;32mpy3compile[0m
+-rwxr-xr-x 1 root root     7.7K Aug  7  2024  [01;32mpy3clean[0m
+lrwxrwxrwx 1 root root        7 Aug  7  2024  [01;36mpdb3[0m -> [01;32mpdb3.12[0m
+-rwxr-xr-x 1 root root     1.3K Aug  9  2024  [01;32mbzmore[0m
+lrwxrwxrwx 1 root root        6 Aug  9  2024  [01;36mbzless[0m -> [01;32mbzmore[0m
+-rwxr-xr-x 1 root root      19K Aug  9  2024  [01;32mbzip2recover[0m
+-rwxr-xr-x 3 root root      39K Aug  9  2024  [01;32mbzip2[0m
+-rwxr-xr-x 1 root root     3.7K Aug  9  2024  [01;32mbzgrep[0m
+lrwxrwxrwx 1 root root        6 Aug  9  2024  [01;36mbzfgrep[0m -> [01;32mbzgrep[0m
+lrwxrwxrwx 1 root root        6 Aug  9  2024  [01;36mbzegrep[0m -> [01;32mbzgrep[0m
+-rwxr-xr-x 1 root root     2.2K Aug  9  2024  [01;32mbzdiff[0m
+lrwxrwxrwx 1 root root        6 Aug  9  2024  [01;36mbzcmp[0m -> [01;32mbzdiff[0m
+-rwxr-xr-x 3 root root      39K Aug  9  2024  [01;32mbzcat[0m
+-rwxr-xr-x 3 root root      39K Aug  9  2024  [01;32mbunzip2[0m
+-rwxr-xr-x 1 root root      15K Aug  9  2024  [01;32mdbus-uuidgen[0m
+-rwxr-xr-x 1 root root      15K Aug  9  2024  [01;32mdbus-update-activation-environment[0m
+-rwxr-xr-x 1 root root      31K Aug  9  2024  [01;32mdbus-send[0m
+-rwxr-xr-x 1 root root      15K Aug  9  2024  [01;32mdbus-run-session[0m
+-rwxr-xr-x 1 root root      27K Aug  9  2024  [01;32mdbus-monitor[0m
+-rwxr-xr-x 1 root root      31K Aug  9  2024  [01;32mdbus-launch[0m
+-rwxr-xr-x 1 root root     231K Aug  9  2024  [01;32mdbus-daemon[0m
+-rwxr-xr-x 1 root root      15K Aug  9  2024  [01;32mdbus-cleanup-sockets[0m
+-rwxr-xr-x 1 root root     2.5K Aug 27  2024  [01;32mhelpztags[0m
+-rwxr-xr-x 1 root root      220 Aug 27  2024  [01;32mtwistd3[0m
+-rwxr-xr-x 1 root root      239 Aug 27  2024  [01;32mtwist3[0m
+-rwxr-xr-x 1 root root      219 Aug 27  2024  [01;32mtrial3[0m
+-rwxr-xr-x 1 root root      227 Aug 27  2024  [01;32mtkconch3[0m
+-rwxr-xr-x 1 root root      222 Aug 27  2024  [01;32mpyhtmlizer3[0m
+-rwxr-xr-x 1 root root      227 Aug 27  2024  [01;32mmailmail3[0m
+-rwxr-xr-x 1 root root      225 Aug 27  2024  [01;32mconch3[0m
+-rwxr-xr-x 1 root root      227 Aug 27  2024  [01;32mckeygen3[0m
+-rwxr-xr-x 1 root root      224 Aug 27  2024  [01;32mcftp3[0m
+-rwxr-xr-x 1 root root      28M Sep  4  2024  [01;32mx86_64-linux-gnu-lto-dump-13[0m
+-rwxr-xr-x 1 root root     305K Sep  4  2024  [01;32mx86_64-linux-gnu-gcov-tool-13[0m
+-rwxr-xr-x 1 root root     349K Sep  4  2024  [01;32mx86_64-linux-gnu-gcov-dump-13[0m
+-rwxr-xr-x 1 root root     433K Sep  4  2024  [01;32mx86_64-linux-gnu-gcov-13[0m
+-rwxr-xr-x 1 root root      27K Sep  4  2024  [01;32mx86_64-linux-gnu-gcc-ranlib-13[0m
+-rwxr-xr-x 1 root root      27K Sep  4  2024  [01;32mx86_64-linux-gnu-gcc-nm-13[0m
+-rwxr-xr-x 1 root root      27K Sep  4  2024  [01;32mx86_64-linux-gnu-gcc-ar-13[0m
+-rwxr-xr-x 1 root root    1000K Sep  4  2024  [01;32mx86_64-linux-gnu-gcc-13[0m
+-rwxr-xr-x 1 root root    1004K Sep  4  2024  [01;32mx86_64-linux-gnu-g++-13[0m
+-rwxr-xr-x 1 root root    1004K Sep  4  2024  [01;32mx86_64-linux-gnu-cpp-13[0m
+lrwxrwxrwx 1 root root       28 Sep  4  2024  [01;36mlto-dump-13[0m -> [01;32mx86_64-linux-gnu-lto-dump-13[0m
+lrwxrwxrwx 1 root root       29 Sep  4  2024  [01;36mgcov-tool-13[0m -> [01;32mx86_64-linux-gnu-gcov-tool-13[0m
+lrwxrwxrwx 1 root root       29 Sep  4  2024  [01;36mgcov-dump-13[0m -> [01;32mx86_64-linux-gnu-gcov-dump-13[0m
+lrwxrwxrwx 1 root root       24 Sep  4  2024  [01;36mgcov-13[0m -> [01;32mx86_64-linux-gnu-gcov-13[0m
+lrwxrwxrwx 1 root root       30 Sep  4  2024  [01;36mgcc-ranlib-13[0m -> [01;32mx86_64-linux-gnu-gcc-ranlib-13[0m
+lrwxrwxrwx 1 root root       26 Sep  4  2024  [01;36mgcc-nm-13[0m -> [01;32mx86_64-linux-gnu-gcc-nm-13[0m
+lrwxrwxrwx 1 root root       26 Sep  4  2024  [01;36mgcc-ar-13[0m -> [01;32mx86_64-linux-gnu-gcc-ar-13[0m
+lrwxrwxrwx 1 root root       23 Sep  4  2024  [01;36mgcc-13[0m -> [01;32mx86_64-linux-gnu-gcc-13[0m
+lrwxrwxrwx 1 root root       23 Sep  4  2024  [01;36mg++-13[0m -> [01;32mx86_64-linux-gnu-g++-13[0m
+lrwxrwxrwx 1 root root       23 Sep  4  2024  [01;36mcpp-13[0m -> [01;32mx86_64-linux-gnu-cpp-13[0m
+-rwxr-xr-x 1 root root      31K Sep 26  2024  [01;32mwatch[0m
+-rwxr-xr-x 1 root root      27K Sep 26  2024  [01;32mw[0m
+-rwxr-xr-x 1 root root      39K Sep 26  2024  [01;32mvmstat[0m
+-rwxr-xr-x 1 root root      15K Sep 26  2024  [01;32muptime[0m
+-rwxr-xr-x 1 root root     132K Sep 26  2024  [01;32mtop[0m
+-rwxr-xr-x 1 root root      23K Sep 26  2024  [01;32mtload[0m
+lrwxrwxrwx 1 root root        5 Sep 26  2024  [01;36msnice[0m -> [01;32mskill[0m
+-rwxr-xr-x 1 root root      23K Sep 26  2024  [01;32mslabtop[0m
+-rwxr-xr-x 1 root root      27K Sep 26  2024  [01;32mskill[0m
+-rwxr-xr-x 1 root root      15K Sep 26  2024  [01;32mpwdx[0m
+-rwxr-xr-x 1 root root     143K Sep 26  2024  [01;32mps[0m
+-rwxr-xr-x 1 root root      35K Sep 26  2024  [01;32mpmap[0m
+lrwxrwxrwx 1 root root        5 Sep 26  2024  [01;36mpkill[0m -> [01;32mpgrep[0m
+-rwxr-xr-x 1 root root      35K Sep 26  2024  [01;32mpidwait[0m
+-rwxr-xr-x 1 root root      35K Sep 26  2024  [01;32mpgrep[0m
+-rwxr-xr-x 1 root root      23K Sep 26  2024  [01;32mkill[0m
+-rwxr-xr-x 1 root root      27K Sep 26  2024  [01;32mfree[0m
+lrwxrwxrwx 1 root root        4 Oct  2  2024  [01;36mlsmod[0m -> [01;32mkmod[0m
+-rwxr-xr-x 1 root root     171K Oct  2  2024  [01;32mkmod[0m
+lrwxrwxrwx 1 root root        4 Oct 10  2024  [01;36mrnano[0m -> [01;32mnano[0m
+lrwxrwxrwx 1 root root       22 Oct 10  2024  [01;36mpico[0m -> [01;32m/etc/alternatives/pico[0m
+-rwxr-xr-x 1 root root     273K Oct 10  2024  [01;32mnano[0m
+-rwxr-xr-x 1 root root      646 Oct 15  2024  [01;32mlandscape-sysinfo[0m
+-rwxr-xr-x 1 root root      261 Oct 15  2024  [01;32mlandscape-release-upgrader[0m
+-rwxr-xr-x 1 root root      254 Oct 15  2024  [01;32mlandscape-package-reporter[0m
+-rwxr-xr-x 1 root root      253 Oct 15  2024  [01;32mlandscape-package-changer[0m
+-rwxr-xr-x 1 root root      215 Oct 15  2024  [01;32mlandscape-monitor[0m
+-rwxr-xr-x 1 root root      215 Oct 15  2024  [01;32mlandscape-manager[0m
+-rwxr-xr-x 1 root root      330 Oct 15  2024  [01;32mlandscape-config[0m
+-rwxr-xr-x 1 root root      529 Oct 15  2024  [01;32mlandscape-client[0m
+-rwxr-xr-x 1 root root      214 Oct 15  2024  [01;32mlandscape-broker[0m
+-rwxr-xr-x 1 root root      51K Oct 22  2024  [01;32mapt-sortpkgs[0m
+-rwxr-xr-x 1 root root      55K Oct 22  2024  [01;32mapt-mark[0m
+-rwxr-xr-x 1 root root      28K Oct 22  2024  [01;32mapt-key[0m
+-rwxr-xr-x 1 root root      51K Oct 22  2024  [01;32mapt-get[0m
+-rwxr-xr-x 1 root root     223K Oct 22  2024  [01;32mapt-ftparchive[0m
+-rwxr-xr-x 1 root root      23K Oct 22  2024  [01;32mapt-extracttemplates[0m
+-rwxr-xr-x 1 root root      31K Oct 22  2024  [01;32mapt-config[0m
+-rwxr-xr-x 1 root root      27K Oct 22  2024  [01;32mapt-cdrom[0m
+-rwxr-xr-x 1 root root      87K Oct 22  2024  [01;32mapt-cache[0m
+-rwxr-xr-x 1 root root      19K Oct 22  2024  [01;32mapt[0m
+-rwxr-xr-x 1 root root      23K Dec  2  2024  [01;32mpkttyagent[0m
+-rwxr-xr-x 1 root root      23K Dec  2  2024  [01;32mpkcheck[0m
+-rwxr-xr-x 1 root root      19K Dec  2  2024  [01;32mpkaction[0m
+-rwxr-xr-x 1 root root     291K Dec 11  2024  [01;32mcurl[0m
+-rwxr-xr-x 1 root root      23K Jan  8  2025  [01;32mpkmon[0m
+-rwxr-xr-x 1 root root      55K Jan  8  2025  [01;32mpkcon[0m
+-rwxr-xr-x 1 root root     5.1K Jan 16  2025  [01;32mrsync-ssl[0m
+-rwxr-xr-x 1 root root     503K Jan 16  2025  [01;32mrsync[0m
+-rwxr-xr-x 1 root root      13K Jan 16  2025  [01;32mrrsync[0m
+-rwxr-xr-x 1 root root     4.5K Jan 27  2025  [01;32mznew[0m
+-rwxr-xr-x 1 root root     1.8K Jan 27  2025  [01;32mzmore[0m
+-rwxr-xr-x 1 root root     2.2K Jan 27  2025  [01;32mzless[0m
+-rwxr-xr-x 1 root root     8.0K Jan 27  2025  [01;32mzgrep[0m
+-rwxr-xr-x 1 root root     2.1K Jan 27  2025  [01;32mzforce[0m
+-rwxr-xr-x 1 root root       29 Jan 27  2025  [01;32mzfgrep[0m
+-rwxr-xr-x 1 root root       29 Jan 27  2025  [01;32mzegrep[0m
+-rwxr-xr-x 1 root root     6.4K Jan 27  2025  [01;32mzdiff[0m
+-rwxr-xr-x 1 root root     1.7K Jan 27  2025  [01;32mzcmp[0m
+-rwxr-xr-x 1 root root     2.0K Jan 27  2025  [01;32mzcat[0m
+-rwxr-xr-x 2 root root     2.3K Jan 27  2025  [01;32muncompress[0m
+-rwxr-xr-x 1 root root      92K Jan 27  2025  [01;32mgzip[0m
+-rwxr-xr-x 1 root root     6.3K Jan 27  2025  [01;32mgzexe[0m
+-rwxr-xr-x 2 root root     2.3K Jan 27  2025  [01;32mgunzip[0m
+-rwxr-xr-x 1 root root      39K Jan 27  2025  [01;32mgtk-update-icon-cache[0m
+-rwxr-xr-x 1 root root      15K Jan 27  2025  [01;32mgtk-query-settings[0m
+-rwxr-xr-x 1 root root      19K Jan 27  2025  [01;32mgtk-launch[0m
+-rwxr-xr-x 1 root root      19K Jan 27  2025  [01;32mgtk-encode-symbolic-svg[0m
+-rwxr-xr-x 1 root root      35K Jan 27  2025  [01;32mgtk-builder-tool[0m
+-rwxr-xr-x 1 root root     123K Jan 27  2025  [01;32mbroadwayd[0m
+-rwxr-xr-x 1 root root     982K Feb  5  2025  [01;32mopenssl[0m
+-rwxr-xr-x 1 root root     6.7K Feb  5  2025  [01;32mc_rehash[0m
+lrwxrwxrwx 1 root root       18 Feb 18  2025  [01;36mapt-add-repository[0m -> [01;32madd-apt-repository[0m
+-rwxr-xr-x 1 root root      17K Feb 18  2025  [01;32madd-apt-repository[0m
+-rwxr-xr-x 1 root root     163K Mar 10  2025  [01;32mx86_64-linux-gnu-strip[0m
+-rwxr-xr-x 1 root root      35K Mar 10  2025  [01;32mx86_64-linux-gnu-strings[0m
+-rwxr-xr-x 1 root root      31K Mar 10  2025  [01;32mx86_64-linux-gnu-size[0m
+-rwxr-xr-x 1 root root     771K Mar 10  2025  [01;32mx86_64-linux-gnu-readelf[0m
+-rwxr-xr-x 1 root root      55K Mar 10  2025  [01;32mx86_64-linux-gnu-ranlib[0m
+-rwxr-xr-x 1 root root     382K Mar 10  2025  [01;32mx86_64-linux-gnu-objdump[0m
+-rwxr-xr-x 1 root root     163K Mar 10  2025  [01;32mx86_64-linux-gnu-objcopy[0m
+-rwxr-xr-x 1 root root      44K Mar 10  2025  [01;32mx86_64-linux-gnu-nm[0m
+-rwxr-xr-x 1 root root     3.1M Mar 10  2025  [01;32mx86_64-linux-gnu-ld.gold[0m
+-rwxr-xr-x 1 root root     1.3M Mar 10  2025  [01;32mx86_64-linux-gnu-ld.bfd[0m
+lrwxrwxrwx 1 root root       23 Mar 10  2025  [01;36mx86_64-linux-gnu-ld[0m -> [01;32mx86_64-linux-gnu-ld.bfd[0m
+-rwxr-xr-x 1 root root     139K Mar 10  2025  [01;32mx86_64-linux-gnu-gprofng[0m
+-rwxr-xr-x 1 root root     100K Mar 10  2025  [01;32mx86_64-linux-gnu-gprof[0m
+-rwxr-xr-x 1 root root     291K Mar 10  2025  [01;32mx86_64-linux-gnu-gp-display-text[0m
+-rwxr-xr-x 1 root root     151K Mar 10  2025  [01;32mx86_64-linux-gnu-gp-display-src[0m
+-rwxr-xr-x 1 root root     627K Mar 10  2025  [01;32mx86_64-linux-gnu-gp-display-html[0m
+-rwxr-xr-x 1 root root     175K Mar 10  2025  [01;32mx86_64-linux-gnu-gp-collect-app[0m
+-rwxr-xr-x 1 root root     159K Mar 10  2025  [01;32mx86_64-linux-gnu-gp-archive[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mx86_64-linux-gnu-gold[0m -> [01;32mx86_64-linux-gnu-ld.gold[0m
+-rwxr-xr-x 1 root root      35K Mar 10  2025  [01;32mx86_64-linux-gnu-elfedit[0m
+-rwxr-xr-x 1 root root     1.9M Mar 10  2025  [01;32mx86_64-linux-gnu-dwp[0m
+-rwxr-xr-x 1 root root      23K Mar 10  2025  [01;32mx86_64-linux-gnu-c++filt[0m
+-rwxr-xr-x 1 root root     729K Mar 10  2025  [01;32mx86_64-linux-gnu-as[0m
+-rwxr-xr-x 1 root root      55K Mar 10  2025  [01;32mx86_64-linux-gnu-ar[0m
+-rwxr-xr-x 1 root root      31K Mar 10  2025  [01;32mx86_64-linux-gnu-addr2line[0m
+lrwxrwxrwx 1 root root       22 Mar 10  2025  [01;36mstrip[0m -> [01;32mx86_64-linux-gnu-strip[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mstrings[0m -> [01;32mx86_64-linux-gnu-strings[0m
+lrwxrwxrwx 1 root root       21 Mar 10  2025  [01;36msize[0m -> [01;32mx86_64-linux-gnu-size[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mreadelf[0m -> [01;32mx86_64-linux-gnu-readelf[0m
+lrwxrwxrwx 1 root root       23 Mar 10  2025  [01;36mranlib[0m -> [01;32mx86_64-linux-gnu-ranlib[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mobjdump[0m -> [01;32mx86_64-linux-gnu-objdump[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mobjcopy[0m -> [01;32mx86_64-linux-gnu-objcopy[0m
+lrwxrwxrwx 1 root root       19 Mar 10  2025  [01;36mnm[0m -> [01;32mx86_64-linux-gnu-nm[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mld.gold[0m -> [01;32mx86_64-linux-gnu-ld.gold[0m
+lrwxrwxrwx 1 root root       23 Mar 10  2025  [01;36mld.bfd[0m -> [01;32mx86_64-linux-gnu-ld.bfd[0m
+lrwxrwxrwx 1 root root       19 Mar 10  2025  [01;36mld[0m -> [01;32mx86_64-linux-gnu-ld[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mgprofng[0m -> [01;32mx86_64-linux-gnu-gprofng[0m
+lrwxrwxrwx 1 root root       22 Mar 10  2025  [01;36mgprof[0m -> [01;32mx86_64-linux-gnu-gprof[0m
+lrwxrwxrwx 1 root root       32 Mar 10  2025  [01;36mgp-display-text[0m -> [01;32mx86_64-linux-gnu-gp-display-text[0m
+lrwxrwxrwx 1 root root       31 Mar 10  2025  [01;36mgp-display-src[0m -> [01;32mx86_64-linux-gnu-gp-display-src[0m
+lrwxrwxrwx 1 root root       32 Mar 10  2025  [01;36mgp-display-html[0m -> [01;32mx86_64-linux-gnu-gp-display-html[0m
+lrwxrwxrwx 1 root root       31 Mar 10  2025  [01;36mgp-collect-app[0m -> [01;32mx86_64-linux-gnu-gp-collect-app[0m
+lrwxrwxrwx 1 root root       27 Mar 10  2025  [01;36mgp-archive[0m -> [01;32mx86_64-linux-gnu-gp-archive[0m
+lrwxrwxrwx 1 root root       21 Mar 10  2025  [01;36mgold[0m -> [01;32mx86_64-linux-gnu-gold[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36melfedit[0m -> [01;32mx86_64-linux-gnu-elfedit[0m
+lrwxrwxrwx 1 root root       20 Mar 10  2025  [01;36mdwp[0m -> [01;32mx86_64-linux-gnu-dwp[0m
+lrwxrwxrwx 1 root root       24 Mar 10  2025  [01;36mc++filt[0m -> [01;32mx86_64-linux-gnu-c++filt[0m
+lrwxrwxrwx 1 root root       19 Mar 10  2025  [01;36mas[0m -> [01;32mx86_64-linux-gnu-as[0m
+lrwxrwxrwx 1 root root       19 Mar 10  2025  [01;36mar[0m -> [01;32mx86_64-linux-gnu-ar[0m
+lrwxrwxrwx 1 root root       26 Mar 10  2025  [01;36maddr2line[0m -> [01;32mx86_64-linux-gnu-addr2line[0m
+-rwxr-xr-x 1 root root      19K Mar 19  2025  [01;32maa-features-abi[0m
+-rwxr-xr-x 1 root root      19K Mar 19  2025  [01;32maa-exec[0m
+-rwxr-xr-x 1 root root      19K Mar 19  2025  [01;32maa-enabled[0m
+-rwxr-xr-x 1 root root     2.2K Mar 31  2025  [01;32mxzmore[0m
+-rwxr-xr-x 1 root root     1.8K Mar 31  2025  [01;32mxzless[0m
+-rwxr-xr-x 1 root root      11K Mar 31  2025  [01;32mxzgrep[0m
+lrwxrwxrwx 1 root root        6 Mar 31  2025  [01;36mxzfgrep[0m -> [01;32mxzgrep[0m
+lrwxrwxrwx 1 root root        6 Mar 31  2025  [01;36mxzegrep[0m -> [01;32mxzgrep[0m
+-rwxr-xr-x 1 root root     7.3K Mar 31  2025  [01;32mxzdiff[0m
+lrwxrwxrwx 1 root root        6 Mar 31  2025  [01;36mxzcmp[0m -> [01;32mxzdiff[0m
+lrwxrwxrwx 1 root root        2 Mar 31  2025  [01;36mxzcat[0m -> [01;32mxz[0m
+-rwxr-xr-x 1 root root      87K Mar 31  2025  [01;32mxz[0m
+lrwxrwxrwx 1 root root        2 Mar 31  2025  [01;36munxz[0m -> [01;32mxz[0m
+lrwxrwxrwx 1 root root       24 Mar 31  2025  [01;36munlzma[0m -> [01;32m/etc/alternatives/unlzma[0m
+lrwxrwxrwx 1 root root       24 Mar 31  2025  [01;36mlzmore[0m -> [01;32m/etc/alternatives/lzmore[0m
+-rwxr-xr-x 1 root root      15K Mar 31  2025  [01;32mlzmainfo[0m
+lrwxrwxrwx 1 root root       22 Mar 31  2025  [01;36mlzma[0m -> [01;32m/etc/alternatives/lzma[0m
+lrwxrwxrwx 1 root root       24 Mar 31  2025  [01;36mlzless[0m -> [01;32m/etc/alternatives/lzless[0m
+lrwxrwxrwx 1 root root       24 Mar 31  2025  [01;36mlzgrep[0m -> [01;32m/etc/alternatives/lzgrep[0m
+lrwxrwxrwx 1 root root       25 Mar 31  2025  [01;36mlzfgrep[0m -> [01;32m/etc/alternatives/lzfgrep[0m
+lrwxrwxrwx 1 root root       25 Mar 31  2025  [01;36mlzegrep[0m -> [01;32m/etc/alternatives/lzegrep[0m
+lrwxrwxrwx 1 root root       24 Mar 31  2025  [01;36mlzdiff[0m -> [01;32m/etc/alternatives/lzdiff[0m
+lrwxrwxrwx 1 root root       23 Mar 31  2025  [01;36mlzcmp[0m -> [01;32m/etc/alternatives/lzcmp[0m
+lrwxrwxrwx 1 root root       23 Mar 31  2025  [01;36mlzcat[0m -> [01;32m/etc/alternatives/lzcat[0m
+-rwxr-xr-x 1 root root      23K Apr  1  2025  [01;32mxxd[0m
+-rwxr-xr-x 1 root root     2.2K Apr  1  2025  [01;32mvimtutor[0m
+lrwxrwxrwx 1 root root       25 Apr  1  2025  [01;36mvimdiff[0m -> [01;32m/etc/alternatives/vimdiff[0m
+-rwxr-xr-x 1 root root     1.7M Apr  1  2025  [01;32mvim.tiny[0m
+-rwxr-xr-x 1 root root     4.0M Apr  1  2025  [01;32mvim.basic[0m
+lrwxrwxrwx 1 root root       21 Apr  1  2025  [01;36mvim[0m -> [01;32m/etc/alternatives/vim[0m
+lrwxrwxrwx 1 root root       22 Apr  1  2025  [01;36mrvim[0m -> [01;32m/etc/alternatives/rvim[0m
+-rwxr-xr-x 1 root root      23K Apr 25  2025  [01;32mubuntu-security-status[0m
+-rwxr-xr-x 1 root root      12K Apr 25  2025  [01;32mhwe-support-status[0m
+-rwxr-xr-x 1 root root      31K May 15  2025  [01;32mgsettings[0m
+-rwxr-xr-x 1 root root      23K May 15  2025  [01;32mgresource[0m
+lrwxrwxrwx 1 root root       53 May 15  2025  [01;36mglib-compile-schemas[0m -> [01;32m../lib/x86_64-linux-gnu/glib-2.0/glib-compile-schemas[0m
+lrwxrwxrwx 1 root root       49 May 15  2025  [01;36mgio-querymodules[0m -> [01;32m../lib/x86_64-linux-gnu/glib-2.0/gio-querymodules[0m
+-rwxr-xr-x 1 root root     103K May 15  2025  [01;32mgio[0m
+-rwxr-xr-x 1 root root      51K May 15  2025  [01;32mgdbus[0m
+-rwxr-xr-x 1 root root      23K May 15  2025  [01;32mgapplication[0m
+-rwxr-xr-x 1 root root      39K May 21  2025  [01;32msnapfuse[0m
+lrwxrwxrwx 1 root root       20 May 21  2025  [01;36msnapctl[0m -> [01;32m../lib/snapd/snapctl[0m
+-rwxr-xr-x 1 root root      21M May 21  2025  [01;32msnap[0m
+-rwxr-xr-x 1 root root     5.6K May 23  2025  [01;32mmesa-overlay-control.py[0m
+lrwxrwxrwx 1 root root        7 Jun  5 12:17  [01;36mx86_64[0m -> [01;32msetarch[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mwrite[0m
+-rwxr-xr-x 1 root root      31K Jun  5 12:17  [01;32mwhereis[0m
+-rwxr-xr-x 1 root root      35K Jun  5 12:17  [01;32mwdctl[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mwall[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32muuidparse[0m
+-rwxr-xr-x 1 root root      19K Jun  5 12:17  [01;32muuidgen[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mutmpdump[0m
+-rwxr-xr-x 1 root root      43K Jun  5 12:17  [01;32munshare[0m
+-rwsr-xr-x 1 root root      39K Jun  5 12:17  [37;41mumount[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mul[0m
+-rwxr-xr-x 1 root root      31K Jun  5 12:17  [01;32muclampset[0m
+-rwxr-xr-x 1 root root      31K Jun  5 12:17  [01;32mtaskset[0m
+-rwsr-xr-x 1 root root      55K Jun  5 12:17  [37;41msu[0m
+-rwxr-xr-x 1 root root      35K Jun  5 12:17  [01;32msetterm[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32msetsid[0m
+-rwxr-xr-x 1 root root      39K Jun  5 12:17  [01;32msetpriv[0m
+-rwxr-xr-x 1 root root      27K Jun  5 12:17  [01;32msetarch[0m
+-rwxr-xr-x 1 root root      35K Jun  5 12:17  [01;32mscriptreplay[0m
+-rwxr-xr-x 1 root root      43K Jun  5 12:17  [01;32mscriptlive[0m
+-rwxr-xr-x 1 root root      55K Jun  5 12:17  [01;32mscript[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32mrev[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mresizepart[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32mrenice[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mrename.ul[0m
+-rwxr-xr-x 1 root root      27K Jun  5 12:17  [01;32mprlimit[0m
+-rwxr-xr-x 1 root root      63K Jun  5 12:17  [01;32mpartx[0m
+-rwxr-xr-x 1 root root      31K Jun  5 12:17  [01;32mnsenter[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mnamei[0m
+-rwxr-xr-x 1 root root      19K Jun  5 12:17  [01;32mmountpoint[0m
+-rwsr-xr-x 1 root root      51K Jun  5 12:17  [37;41mmount[0m
+-rwxr-xr-x 1 root root      47K Jun  5 12:17  [01;32mmore[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32mmesg[0m
+-rwxr-xr-x 1 root root      27K Jun  5 12:17  [01;32mmcookie[0m
+-rwxr-xr-x 1 root root      43K Jun  5 12:17  [01;32mlsns[0m
+-rwxr-xr-x 1 root root      39K Jun  5 12:17  [01;32mlsmem[0m
+-rwxr-xr-x 1 root root      51K Jun  5 12:17  [01;32mlslogins[0m
+-rwxr-xr-x 1 root root      31K Jun  5 12:17  [01;32mlslocks[0m
+-rwxr-xr-x 1 root root      51K Jun  5 12:17  [01;32mlsipc[0m
+-rwxr-xr-x 1 root root     111K Jun  5 12:17  [01;32mlscpu[0m
+-rwxr-xr-x 1 root root     147K Jun  5 12:17  [01;32mlsblk[0m
+-rwxr-xr-x 1 root root      19K Jun  5 12:17  [01;32mlook[0m
+-rwxr-xr-x 1 root root      39K Jun  5 12:17  [01;32mlogger[0m
+lrwxrwxrwx 1 root root        7 Jun  5 12:17  [01;36mlinux64[0m -> [01;32msetarch[0m
+lrwxrwxrwx 1 root root        7 Jun  5 12:17  [01;36mlinux32[0m -> [01;32msetarch[0m
+lrwxrwxrwx 1 root root        4 Jun  5 12:17  [01;36mlastb[0m -> [01;32mlast[0m
+-rwxr-xr-x 1 root root      35K Jun  5 12:17  [01;32mlast[0m
+-rwxr-xr-x 1 root root      39K Jun  5 12:17  [01;32mipcs[0m
+-rwxr-xr-x 1 root root      19K Jun  5 12:17  [01;32mipcrm[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mipcmk[0m
+-rwxr-xr-x 1 root root      19K Jun  5 12:17  [01;32mionice[0m
+lrwxrwxrwx 1 root root        7 Jun  5 12:17  [01;36mi386[0m -> [01;32msetarch[0m
+-rwxr-xr-x 1 root root      47K Jun  5 12:17  [01;32mhexdump[0m
+lrwxrwxrwx 1 root root        7 Jun  5 12:17  [01;36mhd[0m -> [01;32mhexdump[0m
+-rwxr-xr-x 1 root root      47K Jun  5 12:17  [01;32mhardlink[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mgetopt[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mflock[0m
+-rwxr-xr-x 1 root root      68K Jun  5 12:17  [01;32mfindmnt[0m
+-rwxr-xr-x 1 root root      27K Jun  5 12:17  [01;32mfallocate[0m
+-rwxr-xr-x 1 root root      43K Jun  5 12:17  [01;32meject[0m
+-rwxr-xr-x 1 root root      69K Jun  5 12:17  [01;32mdmesg[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32mdelpart[0m
+-rwxr-xr-x 1 root root      39K Jun  5 12:17  [01;32mcolumn[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32mcolrm[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32mcolcrt[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mcol[0m
+-rwxr-xr-x 1 root root      31K Jun  5 12:17  [01;32mchrt[0m
+-rwxr-xr-x 1 root root      23K Jun  5 12:17  [01;32mchoom[0m
+-rwxr-xr-x 1 root root      15K Jun  5 12:17  [01;32maddpart[0m
+-rwxr-xr-x 1 root root     331K Jun  9 17:22  [01;32mssh-keyscan[0m
+-rwxr-xr-x 1 root root     443K Jun  9 17:22  [01;32mssh-keygen[0m
+-rwxr-sr-x 1 root _ssh     303K Jun  9 17:22  [30;43mssh-agent[0m
+-rwxr-xr-x 1 root root     295K Jun  9 17:22  [01;32mssh-add[0m
+-rwxr-xr-x 1 root root     828K Jun  9 17:22  [01;32mssh[0m
+lrwxrwxrwx 1 root root        3 Jun  9 17:22  [01;36mslogin[0m -> [01;32mssh[0m
+-rwxr-xr-x 1 root root     151K Jun  9 17:22  [01;32msftp[0m
+-rwxr-xr-x 1 root root     135K Jun  9 17:22  [01;32mscp[0m
+-rwxr-xr-x 1 root root     3.0K Jun 18 17:59  [01;32mx86_64-linux-gnu-python3.12-config[0m
+lrwxrwxrwx 1 root root       34 Jun 18 17:59  [01;36mpython3.12-config[0m -> [01;32mx86_64-linux-gnu-python3.12-config[0m
+-rwxr-xr-x 1 root root     7.7M Jun 18 17:59  [01;32mpython3.12[0m
+-rwxr-xr-x 1 root root      24K Jun 18 17:59  [01;32mpygettext3.12[0m
+-rwxr-xr-x 1 root root       80 Jun 18 17:59  [01;32mpydoc3.12[0m
+lrwxrwxrwx 1 root root       24 Jun 18 17:59  [01;36mpdb3.12[0m -> [01;32m../lib/python3.12/pdb.py[0m
+-rwxr-xr-x 1 root root     1003 Jun 24 12:20  [01;32mubuntu-advantage[0m
+lrwxrwxrwx 1 root root       16 Jun 24 12:20  [01;36mua[0m -> [01;32mubuntu-advantage[0m
+lrwxrwxrwx 1 root root       16 Jun 24 12:20  [01;36mpro[0m -> [01;32mubuntu-advantage[0m
+-rwxr-xr-x 1 root root     2.1K Jun 24 20:50  [01;32mcloud-init-per[0m
+-rwxr-xr-x 1 root root      976 Jun 24 21:14  [01;32mcloud-init[0m
+-rwxr-xr-x 1 root root      972 Jun 24 21:14  [01;32mcloud-id[0m
+-rwxr-xr-x 1 root root      96K Jun 25 12:42  [01;32msudoreplay[0m
+lrwxrwxrwx 1 root root        4 Jun 25 12:42  [01;36msudoedit[0m -> [37;41msudo[0m
+-rwsr-xr-x 1 root root     272K Jun 25 12:42  [37;41msudo[0m
+-rwxr-xr-x 1 root root     322K Jun 25 12:42  [01;32mcvtsudoers[0m
+-rwxr-xr-x 1 root root      221 Jun 26 12:17  [01;32mpip3.12[0m
+-rwxr-xr-x 1 root root      221 Jun 26 12:17  [01;32mpip3[0m
+-rwxr-xr-x 1 root root      221 Jun 26 12:17  [01;32mpip[0m
+-rwxr-xr-x 1 root root      23K Jun 26 13:17  [01;32mwatchgnupg[0m
+-rwxr-xr-x 1 root root      63K Jun 26 13:17  [01;32mkbxutil[0m
+-rwxr-xr-x 1 root root     304K Jun 26 13:17  [01;32mgpgv[0m
+-rwxr-xr-x 1 root root      68K Jun 26 13:17  [01;32mgpgtar[0m
+-rwxr-xr-x 1 root root      27K Jun 26 13:17  [01;32mgpgsplit[0m
+-rwxr-xr-x 1 root root     502K Jun 26 13:17  [01;32mgpgsm[0m
+-rwxr-xr-x 1 root root      35K Jun 26 13:17  [01;32mgpgparsemail[0m
+-rwxr-xr-x 1 root root     116K Jun 26 13:17  [01;32mgpgconf[0m
+-rwxr-xr-x 1 root root     140K Jun 26 13:17  [01;32mgpg-wks-client[0m
+-rwxr-xr-x 1 root root      88K Jun 26 13:17  [01;32mgpg-connect-agent[0m
+-rwxr-xr-x 1 root root     358K Jun 26 13:17  [01;32mgpg-agent[0m
+-rwxr-xr-x 1 root root     1.1M Jun 26 13:17  [01;32mgpg[0m
+-rwxr-xr-x 1 root root      55K Jun 26 13:17  [01;32mdirmngr-client[0m
+-rwxr-xr-x 1 root root     474K Jun 26 13:17  [01;32mdirmngr[0m
+-rwxr-xr-x 1 root root      19K Jun 27 13:12  [01;32mgdk-pixbuf-thumbnailer[0m
+-rwxr-xr-x 1 root root      15K Jun 27 13:12  [01;32mgdk-pixbuf-pixdata[0m
+-rwxr-xr-x 1 root root      15K Jun 27 13:12  [01;32mgdk-pixbuf-csource[0m
+-rwxr-xr-x 1 root root      31K Jul  2 14:04  [01;32mvarlinkctl[0m
+-rwxr-xr-x 1 root root     1.4M Jul  2 14:04  [01;32mudevadm[0m
+-rwxr-xr-x 1 root root      47K Jul  2 14:04  [01;32mtimedatectl[0m
+lrwxrwxrwx 1 root root       13 Jul  2 14:04  [01;36msystemd-umount[0m -> [01;32msystemd-mount[0m
+-rwxr-xr-x 1 root root      35K Jul  2 14:04  [01;32msystemd-tty-ask-password-agent[0m
+-rwxr-xr-x 1 root root     115K Jul  2 14:04  [01;32msystemd-tmpfiles[0m
+-rwxr-xr-x 1 root root      67K Jul  2 14:04  [01;32msystemd-sysusers[0m
+-rwxr-xr-x 1 root root      55K Jul  2 14:04  [01;32msystemd-sysext[0m
+-rwxr-xr-x 1 root root      23K Jul  2 14:04  [01;32msystemd-stdio-bridge[0m
+-rwxr-xr-x 1 root root      31K Jul  2 14:04  [01;32msystemd-socket-activate[0m
+-rwxr-xr-x 1 root root      67K Jul  2 14:04  [01;32msystemd-run[0m
+-rwxr-xr-x 1 root root     196K Jul  2 14:04  [01;32msystemd-repart[0m
+-rwxr-xr-x 1 root root      19K Jul  2 14:04  [01;32msystemd-path[0m
+-rwxr-xr-x 1 root root      27K Jul  2 14:04  [01;32msystemd-notify[0m
+-rwxr-xr-x 1 root root      51K Jul  2 14:04  [01;32msystemd-mount[0m
+-rwxr-xr-x 1 root root      19K Jul  2 14:04  [01;32msystemd-machine-id-setup[0m
+-rwxr-xr-x 1 root root      23K Jul  2 14:04  [01;32msystemd-inhibit[0m
+-rwxr-xr-x 1 root root      23K Jul  2 14:04  [01;32msystemd-id128[0m
+-rwxr-xr-x 1 root root     155K Jul  2 14:04  [01;32msystemd-hwdb[0m
+-rwxr-xr-x 1 root root      59K Jul  2 14:04  [01;32msystemd-firstboot[0m
+-rwxr-xr-x 1 root root      23K Jul  2 14:04  [01;32msystemd-escape[0m
+-rwxr-xr-x 1 root root      19K Jul  2 14:04  [01;32msystemd-detect-virt[0m
+-rwxr-xr-x 1 root root      27K Jul  2 14:04  [01;32msystemd-delta[0m
+-rwxr-xr-x 1 root root      79K Jul  2 14:04  [01;32msystemd-cryptsetup[0m
+-rwxr-xr-x 1 root root      71K Jul  2 14:04  [01;32msystemd-cryptenroll[0m
+-rwxr-xr-x 1 root root      43K Jul  2 14:04  [01;32msystemd-creds[0m
+lrwxrwxrwx 1 root root       14 Jul  2 14:04  [01;36msystemd-confext[0m -> [01;32msystemd-sysext[0m
+-rwxr-xr-x 1 root root      39K Jul  2 14:04  [01;32msystemd-cgtop[0m
+-rwxr-xr-x 1 root root      23K Jul  2 14:04  [01;32msystemd-cgls[0m
+-rwxr-xr-x 1 root root      19K Jul  2 14:04  [01;32msystemd-cat[0m
+-rwxr-xr-x 1 root root      19K Jul  2 14:04  [01;32msystemd-ask-password[0m
+-rwxr-xr-x 1 root root     199K Jul  2 14:04  [01;32msystemd-analyze[0m
+-rwxr-xr-x 1 root root      15K Jul  2 14:04  [01;32msystemd-ac-power[0m
+lrwxrwxrwx 1 root root       22 Jul  2 14:04  [01;36msystemd[0m -> [01;32m../lib/systemd/systemd[0m
+-rwxr-xr-x 1 root root     1.5M Jul  2 14:04  [01;32msystemctl[0m
+-rwxr-xr-x 1 root root     159K Jul  2 14:04  [01;32mresolvectl[0m
+-rwxr-xr-x 1 root root     123K Jul  2 14:04  [01;32mnetworkctl[0m
+-rwxr-xr-x 1 root root      67K Jul  2 14:04  [01;32mloginctl[0m
+-rwxr-xr-x 1 root root      27K Jul  2 14:04  [01;32mlocalectl[0m
+-rwxr-xr-x 1 root root      55K Jul  2 14:04  [01;32mkernel-install[0m
+-rwxr-xr-x 1 root root      79K Jul  2 14:04  [01;32mjournalctl[0m
+-rwxr-xr-x 1 root root      31K Jul  2 14:04  [01;32mhostnamectl[0m
+-rwxr-xr-x 1 root root      95K Jul  2 14:04  [01;32mbusctl[0m
+-rwxr-xr-x 1 root root     669K Jul  2 20:23  [01;32mscalar[0m
+lrwxrwxrwx 1 root root        3 Jul  2 20:23  [01;36mgit-upload-pack[0m -> [01;32mgit[0m
+lrwxrwxrwx 1 root root        3 Jul  2 20:23  [01;36mgit-upload-archive[0m -> [01;32mgit[0m
+-rwxr-xr-x 1 root root     625K Jul  2 20:23  [01;32mgit-shell[0m
+lrwxrwxrwx 1 root root        3 Jul  2 20:23  [01;36mgit-receive-pack[0m -> [01;32mgit[0m
+-rwxr-xr-x 1 root root     3.9M Jul  2 20:23  [01;32mgit[0m
+lrwxrwxrwx 1 root root       10 Jul  8 14:50  [01;36mubuntu-bug[0m -> [01;32mapport-bug[0m
+-rwxr-xr-x 1 root root     8.4K Jul  8 14:50  [01;32moem-getlogs[0m
+-rwxr-xr-x 1 root root     3.8K Jul  8 14:50  [01;32mapport-unpack[0m
+lrwxrwxrwx 1 root root       10 Jul  8 14:50  [01;36mapport-collect[0m -> [01;32mapport-bug[0m
+-rwxr-xr-x 1 root root      14K Jul  8 14:50  [01;32mapport-cli[0m
+-rwxr-xr-x 1 root root      31K Jul  9 16:47  [01;32mzdump[0m
+-rwxr-xr-x 1 root root      16K Jul  9 16:47  [01;32mtzselect[0m
+-rwxr-xr-x 1 root root      35K Jul  9 16:47  [01;32msprof[0m
+-rwxr-xr-x 1 root root     4.3K Jul  9 16:47  [01;32msotruss[0m
+-rwxr-xr-x 1 root root      23K Jul  9 16:47  [01;32mpldd[0m
+-rwxr-xr-x 1 root root     6.4K Jul  9 16:47  [01;32mmtrace[0m
+-rwxr-xr-x 1 root root      23K Jul  9 16:47  [01;32mmemusagestat[0m
+-rwxr-xr-x 1 root root     7.4K Jul  9 16:47  [01;32mmemusage[0m
+-rwxr-xr-x 1 root root     320K Jul  9 16:47  [01;32mlocaledef[0m
+-rwxr-xr-x 1 root root      50K Jul  9 16:47  [01;32mlocale[0m
+-rwxr-xr-x 1 root root     5.3K Jul  9 16:47  [01;32mldd[0m
+lrwxrwxrwx 1 root root       29 Jul  9 16:47  [01;36mld.so[0m -> [01;32m../lib64/ld-linux-x86-64.so.2[0m
+-rwxr-xr-x 1 root root      67K Jul  9 16:47  [01;32miconv[0m
+-rwxr-xr-x 1 root root      39K Jul  9 16:47  [01;32mgetent[0m
+-rwxr-xr-x 1 root root      27K Jul  9 16:47  [01;32mgetconf[0m
+-rwxr-xr-x 1 root root      27K Jul  9 16:47  [01;32mgencat[0m
+-rwxr-xr-x 1 root root     130K Jul 10 14:46  [01;32mss[0m
+lrwxrwxrwx 1 root root        6 Jul 10 14:46  [01;36mrtstat[0m -> [01;32mlnstat[0m
+-rwxr-xr-x 1 root root     1.7K Jul 10 14:46  [01;32mroutel[0m
+-rwxr-xr-x 1 root root     103K Jul 10 14:46  [01;32mrdma[0m
+-rwxr-xr-x 1 root root      31K Jul 10 14:46  [01;32mnstat[0m
+-rwxr-xr-x 1 root root      23K Jul 10 14:46  [01;32mlnstat[0m
+-rwxr-xr-x 1 root root     755K Jul 10 14:46  [01;32mip[0m
+lrwxrwxrwx 1 root root        6 Jul 10 14:46  [01;36mctstat[0m -> [01;32mlnstat[0m
+lrwxrwxrwx 1 root root        4 Jul 24 11:51  [01;36mping6[0m -> [01;32mping[0m
+lrwxrwxrwx 1 root root        4 Jul 24 11:51  [01;36mping4[0m -> [01;32mping[0m
+-rwxr-xr-x 1 root root      88K Jul 24 11:51  [01;32mping[0m
+-rwxr-xr-x 1 root root      11K Jul 25 16:08  [01;32mdo-release-upgrade[0m
+-rwxr-xr-x 1 root root      69K Jul 25 17:26  [01;32mzipdetails[0m
+-rwxr-xr-x 1 root root     5.1K Jul 25 17:26  [01;32mxsubpp[0m
+-rwxr-xr-x 1 root root     7.9K Jul 25 17:26  [01;32mstreamzip[0m
+-rwxr-xr-x 1 root root      19K Jul 25 17:26  [01;32msplain[0m
+-rwxr-xr-x 1 root root     9.8K Jul 25 17:26  [01;32mshasum[0m
+-rwxr-xr-x 1 root root     4.3K Jul 25 17:26  [01;32mptargrep[0m
+-rwxr-xr-x 1 root root     2.6K Jul 25 17:26  [01;32mptardiff[0m
+-rwxr-xr-x 1 root root     3.5K Jul 25 17:26  [01;32mptar[0m
+-rwxr-xr-x 1 root root      14K Jul 25 17:26  [01;32mprove[0m
+-rwxr-xr-x 1 root root     3.6K Jul 25 17:26  [01;32mpodchecker[0m
+-rwxr-xr-x 1 root root     4.1K Jul 25 17:26  [01;32mpod2usage[0m
+-rwxr-xr-x 1 root root      13K Jul 25 17:26  [01;32mpod2text[0m
+-rwxr-xr-x 1 root root      19K Jul 25 17:26  [01;32mpod2man[0m
+-rwxr-xr-x 1 root root     4.0K Jul 25 17:26  [01;32mpod2html[0m
+-rwxr-xr-x 1 root root     4.5K Jul 25 17:26  [01;32mpl2pm[0m
+-rwxr-xr-x 1 root root     8.2K Jul 25 17:26  [01;32mpiconv[0m
+-rwxr-xr-x 2 root root      45K Jul 25 17:26  [01;32mperlthanks[0m
+-rwxr-xr-x 1 root root      11K Jul 25 17:26  [01;32mperlivp[0m
+-rwxr-xr-x 2 root root      45K Jul 25 17:26  [01;32mperlbug[0m
+-rwxr-xr-x 2 root root     3.9M Jul 25 17:26  [01;32mperl5.38.2[0m
+-rwxr-xr-x 1 root root      15K Jul 25 17:26  [01;32mperl5.38-x86_64-linux-gnu[0m
+-rwxr-xr-x 2 root root     3.9M Jul 25 17:26  [01;32mperl[0m
+-rwxr-xr-x 1 root root      16K Jul 25 17:26  [01;32mlibnetcfg[0m
+-rwxr-xr-x 1 root root     4.9K Jul 25 17:26  [01;32mjson_pp[0m
+-rwxr-xr-x 1 root root     4.3K Jul 25 17:26  [01;32minstmodsh[0m
+-rwxr-xr-x 1 root root      60K Jul 25 17:26  [01;32mh2xs[0m
+-rwxr-xr-x 1 root root      29K Jul 25 17:26  [01;32mh2ph[0m
+-rwxr-xr-x 1 root root     3.0K Jul 25 17:26  [01;32mencguess[0m
+-rwxr-xr-x 1 root root      41K Jul 25 17:26  [01;32menc2xs[0m
+-rwxr-xr-x 1 root root     8.2K Jul 25 17:26  [01;32mcpan5.38-x86_64-linux-gnu[0m
+-rwxr-xr-x 1 root root     8.2K Jul 25 17:26  [01;32mcpan[0m
+-rwxr-xr-x 1 root root      16K Jul 25 17:26  [01;32mcorelist[0m
+-rwxr-xr-x 1 root root      15K Aug  1 14:21  [01;32mlocale-check[0m
+lrwxrwxrwx 1 root root        5 Aug 11 19:17  [01;36mwslpath[0m -> [01;32m/init[0m
+lrwxrwxrwx 1 root root        5 Aug 11 19:17  [01;36mwslinfo[0m -> [01;32m/init[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /lib
+[?2004llrwxrwxrwx 1 root root 7 Apr 22  2024 [0m[01;36m/lib[0m -> [01;34musr/lib[0m
+[?2004h]0;root@manu: /root@manu:/# ls -lhrt lib/[K/
+[?2004ltotal 252K
+-rwxr-xr-x  1 root root 3.5K Jan 20  2023 [0m[01;32mcommand-not-found[0m
+-rwxr-xr-x  1 root root 1.1K Jan 20  2023 [01;32mcnf-update-db[0m
+lrwxrwxrwx  1 root root   21 Jan 31  2024 [01;36mcpp[0m -> [01;32m/etc/alternatives/cpp[0m
+drwxr-xr-x  3 root root 4.0K Feb  4  2024 [01;34mmime[0m
+drwxr-xr-x  3 root root 4.0K Mar 30  2024 [01;34mlocale[0m
+drwxr-xr-x  2 root root 4.0K Apr  8  2024 [01;34mX11[0m
+drwxr-xr-x  2 root root 4.0K Aug  9  2024 [01;34msasl2[0m
+-rw-r--r--  1 root root  400 Aug  1 14:21 os-release
+drwxr-xr-x  3 root root 4.0K Aug  5 16:55 [01;34mlsb[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:55 [01;34minit[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:55 [01;34mdpkg[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:55 [01;34mconsole-setup[0m
+drwxr-xr-x  8 root root 4.0K Aug  5 16:55 [01;34mnetworkd-dispatcher[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:55 [01;34mpython3[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mdbus-1.0[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:56 [01;34mkernel[0m
+drwxr-xr-x  5 root root 4.0K Aug  5 16:56 [01;34mpcrlock.d[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mmodprobe.d[0m
+drwxr-xr-x  5 root root 4.0K Aug  5 16:56 [01;34mapt[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mvalgrind[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mbinfmt.d[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:56 [01;34mdhcpcd[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:56 [01;34mssl[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mrsyslog[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mubuntu-advantage[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mnetplan[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:56 [01;34mpm-utils[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34msysctl.d[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mapparmor[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mfile[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:56 [01;34mgroff[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mman-db[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mopenssh[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:56 [01;34mubuntu-release-upgrader[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mgold-ld[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mcompat-ld[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:57 [01;34mbyobu[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mgirepository-1.0[0m
+drwxr-xr-x  3 root root 4.0K Aug  5 16:57 [01;34mgit-core[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mgnupg2[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mgnupg[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mlandscape[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mpolkit-1[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mpam.d[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34msysusers.d[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mpolicykit-1[0m
+drwxr-xr-x  4 root root 4.0K Aug  5 16:57 [01;34mudev[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mtmpfiles.d[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34msnapd[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34menvironment.d[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34msoftware-properties[0m
+drwxr-xr-x  2 root root 4.0K Aug  5 16:57 [01;34mcloud-init[0m
+drwxr-xr-x 17 root root 4.0K Aug  5 16:57 [01;34msystemd[0m
+drwxr-xr-x  4 root root 4.0K Aug 11 19:17 [01;34mwsl[0m
+drwxr-xr-x  3 root root 4.0K Aug 11 19:17 [01;34mmodules[0m
+drwxr-xr-x  3 root root 4.0K Aug 14 03:26 [01;34mgcc[0m
+drwxr-xr-x  2 root root 4.0K Aug 14 03:26 [01;34mbfd-plugins[0m
+drwxr-xr-x 40 root root  24K Aug 14 03:26 [01;34mx86_64-linux-gnu[0m
+drwxr-xr-x 34 root root 4.0K Aug 14 03:26 [01;34mpython3.12[0m
+[?2004h]0;root@manu: /root@manu:/# ls -lhrt /boot/
+[?2004ltotal 0
+[?2004h]0;root@manu: /root@manu:/# ls -lhrt /usr/
+[?2004ltotal 68K
+drwxr-xr-x   2 root root 4.0K Apr 22  2024 [0m[01;34mgames[0m
+drwxr-xr-x  10 root root 4.0K Aug  5 16:55 [01;34mlocal[0m
+drwxr-xr-x   2 root root 4.0K Aug  5 16:56 [01;34mlib64[0m
+drwxr-xr-x   2 root root 4.0K Aug 11 19:17 [01;34msbin[0m
+drwxr-xr-x   8 root root 4.0K Aug 14 03:25 [01;34mlibexec[0m
+drwxr-xr-x  35 root root 4.0K Aug 14 03:26 [01;34minclude[0m
+drwxr-xr-x   3 root root 4.0K Aug 14 03:26 [01;34msrc[0m
+drwxr-xr-x 114 root root 4.0K Aug 14 03:26 [01;34mshare[0m
+drwxr-xr-x  57 root root 4.0K Aug 14 03:26 [01;34mlib[0m
+drwxr-xr-x   2 root root  32K Aug 14 03:26 [01;34mbin[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /var/
+[?2004ltotal 44K
+drwxrwsr-x  2 root staff  4.0K Apr 22  2024 [0m[01;34mlocal[0m
+drwxr-xr-x  2 root root   4.0K May 21  2025 [01;34msnap[0m
+drwxr-xr-x  2 root root   4.0K Aug  5 16:55 [01;34mopt[0m
+drwxrwsr-x  2 root mail   4.0K Aug  5 16:55 [01;34mmail[0m
+lrwxrwxrwx  1 root root      4 Aug  5 16:55 [01;36mrun[0m -> [01;34m/run[0m
+lrwxrwxrwx  1 root root      9 Aug  5 16:55 [01;36mlock[0m -> [30;42m/run/lock[0m
+drwxr-xr-x  4 root root   4.0K Aug  5 16:55 [01;34mspool[0m
+drwxrwsrwt  2 root root   4.0K Aug  5 16:57 [30;42mcrash[0m
+drwxr-xr-x 32 root root   4.0K Aug  5 16:57 [01;34mlib[0m
+drwxr-xr-x 13 root root   4.0K Aug 11 19:18 [01;34mcache[0m
+drwxr-xr-x  2 root root   4.0K Oct 21 18:18 [01;34mbackups[0m
+drwxrwxr-x  8 root syslog 4.0K Dec  3 18:21 [01;34mlog[0m
+drwxrwxrwt  6 root root   4.0K Dec  3 18:21 [30;42mtmp[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# l s[K[Ks -lhrt /tmp/
+[?2004l\total 20K
+drwx------ 2 root root 4.0K Dec  3 18:20 [0m[01;34msnap-private-tmp[0m
+drwx------ 3 root root 4.0K Dec  3 18:20 [01;34msystemd-private-fd2ed9b0b46345ada03b29397db462db-systemd-resolved.service-Zzm3SX[0m
+drwx------ 3 root root 4.0K Dec  3 18:20 [01;34msystemd-private-fd2ed9b0b46345ada03b29397db462db-systemd-timesyncd.service-vibPdU[0m
+drwx------ 3 root root 4.0K Dec  3 18:20 [01;34msystemd-private-fd2ed9b0b46345ada03b29397db462db-systemd-logind.service-GPToWW[0m
+drwx------ 3 root root 4.0K Dec  3 18:20 [01;34msystemd-private-fd2ed9b0b46345ada03b29397db462db-wsl-pro.service-H7NYvP[0m
+[?2004h]0;root@manu: /root@manu:/# \ls -lhrt [K[K[K[K[K[K[K[K[K[K
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /etc/
+[?2004ltotal 812K
+-rw-r--r-- 1 root root        45 Jan 24  2020 bash_completion
+-rw-r--r-- 1 root root       13K Mar 27  2021 services
+-rw-r--r-- 1 root root        34 Aug  2  2022 ld.so.conf
+-rw-r--r-- 1 root root       367 Aug  2  2022 bindresvport.blacklist
+-rw-r--r-- 1 root root       552 Oct 13  2022 pam.conf
+-rw-r--r-- 1 root root      3.1K Oct 17  2022 protocols
+-rw-r--r-- 1 root root       911 Oct 17  2022 rpc
+-rw-r--r-- 1 root root      1.9K Oct 17  2022 ethertypes
+-rw-r--r-- 1 root root       460 Jan 20  2023 zsh_command_not_found
+-rw-r--r-- 1 root root      1.3K Jan 27  2023 ucf.conf
+-rw-r--r-- 1 root root       12K May 23  2023 nanorc
+-rw-r--r-- 1 root root      1.7K Jul  5  2023 deluser.conf
+-rw-r--r-- 1 root root      3.4K Jul  5  2023 adduser.conf
+-rw-r--r-- 1 root root       74K Jul 12  2023 mime.types
+-r--r----- 1 root root      1.8K Jan 29  2024 sudoers
+-rw-r--r-- 1 root root      2.6K Jan 31  2024 gai.conf
+-rw-r--r-- 1 root root       13K Feb 22  2024 login.defs
+lrwxrwxrwx 1 root root        23 Feb 26  2024 [0m[01;36mvtrgb[0m -> /etc/alternatives/vtrgb
+-rw-r--r-- 1 root root      1.2K Mar 22  2024 rsyslog.conf
+-rw-r--r-- 1 root root      2.2K Mar 24  2024 sysctl.conf
+-rw-r--r-- 1 root root      3.0K Mar 30  2024 locale.alias
+-rw-r--r-- 1 root root      1.2K Mar 31  2024 crontab
+-rw-r--r-- 1 root root       191 Mar 31  2024 libaudit.conf
+-rw-r--r-- 1 root root       767 Mar 31  2024 netconfig
+-rw-r--r-- 1 root root       11K Mar 31  2024 sensors3.conf
+-rw-r--r-- 1 root root       111 Mar 31  2024 magic.mime
+-rw-r--r-- 1 root root       111 Mar 31  2024 magic
+-rw-r--r-- 1 root root      1.9K Mar 31  2024 inputrc
+-rw-r--r-- 1 root root      2.3K Mar 31  2024 bash.bashrc
+-rw-r--r-- 1 root root      1.4K Mar 31  2024 dhcpcd.conf
+-rw-r--r-- 1 root root       744 Apr  8  2024 mke2fs.conf
+-rw-r--r-- 1 root root       685 Apr  8  2024 e2scrub.conf
+-rw-r--r-- 1 root root      5.2K Apr  8  2024 manpath.config
+-rw-r--r-- 1 root root      9.6K Apr  8  2024 sudo_logsrvd.conf
+-rw-r--r-- 1 root root      4.3K Apr  8  2024 sudo.conf
+-rw-r--r-- 1 root root       681 Apr  8  2024 xattr.conf
+-rw-r--r-- 1 root root       694 Apr  8  2024 fuse.conf
+-rw-r--r-- 1 root root       586 Apr  8  2024 logrotate.conf
+lrwxrwxrwx 1 root root        13 Apr  8  2024 [01;36mrmt[0m -> [01;32m/usr/sbin/rmt[0m
+-rw-r--r-- 1 root root      2.9K Apr 12  2024 debconf.conf
+drwxr-xr-x 2 root root      4.0K Apr 18  2024 [01;34mnetplan[0m
+drwxr-xr-x 2 root root      4.0K Apr 19  2024 [01;34mtmpfiles.d[0m
+drwx------ 2 root root      4.0K Apr 19  2024 [01;34mcredstore.encrypted[0m
+drwx------ 2 root root      4.0K Apr 19  2024 [01;34mcredstore[0m
+drwxr-xr-x 2 root root      4.0K Apr 19  2024 [01;34mbinfmt.d[0m
+-rw-r--r-- 1 root root       582 Apr 22  2024 profile
+-rw-r--r-- 1 root root        91 Apr 22  2024 networks
+-rw-r--r-- 1 root root       267 Apr 22  2024 legal
+-rw-r--r-- 1 root root        92 Apr 22  2024 host.conf
+-rw-r--r-- 1 root root        11 Apr 22  2024 debian_version
+-rw-r--r-- 1 root root      4.9K Jun 19  2024 wgetrc
+-rw-r--r-- 1 root root      3.9K Mar 10  2025 gprofng.rc
+lrwxrwxrwx 1 root root        21 Aug  1 14:21 [01;36mos-release[0m -> ../usr/lib/os-release
+-rw-r--r-- 1 root root       104 Aug  1 14:21 lsb-release
+-rw-r--r-- 1 root root        19 Aug  1 14:21 issue.net
+-rw-r--r-- 1 root root        26 Aug  1 14:21 issue
+-rw-r--r-- 1 root root        37 Aug  5 16:55 fstab
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mopt[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mselinux[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mterminfo[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mskel[0m
+-rw-r--r-- 1 root root       106 Aug  5 16:55 environment
+lrwxrwxrwx 1 root root        16 Aug  5 16:55 [01;36mvconsole.conf[0m -> default/keyboard
+lrwxrwxrwx 1 root root        19 Aug  5 16:55 [01;36mmtab[0m -> ../proc/self/mounts
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mcron.hourly[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mcron.monthly[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mcron.yearly[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:55 [01;34mkernel[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:55 [01;34mca-certificates[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:55 [01;34mdbus-1[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:55 [01;34mgss[0m
+drwxr-xr-x 8 root root      4.0K Aug  5 16:55 [01;34mnetworkd-dispatcher[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:55 [01;34mlogcheck[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:55 [01;34mdhcp[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34msupercat[0m
+-rw-r--r-- 1 root root       526 Aug  5 16:55 nsswitch.conf
+-rw-r--r-- 1 root root       212 Aug  5 16:55 modules
+lrwxrwxrwx 1 root root        27 Aug  5 16:55 [01;36mlocaltime[0m -> /usr/share/zoneinfo/Etc/UTC
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mnewt[0m
+-rw-r--r-- 1 root root      6.2K Aug  5 16:55 ca-certificates.conf
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mpython3[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:55 [01;34mconsole-setup[0m
+-rw-r--r-- 1 root root        13 Aug  5 16:55 locale.conf
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mrc1.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mmodules-load.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mgnutls[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mpython3.12[0m
+-rw-r--r-- 1 root root      9.4K Aug  5 16:56 locale.gen
+-rw-r--r-- 1 root root         8 Aug  5 16:56 timezone
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34msudoers.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34msysctl.d[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:56 [01;34mssl[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:56 [01;34msecurity[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:56 [01;34miproute2[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mcron.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mvim[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mdepmod.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mmodprobe.d[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:56 [01;34mudev[0m
+drwxr-xr-x 6 root root      4.0K Aug  5 16:56 [01;34msystemd[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mpam.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:56 [01;34mubuntu-advantage[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:56 [01;34mnetwork[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:56 [01;34mperl[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:56 [01;34mdconf[0m
+drwxr-xr-x 5 root root      4.0K Aug  5 16:56 [01;34mxdg[0m
+drwxr-xr-x 5 root root      4.0K Aug  5 16:57 [01;34mvulkan[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:57 [01;34mpolkit-1[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:57 [01;34mglvnd[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:57 [01;34mpm[0m
+drwxr-xr-x 7 root root      4.0K Aug  5 16:57 [01;34mX11[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34msensors.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mldap[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mapparmor[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrcS.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mbyobu[0m
+drwxr-xr-x 4 root root      4.0K Aug  5 16:57 [01;34mfonts[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:57 [01;34mssh[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrc6.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrc0.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mgroff[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34msgml[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mprofile.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrsyslog.d[0m
+drwxr-xr-x 9 root root      4.0K Aug  5 16:57 [01;34mapparmor.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mcron.weekly[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mbash_completion.d[0m
+drwxrwxr-x 2 root landscape 4.0K Aug  5 16:57 [01;34mlandscape[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34minit.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrc5.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrc4.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrc3.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mrc2.d[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:57 [01;34mapport[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mcron.daily[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mdefault[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mlogrotate.d[0m
+drwxr-xr-x 3 root root      4.0K Aug  5 16:57 [01;34mupdate-manager[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mupdate-motd.d[0m
+-rw-r--r-- 1 root root       132 Aug  5 16:57 shells
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mgtk-3.0[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34menvironment.d[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mxml[0m
+drwxr-xr-x 2 root root      4.0K Aug  5 16:57 [01;34mPackageKit[0m
+-rw-r--r-- 1 root root       204 Aug  5 16:57 wsl-distribution.conf
+drwxr-xr-x 8 root root      4.0K Aug  5 16:57 [01;34mapt[0m
+-r--r--r-- 1 root root        33 Aug 11 19:17 machine-id
+drwxr-xr-x 5 root root      4.0K Aug 11 19:18 [01;34mcloud[0m
+-rw-r--r-- 1 root root        46 Aug 11 19:18 wsl.conf
+drwxr-xr-x 3 root root      4.0K Aug 14 03:26 [01;34mapache2[0m
+drwxr-xr-x 4 root root      4.0K Aug 14 03:26 [01;34mlighttpd[0m
+drwxr-xr-x 2 root root      4.0K Aug 14 03:26 [01;34mld.so.conf.d[0m
+drwxr-xr-x 4 root root      4.0K Aug 14 03:26 [01;34mdpkg[0m
+drwxr-xr-x 2 root root      4.0K Aug 14 03:26 [01;34malternatives[0m
+-rw-r--r-- 1 root root        89 Nov 12 18:44 subuid-
+-rw-r--r-- 1 root root        89 Nov 12 18:44 subgid-
+-rw-r----- 1 root shadow     967 Nov 12 18:44 shadow-
+-rw-r--r-- 1 root root      1.6K Nov 12 18:44 passwd-
+-rw-r----- 1 root shadow     720 Nov 12 18:44 gshadow-
+-rw-r--r-- 1 root root       847 Nov 12 18:44 group-
+-rw-r--r-- 1 root root      1.5K Nov 12 18:44 passwd
+-rw-r----- 1 root shadow     864 Nov 12 18:44 shadow
+-rw-r--r-- 1 root root       819 Nov 12 18:44 group
+-rw-r----- 1 root shadow     696 Nov 12 18:44 gshadow
+-rw-r--r-- 1 root root        66 Nov 12 18:44 subuid
+-rw-r--r-- 1 root root        66 Nov 12 18:44 subgid
+-rw-r--r-- 1 root root       19K Dec  3 18:20 ld.so.cache
+-rw-r--r-- 1 root root         5 Dec  3 18:20 hostname
+-rw-r--r-- 1 root root       405 Dec  3 18:20 hosts
+lrwxrwxrwx 1 root root        20 Dec  3 18:21 [01;36mresolv.conf[0m -> /mnt/wsl/resolv.conf
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /home/
+[?2004ltotal 4.0K
+drwxr-x--- 6 kaval5095 kaval5095 4.0K Aug 18 17:43 [0m[01;34mkaval5095[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# [K]0;root@manu: /root@manu:/# [K]0;root@manu: /root@manu:/# ls -lhrt /opt/
+[?2004ltotal 0
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt .[K/sv[Krv/
+[?2004ltotal 0
+[?2004h]0;root@manu: /root@manu:/# ls -lhrt /run/
+[?2004ltotal 16K
+drwxrwxrwt  2 root root   40 Dec  3 18:20 [0m[30;42mshm[0m
+drwxr-xr-x  2 root root   40 Dec  3 18:20 [01;34mmount[0m
+drwxr-xr-x  2 root root  120 Dec  3 18:20 [01;34mcloud-init[0m
+prw-------  1 root root    0 Dec  3 18:20 [40;33minitctl[0m
+drwxr-xr-x  2 root root   80 Dec  3 18:20 [01;34mtmpfiles.d[0m
+drwxr-xr-x  3 root root   60 Dec  3 18:20 [01;34mlog[0m
+drwxr-xr-x  2 root root   40 Dec  3 18:20 [01;34msetrans[0m
+drwxr-xr-x  2 root root   40 Dec  3 18:20 [01;34msendsigs.omit.d[0m
+drwxrwxrwt  3 root root   60 Dec  3 18:20 [30;42mlock[0m
+drwxr-xr-x  2 root root   80 Dec  3 18:20 [01;34mconsole-setup[0m
+drwxr-xr-x  3 root root   80 Dec  3 18:20 [01;34mdbus[0m
+srw-------  1 root root    0 Dec  3 18:20 [01;35mapport.socket[0m
+srw-rw-rw-  1 root root    0 Dec  3 18:20 [01;35msnapd.socket[0m
+srw-rw-rw-  1 root root    0 Dec  3 18:20 [01;35msnapd-snap.socket[0m
+drwxr-xr-x  2 root root   60 Dec  3 18:20 [01;34muuidd[0m
+-rw-r--r--  1 root root    4 Dec  3 18:20 crond.pid
+----------  1 root root    0 Dec  3 18:20 crond.reboot
+drwxr-xr-x  2 root root   40 Dec  3 18:21 [01;34mcredentials[0m
+-rw-------  1 root root    0 Dec  3 18:21 agetty.reload
+-rw-r--r--  1 root root  491 Dec  3 18:21 motd.dynamic.new
+drwxr-xr-x 23 root root  600 Dec  3 18:21 [01;34msystemd[0m
+drwxr-xr-x  2 root root  100 Dec  3 18:21 [01;34mWSL[0m
+drwx--x--x  3 root root   60 Dec  3 18:21 [01;34msudo[0m
+-rw-rw-r--  1 root utmp 2.3K Dec  3 18:21 utmp
+drwxr-xr-x  4 root root   80 Dec  3 18:21 [01;34muser[0m
+-rw-r--r--  1 root root  491 Dec  3 18:21 motd
+drwxr-xr-x  7 root root  160 Dec  3 18:33 [01;34mudev[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /proc/
+[?2004ltotal 0
+lrwxrwxrwx  1 root             root                0 Dec  3 18:20 [0m[01;36mthread-self[0m -> [01;34m803/task/803[0m
+lrwxrwxrwx  1 root             root                0 Dec  3 18:20 [01;36mself[0m -> [01;34m803[0m
+dr-xr-xr-x  1 root             root                0 Dec  3 18:20 [01;34msys[0m
+-r--r--r--  1 root             root              146 Dec  3 18:20 cmdline
+lrwxrwxrwx  1 root             root               11 Dec  3 18:20 [01;36mmounts[0m -> self/mounts
+-r--r--r--  1 root             root                0 Dec  3 18:20 filesystems
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m2[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m1[0m
+lrwxrwxrwx  1 root             root                8 Dec  3 18:20 [01;36mnet[0m -> [01;34mself/net[0m
+-r--r--r--  1 root             root                0 Dec  3 18:20 cpuinfo
+-r--------  1 root             root             128T Dec  3 18:20 kcore
+dr-xr-xr-x  5 root             root                0 Dec  3 18:20 [01;34mpressure[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m6[0m
+-r--r--r--  1 root             root                0 Dec  3 18:20 uptime
+-r--r--r--  1 root             root                0 Dec  3 18:20 swaps
+-r--r--r--  1 root             root                0 Dec  3 18:20 devices
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m42[0m
+-r--r--r--  1 root             root                0 Dec  3 18:20 meminfo
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m92[0m
+dr-xr-xr-x  9 systemd-resolve  systemd-resolve     0 Dec  3 18:20 [01;34m107[0m
+dr-xr-xr-x  9 systemd-timesync systemd-timesync    0 Dec  3 18:20 [01;34m113[0m
+-r--r--r--  1 root             root                0 Dec  3 18:20 cgroups
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m174[0m
+dr-xr-xr-x  9 messagebus       messagebus          0 Dec  3 18:20 [01;34m175[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m188[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m192[0m
+dr-xr-xr-x  9 syslog           syslog              0 Dec  3 18:20 [01;34m207[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m210[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m213[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:20 [01;34m222[0m
+-r--------  1 root             root                0 Dec  3 18:20 kmsg
+dr-xr-xr-x  9 root             kaval5095           0 Dec  3 18:21 [01;34m322[0m
+-r--r--r--  1 root             root                0 Dec  3 18:21 loadavg
+dr-xr-xr-x  9 kaval5095        kaval5095           0 Dec  3 18:21 [01;34m387[0m
+dr-xr-xr-x  9 kaval5095        kaval5095           0 Dec  3 18:21 [01;34m388[0m
+dr-xr-xr-x  9 kaval5095        kaval5095           0 Dec  3 18:21 [01;34m477[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:21 [01;34m506[0m
+-r--r--r--  1 root             root                0 Dec  3 18:21 stat
+dr-xr-xr-x  9 root             root                0 Dec  3 18:21 [01;34m517[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:21 [01;34m518[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:25 [01;34m738[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 zoneinfo
+-r--r--r--  1 root             root                0 Dec  3 18:34 vmstat
+-r--------  1 root             root                0 Dec  3 18:34 vmallocinfo
+-r--r--r--  1 root             root                0 Dec  3 18:34 version
+dr-xr-xr-x  6 root             root                0 Dec  3 18:34 [01;34mtty[0m
+-r--------  1 root             root                0 Dec  3 18:34 timer_list
+dr-xr-xr-x  5 root             root                0 Dec  3 18:34 [01;34msysvipc[0m
+--w-------  1 root             root                0 Dec  3 18:34 sysrq-trigger
+-r--r--r--  1 root             root                0 Dec  3 18:34 softirqs
+-r--------  1 root             root                0 Dec  3 18:34 slabinfo
+dr-xr-xr-x  5 root             root                0 Dec  3 18:34 [01;34mscsi[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 schedstat
+-r--r--r--  1 root             root                0 Dec  3 18:34 partitions
+-r--------  1 root             root                0 Dec  3 18:34 pagetypeinfo
+-rw-r--r--  1 root             root                0 Dec  3 18:34 mtrr
+dr-xr-xr-x  4 root             root                0 Dec  3 18:34 [01;34mmpt[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 modules
+-r--r--r--  1 root             root                0 Dec  3 18:34 misc
+-r--r--r--  1 root             root                0 Dec  3 18:34 locks
+-rw-r--r--  1 root             root                0 Dec  3 18:34 latency_stats
+-r--------  1 root             root                0 Dec  3 18:34 kpageflags
+-r--------  1 root             root                0 Dec  3 18:34 kpagecount
+-r--------  1 root             root                0 Dec  3 18:34 kpagecgroup
+-r--r--r--  1 root             root                0 Dec  3 18:34 keys
+-r--r--r--  1 root             root                0 Dec  3 18:34 key-users
+-r--r--r--  1 root             root                0 Dec  3 18:34 kallsyms
+dr-xr-xr-x 24 root             root                0 Dec  3 18:34 [01;34mirq[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 ioports
+-r--r--r--  1 root             root                0 Dec  3 18:34 iomem
+-r--r--r--  1 root             root                0 Dec  3 18:34 interrupts
+dr-xr-xr-x  7 root             root                0 Dec  3 18:34 [01;34mfs[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 fb
+-r--r--r--  1 root             root                0 Dec  3 18:34 execdomains
+dr-xr-xr-x  3 root             root                0 Dec  3 18:34 [01;34mdynamic_debug[0m
+dr-xr-xr-x  3 root             root                0 Dec  3 18:34 [01;34mdriver[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 dma
+-r--r--r--  1 root             root                0 Dec  3 18:34 diskstats
+-r--r--r--  1 root             root                0 Dec  3 18:34 crypto
+-r--r--r--  1 root             root                0 Dec  3 18:34 consoles
+-r--r--r--  1 root             root              47K Dec  3 18:34 [01;31mconfig.gz[0m
+dr-xr-xr-x  4 root             root                0 Dec  3 18:34 [01;34mbus[0m
+-r--r--r--  1 root             root                0 Dec  3 18:34 buddyinfo
+dr-xr-xr-x  3 root             root                0 Dec  3 18:34 [01;34macpi[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:34 [01;34m803[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:34 [01;34m739[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:34 [01;34m530[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:34 [01;34m529[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:34 [01;34m476[0m
+dr-xr-xr-x  9 root             root                0 Dec  3 18:34 [01;34m475[0m
+dr-xr-xr-x  9 kaval5095        kaval5095           0 Dec  3 18:34 [01;34m399[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /sys/
+[?2004ltotal 0
+drwxr-xr-x  10 root root 0 Dec  3 18:20 [0m[01;34mfs[0m
+drwxr-xr-x 185 root root 0 Dec  3 18:20 [01;34mmodule[0m
+drwxr-xr-x  14 root root 0 Dec  3 18:20 [01;34mdevices[0m
+drwxr-xr-x  35 root root 0 Dec  3 18:20 [01;34mbus[0m
+drwxr-xr-x   4 root root 0 Dec  3 18:20 [01;34mdev[0m
+drwxr-xr-x  71 root root 0 Dec  3 18:20 [01;34mclass[0m
+drwxr-xr-x   4 root root 0 Dec  3 18:20 [01;34mfirmware[0m
+drwxr-xr-x  16 root root 0 Dec  3 18:20 [01;34mkernel[0m
+drwxr-xr-x   3 root root 0 Dec  3 18:35 [01;34mpower[0m
+drwxr-xr-x   2 root root 0 Dec  3 18:35 [01;34mhypervisor[0m
+drwxr-xr-x   2 root root 0 Dec  3 18:35 [01;34mblock[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /etc/[K[K[K[Kdev/
+[?2004ltotal 0
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [0m[01;34mmapper[0m
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [01;34mnet[0m
+drwxrwxrwt 2 root root          40 Dec  3 18:20 [30;42mmqueue[0m
+drwxr-xr-x 2 root root         120 Dec  3 18:20 [01;34mbsg[0m
+lrwxrwxrwx 1 root root          15 Dec  3 18:20 [01;36mstdout[0m -> [40;33;01m/proc/self/fd/1[0m
+lrwxrwxrwx 1 root root          15 Dec  3 18:20 [01;36mstdin[0m -> [40;33;01m/proc/self/fd/0[0m
+lrwxrwxrwx 1 root root          15 Dec  3 18:20 [01;36mstderr[0m -> [40;33;01m/proc/self/fd/2[0m
+lrwxrwxrwx 1 root root          13 Dec  3 18:20 [01;36mfd[0m -> [01;34m/proc/self/fd[0m
+drwxrwxrwt 2 root root          40 Dec  3 18:20 [30;42mshm[0m
+drwxr-xr-x 2 root root           0 Dec  3 18:20 [01;34mpts[0m
+lrwxrwxrwx 1 root root          11 Dec  3 18:20 [01;36mcore[0m -> /proc/kcore
+lrwxrwxrwx 1 root root          28 Dec  3 18:20 [01;36mlog[0m -> [01;35m/run/systemd/journal/dev-log[0m
+lrwxrwxrwx 1 root root          12 Dec  3 18:20 [01;36minitctl[0m -> [40;33m/run/initctl[0m
+drwxr-xr-x 2 root root           0 Dec  3 18:20 [01;34mhugepages[0m
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [01;34mvfio[0m
+crw------- 1 root root     10, 223 Dec  3 18:20 [40;33;01muinput[0m
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [01;34msnd[0m
+crw------- 1 root root     10, 144 Dec  3 18:20 [40;33;01mnvram[0m
+crw------- 1 root root     10, 203 Dec  3 18:20 [40;33;01mcuse[0m
+crw------- 1 root root     10, 234 Dec  3 18:20 [40;33;01mbtrfs-control[0m
+crw-rw---- 1 root kvm      10, 241 Dec  3 18:20 [40;33;01mvhost-vsock[0m
+crw-rw---- 1 root kvm      10, 238 Dec  3 18:20 [40;33;01mvhost-net[0m
+brw-rw---- 1 root disk      7,   2 Dec  3 18:20 [40;33;01mloop2[0m
+brw-rw---- 1 root disk      7,   0 Dec  3 18:20 [40;33;01mloop0[0m
+brw-rw---- 1 root disk      1,   3 Dec  3 18:20 [40;33;01mram3[0m
+brw-rw---- 1 root disk      1,   2 Dec  3 18:20 [40;33;01mram2[0m
+brw-rw---- 1 root disk      1,  14 Dec  3 18:20 [40;33;01mram14[0m
+brw-rw---- 1 root disk      1,  13 Dec  3 18:20 [40;33;01mram13[0m
+brw-rw---- 1 root disk      1,  10 Dec  3 18:20 [40;33;01mram10[0m
+brw-rw---- 1 root disk      1,   1 Dec  3 18:20 [40;33;01mram1[0m
+brw-rw---- 1 root disk      1,   0 Dec  3 18:20 [40;33;01mram0[0m
+brw-rw---- 1 root disk      7,   6 Dec  3 18:20 [40;33;01mloop6[0m
+brw-rw---- 1 root disk      7,   5 Dec  3 18:20 [40;33;01mloop5[0m
+brw-rw---- 1 root disk      7,   4 Dec  3 18:20 [40;33;01mloop4[0m
+brw-rw---- 1 root disk      7,   3 Dec  3 18:20 [40;33;01mloop3[0m
+brw-rw---- 1 root disk      7,   1 Dec  3 18:20 [40;33;01mloop1[0m
+brw-rw---- 1 root disk      1,   9 Dec  3 18:20 [40;33;01mram9[0m
+brw-rw---- 1 root disk      1,   8 Dec  3 18:20 [40;33;01mram8[0m
+brw-rw---- 1 root disk      1,   6 Dec  3 18:20 [40;33;01mram6[0m
+brw-rw---- 1 root disk      1,   5 Dec  3 18:20 [40;33;01mram5[0m
+brw-rw---- 1 root disk      1,   4 Dec  3 18:20 [40;33;01mram4[0m
+brw-rw---- 1 root disk      1,  15 Dec  3 18:20 [40;33;01mram15[0m
+brw-rw---- 1 root disk      1,  12 Dec  3 18:20 [40;33;01mram12[0m
+brw-rw---- 1 root disk      1,  11 Dec  3 18:20 [40;33;01mram11[0m
+brw-rw---- 1 root disk      7,   7 Dec  3 18:20 [40;33;01mloop7[0m
+crw------- 1 root root    229,   4 Dec  3 18:20 [40;33;01mhvc4[0m
+crw------- 1 root root    229,   1 Dec  3 18:20 [40;33;01mhvc1[0m
+crw------- 1 root root    229,   0 Dec  3 18:20 [40;33;01mhvc0[0m
+crw------- 1 root root      5,   1 Dec  3 18:20 [40;33;01mconsole[0m
+crw--w---- 1 root tty       4,  12 Dec  3 18:20 [40;33;01mtty12[0m
+crw--w---- 1 root tty       4,   1 Dec  3 18:20 [40;33;01mtty1[0m
+crw--w---- 1 root tty       4,   0 Dec  3 18:20 [40;33;01mtty0[0m
+brw-rw---- 1 root disk      1,   7 Dec  3 18:20 [40;33;01mram7[0m
+crw------- 1 root root    229,   7 Dec  3 18:20 [40;33;01mhvc7[0m
+crw------- 1 root root    229,   6 Dec  3 18:20 [40;33;01mhvc6[0m
+crw------- 1 root root    229,   5 Dec  3 18:20 [40;33;01mhvc5[0m
+crw------- 1 root root    229,   3 Dec  3 18:20 [40;33;01mhvc3[0m
+crw--w---- 1 root tty     229,   2 Dec  3 18:20 [40;33;01mhvc2[0m
+crw-rw---- 1 root dialout   4,  66 Dec  3 18:20 [40;33;01mttyS2[0m
+crw-rw---- 1 root dialout   4,  65 Dec  3 18:20 [40;33;01mttyS1[0m
+crw-rw---- 1 root dialout   4,  64 Dec  3 18:20 [40;33;01mttyS0[0m
+crw--w---- 1 root tty       4,  23 Dec  3 18:20 [40;33;01mtty23[0m
+crw--w---- 1 root tty       4,  22 Dec  3 18:20 [40;33;01mtty22[0m
+crw--w---- 1 root tty       4,  21 Dec  3 18:20 [40;33;01mtty21[0m
+crw--w---- 1 root tty       4,  20 Dec  3 18:20 [40;33;01mtty20[0m
+crw--w---- 1 root tty       4,   2 Dec  3 18:20 [40;33;01mtty2[0m
+crw--w---- 1 root tty       4,  19 Dec  3 18:20 [40;33;01mtty19[0m
+crw--w---- 1 root tty       4,  18 Dec  3 18:20 [40;33;01mtty18[0m
+crw--w---- 1 root tty       4,  17 Dec  3 18:20 [40;33;01mtty17[0m
+crw--w---- 1 root tty       4,  16 Dec  3 18:20 [40;33;01mtty16[0m
+crw--w---- 1 root tty       4,  15 Dec  3 18:20 [40;33;01mtty15[0m
+crw--w---- 1 root tty       4,  14 Dec  3 18:20 [40;33;01mtty14[0m
+crw--w---- 1 root tty       4,  13 Dec  3 18:20 [40;33;01mtty13[0m
+crw--w---- 1 root tty       4,  11 Dec  3 18:20 [40;33;01mtty11[0m
+crw--w---- 1 root tty       4,  10 Dec  3 18:20 [40;33;01mtty10[0m
+crw-rw---- 1 root dialout   4,  71 Dec  3 18:20 [40;33;01mttyS7[0m
+crw-rw---- 1 root dialout   4,  70 Dec  3 18:20 [40;33;01mttyS6[0m
+crw-rw---- 1 root dialout   4,  68 Dec  3 18:20 [40;33;01mttyS4[0m
+crw-rw---- 1 root dialout   4,  67 Dec  3 18:20 [40;33;01mttyS3[0m
+crw--w---- 1 root tty       4,  34 Dec  3 18:20 [40;33;01mtty34[0m
+crw--w---- 1 root tty       4,  33 Dec  3 18:20 [40;33;01mtty33[0m
+crw--w---- 1 root tty       4,  32 Dec  3 18:20 [40;33;01mtty32[0m
+crw--w---- 1 root tty       4,  31 Dec  3 18:20 [40;33;01mtty31[0m
+crw--w---- 1 root tty       4,  30 Dec  3 18:20 [40;33;01mtty30[0m
+crw--w---- 1 root tty       4,   3 Dec  3 18:20 [40;33;01mtty3[0m
+crw--w---- 1 root tty       4,  29 Dec  3 18:20 [40;33;01mtty29[0m
+crw--w---- 1 root tty       4,  28 Dec  3 18:20 [40;33;01mtty28[0m
+crw--w---- 1 root tty       4,  27 Dec  3 18:20 [40;33;01mtty27[0m
+crw--w---- 1 root tty       4,  26 Dec  3 18:20 [40;33;01mtty26[0m
+crw--w---- 1 root tty       4,  25 Dec  3 18:20 [40;33;01mtty25[0m
+crw--w---- 1 root tty       4,  24 Dec  3 18:20 [40;33;01mtty24[0m
+crw-rw---- 1 root dialout   4,  69 Dec  3 18:20 [40;33;01mttyS5[0m
+crw--w---- 1 root tty       4,  51 Dec  3 18:20 [40;33;01mtty51[0m
+crw--w---- 1 root tty       4,  49 Dec  3 18:20 [40;33;01mtty49[0m
+crw--w---- 1 root tty       4,  47 Dec  3 18:20 [40;33;01mtty47[0m
+crw--w---- 1 root tty       4,  46 Dec  3 18:20 [40;33;01mtty46[0m
+crw--w---- 1 root tty       4,  45 Dec  3 18:20 [40;33;01mtty45[0m
+crw--w---- 1 root tty       4,  43 Dec  3 18:20 [40;33;01mtty43[0m
+crw--w---- 1 root tty       4,  42 Dec  3 18:20 [40;33;01mtty42[0m
+crw--w---- 1 root tty       4,   4 Dec  3 18:20 [40;33;01mtty4[0m
+crw--w---- 1 root tty       4,  39 Dec  3 18:20 [40;33;01mtty39[0m
+crw--w---- 1 root tty       4,  38 Dec  3 18:20 [40;33;01mtty38[0m
+crw--w---- 1 root tty       4,  36 Dec  3 18:20 [40;33;01mtty36[0m
+crw--w---- 1 root tty       4,  61 Dec  3 18:20 [40;33;01mtty61[0m
+crw--w---- 1 root tty       4,  60 Dec  3 18:20 [40;33;01mtty60[0m
+crw--w---- 1 root tty       4,   6 Dec  3 18:20 [40;33;01mtty6[0m
+crw--w---- 1 root tty       4,  59 Dec  3 18:20 [40;33;01mtty59[0m
+crw--w---- 1 root tty       4,  58 Dec  3 18:20 [40;33;01mtty58[0m
+crw--w---- 1 root tty       4,  57 Dec  3 18:20 [40;33;01mtty57[0m
+crw--w---- 1 root tty       4,  54 Dec  3 18:20 [40;33;01mtty54[0m
+crw--w---- 1 root tty       4,  53 Dec  3 18:20 [40;33;01mtty53[0m
+crw--w---- 1 root tty       4,   5 Dec  3 18:20 [40;33;01mtty5[0m
+crw--w---- 1 root tty       4,  44 Dec  3 18:20 [40;33;01mtty44[0m
+crw--w---- 1 root tty       4,  40 Dec  3 18:20 [40;33;01mtty40[0m
+crw--w---- 1 root tty       4,  37 Dec  3 18:20 [40;33;01mtty37[0m
+crw--w---- 1 root tty       4,  35 Dec  3 18:20 [40;33;01mtty35[0m
+crw--w---- 1 root tty       4,   9 Dec  3 18:20 [40;33;01mtty9[0m
+crw--w---- 1 root tty       4,   8 Dec  3 18:20 [40;33;01mtty8[0m
+crw--w---- 1 root tty       4,   7 Dec  3 18:20 [40;33;01mtty7[0m
+crw--w---- 1 root tty       4,  63 Dec  3 18:20 [40;33;01mtty63[0m
+crw--w---- 1 root tty       4,  62 Dec  3 18:20 [40;33;01mtty62[0m
+crw--w---- 1 root tty       4,  56 Dec  3 18:20 [40;33;01mtty56[0m
+crw--w---- 1 root tty       4,  55 Dec  3 18:20 [40;33;01mtty55[0m
+crw--w---- 1 root tty       4,  52 Dec  3 18:20 [40;33;01mtty52[0m
+crw--w---- 1 root tty       4,  50 Dec  3 18:20 [40;33;01mtty50[0m
+crw--w---- 1 root tty       4,  48 Dec  3 18:20 [40;33;01mtty48[0m
+crw--w---- 1 root tty       4,  41 Dec  3 18:20 [40;33;01mtty41[0m
+brw-rw---- 1 root disk      8,  32 Dec  3 18:20 [40;33;01msdc[0m
+drwxr-xr-x 6 root root         120 Dec  3 18:20 [01;34mdisk[0m
+brw-rw---- 1 root disk      8,  48 Dec  3 18:20 [40;33;01msdd[0m
+crw-rw---- 1 root disk     21,   1 Dec  3 18:20 [40;33;01msg1[0m
+crw-rw---- 1 root disk     21,   3 Dec  3 18:20 [40;33;01msg3[0m
+crw-rw---- 1 root disk     21,   2 Dec  3 18:20 [40;33;01msg2[0m
+brw-rw---- 1 root disk      8,  16 Dec  3 18:20 [40;33;01msdb[0m
+crw-rw---- 1 root disk     21,   0 Dec  3 18:20 [40;33;01msg0[0m
+brw-rw---- 1 root disk      8,   0 Dec  3 18:20 [40;33;01msda[0m
+drwxr-xr-x 2 root root         600 Dec  3 18:20 [01;34mblock[0m
+crw------- 1 root root    244,   1 Dec  3 18:20 [40;33;01mvport0p1[0m
+crw------- 1 root root    244,   0 Dec  3 18:20 [40;33;01mvport0p0[0m
+crw------- 1 root root    244,   2 Dec  3 18:20 [40;33;01mvport0p2[0m
+drwxr-xr-x 2 root root         100 Dec  3 18:20 [01;34mvirtio-ports[0m
+crw------- 1 root root    249,   0 Dec  3 18:20 [40;33;01mrtc0[0m
+lrwxrwxrwx 1 root root           4 Dec  3 18:20 [01;36mrtc[0m -> [40;33;01mrtc0[0m
+crw-rw-rw- 1 root root      1,   5 Dec  3 18:20 [40;33;01mzero[0m
+crw-rw-rw- 1 root root      1,   9 Dec  3 18:20 [40;33;01murandom[0m
+crw-rw-rw- 1 root root      1,   8 Dec  3 18:20 [40;33;01mrandom[0m
+crw------- 1 root root     10, 220 Dec  3 18:20 [40;33;01mmptctl[0m
+crw-r----- 1 root kmem      1,   1 Dec  3 18:20 [40;33;01mmem[0m
+crw-r--r-- 1 root root      1,  11 Dec  3 18:20 [40;33;01mkmsg[0m
+crw-rw-rw- 1 root root     10, 229 Dec  3 18:20 [40;33;01mfuse[0m
+crw-rw-rw- 1 root root      1,   7 Dec  3 18:20 [40;33;01mfull[0m
+crw-rw-rw- 1 root root     10, 125 Dec  3 18:20 [40;33;01mdxg[0m
+crw------- 1 root root     10, 123 Dec  3 18:20 [40;33;01mcpu_dma_latency[0m
+crw-r--r-- 1 root root     10, 235 Dec  3 18:20 [40;33;01mautofs[0m
+crw-rw-rw- 1 root root     10, 124 Dec  3 18:20 [40;33;01mvsock[0m
+crw------- 1 root root     10, 127 Dec  3 18:20 [40;33;01mvga_arbiter[0m
+crw------- 1 root root     10, 126 Dec  3 18:20 [40;33;01muserfaultfd[0m
+crw------- 1 root root     10, 231 Dec  3 18:20 [40;33;01msnapshot[0m
+crw-rw-rw- 1 root root      1,   3 Dec  3 18:20 [40;33;01mnull[0m
+crw------- 1 root root     10, 227 Dec  3 18:20 [40;33;01mmcelog[0m
+crw-rw---- 1 root disk     10, 237 Dec  3 18:20 [40;33;01mloop-control[0m
+crw------- 1 root root     10, 183 Dec  3 18:20 [40;33;01mhwrng[0m
+crw-rw---- 1 root tty       7,  64 Dec  3 18:20 [40;33;01mvcsu[0m
+crw-rw---- 1 root tty       7, 129 Dec  3 18:20 [40;33;01mvcsa1[0m
+crw-rw---- 1 root tty       7,   1 Dec  3 18:20 [40;33;01mvcs1[0m
+crw-rw---- 1 root tty       7,   0 Dec  3 18:20 [40;33;01mvcs[0m
+crw------- 1 root root     10, 228 Dec  3 18:20 [40;33;01mhpet[0m
+crw-rw---- 1 root tty       7,  65 Dec  3 18:20 [40;33;01mvcsu1[0m
+crw-rw---- 1 root tty       7, 128 Dec  3 18:20 [40;33;01mvcsa[0m
+lrwxrwxrwx 1 root root           4 Dec  3 18:20 [01;36mptp_hyperv[0m -> [40;33;01mptp0[0m
+crw------- 1 root root    247,   0 Dec  3 18:20 [40;33;01mptp0[0m
+crw------- 1 root root    108,   0 Dec  3 18:20 [40;33;01mppp[0m
+crw-rw---- 1 root tty       7,  70 Dec  3 18:20 [40;33;01mvcsu6[0m
+crw-rw---- 1 root tty       7, 134 Dec  3 18:20 [40;33;01mvcsa6[0m
+crw-rw---- 1 root tty       7,   6 Dec  3 18:20 [40;33;01mvcs6[0m
+crw-rw---- 1 root tty       7,  68 Dec  3 18:20 [40;33;01mvcsu4[0m
+crw-rw---- 1 root tty       7,  67 Dec  3 18:20 [40;33;01mvcsu3[0m
+crw-rw---- 1 root tty       7,  66 Dec  3 18:20 [40;33;01mvcsu2[0m
+crw-rw---- 1 root tty       7, 132 Dec  3 18:20 [40;33;01mvcsa4[0m
+crw-rw---- 1 root tty       7, 131 Dec  3 18:20 [40;33;01mvcsa3[0m
+crw-rw---- 1 root tty       7, 130 Dec  3 18:20 [40;33;01mvcsa2[0m
+crw-rw---- 1 root tty       7,   4 Dec  3 18:20 [40;33;01mvcs4[0m
+crw-rw---- 1 root tty       7,   3 Dec  3 18:20 [40;33;01mvcs3[0m
+crw-rw---- 1 root tty       7,   2 Dec  3 18:20 [40;33;01mvcs2[0m
+crw-rw---- 1 root tty       7, 133 Dec  3 18:20 [40;33;01mvcsa5[0m
+crw-rw---- 1 root tty       7,   5 Dec  3 18:20 [40;33;01mvcs5[0m
+crw-rw---- 1 root tty       7,  69 Dec  3 18:20 [40;33;01mvcsu5[0m
+crw-rw---- 1 root kvm      10, 232 Dec  3 18:20 [40;33;01mkvm[0m
+drwxr-xr-x 2 root root        2.8K Dec  3 18:20 [01;34mchar[0m
+crw-rw-rw- 1 root tty       5,   0 Dec  3 18:35 [40;33;01mtty[0m
+crw-rw-rw- 1 root tty       5,   2 Dec  3 18:35 [40;33;01mptmx[0m
+[?2004h]0;root@manu: /root@manu:/# l[K
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /mnt/
+[?2004ltotal 0
+drwxrwxrwx 1 kaval5095 kaval5095 4.0K Nov 25 17:53 [0m[34;42mc[0m
+drwxrwxrwt 2 root      root        60 Dec  3 18:20 [30;42mwsl[0m
+drwxrwxrwt 7 root      root       300 Dec  3 18:20 [30;42mwslg[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /media/
+[?2004ltotal 0
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lhrt /dev/
+[?2004ltotal 0
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [0m[01;34mmapper[0m
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [01;34mnet[0m
+drwxrwxrwt 2 root root          40 Dec  3 18:20 [30;42mmqueue[0m
+drwxr-xr-x 2 root root         120 Dec  3 18:20 [01;34mbsg[0m
+lrwxrwxrwx 1 root root          15 Dec  3 18:20 [01;36mstdout[0m -> [40;33;01m/proc/self/fd/1[0m
+lrwxrwxrwx 1 root root          15 Dec  3 18:20 [01;36mstdin[0m -> [40;33;01m/proc/self/fd/0[0m
+lrwxrwxrwx 1 root root          15 Dec  3 18:20 [01;36mstderr[0m -> [40;33;01m/proc/self/fd/2[0m
+lrwxrwxrwx 1 root root          13 Dec  3 18:20 [01;36mfd[0m -> [01;34m/proc/self/fd[0m
+drwxrwxrwt 2 root root          40 Dec  3 18:20 [30;42mshm[0m
+drwxr-xr-x 2 root root           0 Dec  3 18:20 [01;34mpts[0m
+lrwxrwxrwx 1 root root          11 Dec  3 18:20 [01;36mcore[0m -> /proc/kcore
+lrwxrwxrwx 1 root root          28 Dec  3 18:20 [01;36mlog[0m -> [01;35m/run/systemd/journal/dev-log[0m
+lrwxrwxrwx 1 root root          12 Dec  3 18:20 [01;36minitctl[0m -> [40;33m/run/initctl[0m
+drwxr-xr-x 2 root root           0 Dec  3 18:20 [01;34mhugepages[0m
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [01;34mvfio[0m
+crw------- 1 root root     10, 223 Dec  3 18:20 [40;33;01muinput[0m
+drwxr-xr-x 2 root root          60 Dec  3 18:20 [01;34msnd[0m
+crw------- 1 root root     10, 144 Dec  3 18:20 [40;33;01mnvram[0m
+crw------- 1 root root     10, 203 Dec  3 18:20 [40;33;01mcuse[0m
+crw------- 1 root root     10, 234 Dec  3 18:20 [40;33;01mbtrfs-control[0m
+crw-rw---- 1 root kvm      10, 241 Dec  3 18:20 [40;33;01mvhost-vsock[0m
+crw-rw---- 1 root kvm      10, 238 Dec  3 18:20 [40;33;01mvhost-net[0m
+brw-rw---- 1 root disk      7,   2 Dec  3 18:20 [40;33;01mloop2[0m
+brw-rw---- 1 root disk      7,   0 Dec  3 18:20 [40;33;01mloop0[0m
+brw-rw---- 1 root disk      1,   3 Dec  3 18:20 [40;33;01mram3[0m
+brw-rw---- 1 root disk      1,   2 Dec  3 18:20 [40;33;01mram2[0m
+brw-rw---- 1 root disk      1,  14 Dec  3 18:20 [40;33;01mram14[0m
+brw-rw---- 1 root disk      1,  13 Dec  3 18:20 [40;33;01mram13[0m
+brw-rw---- 1 root disk      1,  10 Dec  3 18:20 [40;33;01mram10[0m
+brw-rw---- 1 root disk      1,   1 Dec  3 18:20 [40;33;01mram1[0m
+brw-rw---- 1 root disk      1,   0 Dec  3 18:20 [40;33;01mram0[0m
+brw-rw---- 1 root disk      7,   6 Dec  3 18:20 [40;33;01mloop6[0m
+brw-rw---- 1 root disk      7,   5 Dec  3 18:20 [40;33;01mloop5[0m
+brw-rw---- 1 root disk      7,   4 Dec  3 18:20 [40;33;01mloop4[0m
+brw-rw---- 1 root disk      7,   3 Dec  3 18:20 [40;33;01mloop3[0m
+brw-rw---- 1 root disk      7,   1 Dec  3 18:20 [40;33;01mloop1[0m
+brw-rw---- 1 root disk      1,   9 Dec  3 18:20 [40;33;01mram9[0m
+brw-rw---- 1 root disk      1,   8 Dec  3 18:20 [40;33;01mram8[0m
+brw-rw---- 1 root disk      1,   6 Dec  3 18:20 [40;33;01mram6[0m
+brw-rw---- 1 root disk      1,   5 Dec  3 18:20 [40;33;01mram5[0m
+brw-rw---- 1 root disk      1,   4 Dec  3 18:20 [40;33;01mram4[0m
+brw-rw---- 1 root disk      1,  15 Dec  3 18:20 [40;33;01mram15[0m
+brw-rw---- 1 root disk      1,  12 Dec  3 18:20 [40;33;01mram12[0m
+brw-rw---- 1 root disk      1,  11 Dec  3 18:20 [40;33;01mram11[0m
+brw-rw---- 1 root disk      7,   7 Dec  3 18:20 [40;33;01mloop7[0m
+crw------- 1 root root    229,   4 Dec  3 18:20 [40;33;01mhvc4[0m
+crw------- 1 root root    229,   0 Dec  3 18:20 [40;33;01mhvc0[0m
+crw------- 1 root root      5,   1 Dec  3 18:20 [40;33;01mconsole[0m
+crw--w---- 1 root tty       4,  12 Dec  3 18:20 [40;33;01mtty12[0m
+crw--w---- 1 root tty       4,   1 Dec  3 18:20 [40;33;01mtty1[0m
+crw--w---- 1 root tty       4,   0 Dec  3 18:20 [40;33;01mtty0[0m
+brw-rw---- 1 root disk      1,   7 Dec  3 18:20 [40;33;01mram7[0m
+crw------- 1 root root    229,   7 Dec  3 18:20 [40;33;01mhvc7[0m
+crw------- 1 root root    229,   6 Dec  3 18:20 [40;33;01mhvc6[0m
+crw------- 1 root root    229,   5 Dec  3 18:20 [40;33;01mhvc5[0m
+crw------- 1 root root    229,   3 Dec  3 18:20 [40;33;01mhvc3[0m
+crw--w---- 1 root tty     229,   2 Dec  3 18:20 [40;33;01mhvc2[0m
+crw-rw---- 1 root dialout   4,  66 Dec  3 18:20 [40;33;01mttyS2[0m
+crw-rw---- 1 root dialout   4,  65 Dec  3 18:20 [40;33;01mttyS1[0m
+crw-rw---- 1 root dialout   4,  64 Dec  3 18:20 [40;33;01mttyS0[0m
+crw--w---- 1 root tty       4,  23 Dec  3 18:20 [40;33;01mtty23[0m
+crw--w---- 1 root tty       4,  22 Dec  3 18:20 [40;33;01mtty22[0m
+crw--w---- 1 root tty       4,  21 Dec  3 18:20 [40;33;01mtty21[0m
+crw--w---- 1 root tty       4,  20 Dec  3 18:20 [40;33;01mtty20[0m
+crw--w---- 1 root tty       4,   2 Dec  3 18:20 [40;33;01mtty2[0m
+crw--w---- 1 root tty       4,  19 Dec  3 18:20 [40;33;01mtty19[0m
+crw--w---- 1 root tty       4,  18 Dec  3 18:20 [40;33;01mtty18[0m
+crw--w---- 1 root tty       4,  17 Dec  3 18:20 [40;33;01mtty17[0m
+crw--w---- 1 root tty       4,  16 Dec  3 18:20 [40;33;01mtty16[0m
+crw--w---- 1 root tty       4,  15 Dec  3 18:20 [40;33;01mtty15[0m
+crw--w---- 1 root tty       4,  14 Dec  3 18:20 [40;33;01mtty14[0m
+crw--w---- 1 root tty       4,  13 Dec  3 18:20 [40;33;01mtty13[0m
+crw--w---- 1 root tty       4,  11 Dec  3 18:20 [40;33;01mtty11[0m
+crw--w---- 1 root tty       4,  10 Dec  3 18:20 [40;33;01mtty10[0m
+crw-rw---- 1 root dialout   4,  71 Dec  3 18:20 [40;33;01mttyS7[0m
+crw-rw---- 1 root dialout   4,  70 Dec  3 18:20 [40;33;01mttyS6[0m
+crw-rw---- 1 root dialout   4,  68 Dec  3 18:20 [40;33;01mttyS4[0m
+crw-rw---- 1 root dialout   4,  67 Dec  3 18:20 [40;33;01mttyS3[0m
+crw--w---- 1 root tty       4,  34 Dec  3 18:20 [40;33;01mtty34[0m
+crw--w---- 1 root tty       4,  33 Dec  3 18:20 [40;33;01mtty33[0m
+crw--w---- 1 root tty       4,  32 Dec  3 18:20 [40;33;01mtty32[0m
+crw--w---- 1 root tty       4,  31 Dec  3 18:20 [40;33;01mtty31[0m
+crw--w---- 1 root tty       4,  30 Dec  3 18:20 [40;33;01mtty30[0m
+crw--w---- 1 root tty       4,   3 Dec  3 18:20 [40;33;01mtty3[0m
+crw--w---- 1 root tty       4,  29 Dec  3 18:20 [40;33;01mtty29[0m
+crw--w---- 1 root tty       4,  28 Dec  3 18:20 [40;33;01mtty28[0m
+crw--w---- 1 root tty       4,  27 Dec  3 18:20 [40;33;01mtty27[0m
+crw--w---- 1 root tty       4,  26 Dec  3 18:20 [40;33;01mtty26[0m
+crw--w---- 1 root tty       4,  25 Dec  3 18:20 [40;33;01mtty25[0m
+crw--w---- 1 root tty       4,  24 Dec  3 18:20 [40;33;01mtty24[0m
+crw-rw---- 1 root dialout   4,  69 Dec  3 18:20 [40;33;01mttyS5[0m
+crw--w---- 1 root tty       4,  51 Dec  3 18:20 [40;33;01mtty51[0m
+crw--w---- 1 root tty       4,  49 Dec  3 18:20 [40;33;01mtty49[0m
+crw--w---- 1 root tty       4,  47 Dec  3 18:20 [40;33;01mtty47[0m
+crw--w---- 1 root tty       4,  46 Dec  3 18:20 [40;33;01mtty46[0m
+crw--w---- 1 root tty       4,  45 Dec  3 18:20 [40;33;01mtty45[0m
+crw--w---- 1 root tty       4,  43 Dec  3 18:20 [40;33;01mtty43[0m
+crw--w---- 1 root tty       4,  42 Dec  3 18:20 [40;33;01mtty42[0m
+crw--w---- 1 root tty       4,   4 Dec  3 18:20 [40;33;01mtty4[0m
+crw--w---- 1 root tty       4,  39 Dec  3 18:20 [40;33;01mtty39[0m
+crw--w---- 1 root tty       4,  38 Dec  3 18:20 [40;33;01mtty38[0m
+crw--w---- 1 root tty       4,  36 Dec  3 18:20 [40;33;01mtty36[0m
+crw--w---- 1 root tty       4,  61 Dec  3 18:20 [40;33;01mtty61[0m
+crw--w---- 1 root tty       4,  60 Dec  3 18:20 [40;33;01mtty60[0m
+crw--w---- 1 root tty       4,   6 Dec  3 18:20 [40;33;01mtty6[0m
+crw--w---- 1 root tty       4,  59 Dec  3 18:20 [40;33;01mtty59[0m
+crw--w---- 1 root tty       4,  58 Dec  3 18:20 [40;33;01mtty58[0m
+crw--w---- 1 root tty       4,  57 Dec  3 18:20 [40;33;01mtty57[0m
+crw--w---- 1 root tty       4,  54 Dec  3 18:20 [40;33;01mtty54[0m
+crw--w---- 1 root tty       4,  53 Dec  3 18:20 [40;33;01mtty53[0m
+crw--w---- 1 root tty       4,   5 Dec  3 18:20 [40;33;01mtty5[0m
+crw--w---- 1 root tty       4,  44 Dec  3 18:20 [40;33;01mtty44[0m
+crw--w---- 1 root tty       4,  40 Dec  3 18:20 [40;33;01mtty40[0m
+crw--w---- 1 root tty       4,  37 Dec  3 18:20 [40;33;01mtty37[0m
+crw--w---- 1 root tty       4,  35 Dec  3 18:20 [40;33;01mtty35[0m
+crw--w---- 1 root tty       4,   9 Dec  3 18:20 [40;33;01mtty9[0m
+crw--w---- 1 root tty       4,   8 Dec  3 18:20 [40;33;01mtty8[0m
+crw--w---- 1 root tty       4,   7 Dec  3 18:20 [40;33;01mtty7[0m
+crw--w---- 1 root tty       4,  63 Dec  3 18:20 [40;33;01mtty63[0m
+crw--w---- 1 root tty       4,  62 Dec  3 18:20 [40;33;01mtty62[0m
+crw--w---- 1 root tty       4,  56 Dec  3 18:20 [40;33;01mtty56[0m
+crw--w---- 1 root tty       4,  55 Dec  3 18:20 [40;33;01mtty55[0m
+crw--w---- 1 root tty       4,  52 Dec  3 18:20 [40;33;01mtty52[0m
+crw--w---- 1 root tty       4,  50 Dec  3 18:20 [40;33;01mtty50[0m
+crw--w---- 1 root tty       4,  48 Dec  3 18:20 [40;33;01mtty48[0m
+crw--w---- 1 root tty       4,  41 Dec  3 18:20 [40;33;01mtty41[0m
+brw-rw---- 1 root disk      8,  32 Dec  3 18:20 [40;33;01msdc[0m
+drwxr-xr-x 6 root root         120 Dec  3 18:20 [01;34mdisk[0m
+brw-rw---- 1 root disk      8,  48 Dec  3 18:20 [40;33;01msdd[0m
+crw-rw---- 1 root disk     21,   1 Dec  3 18:20 [40;33;01msg1[0m
+crw-rw---- 1 root disk     21,   3 Dec  3 18:20 [40;33;01msg3[0m
+crw-rw---- 1 root disk     21,   2 Dec  3 18:20 [40;33;01msg2[0m
+brw-rw---- 1 root disk      8,  16 Dec  3 18:20 [40;33;01msdb[0m
+crw-rw---- 1 root disk     21,   0 Dec  3 18:20 [40;33;01msg0[0m
+brw-rw---- 1 root disk      8,   0 Dec  3 18:20 [40;33;01msda[0m
+drwxr-xr-x 2 root root         600 Dec  3 18:20 [01;34mblock[0m
+crw------- 1 root root    244,   1 Dec  3 18:20 [40;33;01mvport0p1[0m
+crw------- 1 root root    244,   0 Dec  3 18:20 [40;33;01mvport0p0[0m
+crw------- 1 root root    244,   2 Dec  3 18:20 [40;33;01mvport0p2[0m
+drwxr-xr-x 2 root root         100 Dec  3 18:20 [01;34mvirtio-ports[0m
+crw------- 1 root root    249,   0 Dec  3 18:20 [40;33;01mrtc0[0m
+lrwxrwxrwx 1 root root           4 Dec  3 18:20 [01;36mrtc[0m -> [40;33;01mrtc0[0m
+crw-rw-rw- 1 root root      1,   5 Dec  3 18:20 [40;33;01mzero[0m
+crw-rw-rw- 1 root root      1,   9 Dec  3 18:20 [40;33;01murandom[0m
+crw-rw-rw- 1 root root      1,   8 Dec  3 18:20 [40;33;01mrandom[0m
+crw------- 1 root root     10, 220 Dec  3 18:20 [40;33;01mmptctl[0m
+crw-r----- 1 root kmem      1,   1 Dec  3 18:20 [40;33;01mmem[0m
+crw-r--r-- 1 root root      1,  11 Dec  3 18:20 [40;33;01mkmsg[0m
+crw-rw-rw- 1 root root     10, 229 Dec  3 18:20 [40;33;01mfuse[0m
+crw-rw-rw- 1 root root      1,   7 Dec  3 18:20 [40;33;01mfull[0m
+crw-rw-rw- 1 root root     10, 125 Dec  3 18:20 [40;33;01mdxg[0m
+crw------- 1 root root     10, 123 Dec  3 18:20 [40;33;01mcpu_dma_latency[0m
+crw-r--r-- 1 root root     10, 235 Dec  3 18:20 [40;33;01mautofs[0m
+crw-rw-rw- 1 root root     10, 124 Dec  3 18:20 [40;33;01mvsock[0m
+crw------- 1 root root     10, 127 Dec  3 18:20 [40;33;01mvga_arbiter[0m
+crw------- 1 root root     10, 126 Dec  3 18:20 [40;33;01muserfaultfd[0m
+crw------- 1 root root     10, 231 Dec  3 18:20 [40;33;01msnapshot[0m
+crw-rw-rw- 1 root root      1,   3 Dec  3 18:20 [40;33;01mnull[0m
+crw------- 1 root root     10, 227 Dec  3 18:20 [40;33;01mmcelog[0m
+crw-rw---- 1 root disk     10, 237 Dec  3 18:20 [40;33;01mloop-control[0m
+crw------- 1 root root     10, 183 Dec  3 18:20 [40;33;01mhwrng[0m
+crw-rw---- 1 root tty       7,  64 Dec  3 18:20 [40;33;01mvcsu[0m
+crw-rw---- 1 root tty       7, 129 Dec  3 18:20 [40;33;01mvcsa1[0m
+crw-rw---- 1 root tty       7,   1 Dec  3 18:20 [40;33;01mvcs1[0m
+crw-rw---- 1 root tty       7,   0 Dec  3 18:20 [40;33;01mvcs[0m
+crw------- 1 root root     10, 228 Dec  3 18:20 [40;33;01mhpet[0m
+crw-rw---- 1 root tty       7,  65 Dec  3 18:20 [40;33;01mvcsu1[0m
+crw-rw---- 1 root tty       7, 128 Dec  3 18:20 [40;33;01mvcsa[0m
+lrwxrwxrwx 1 root root           4 Dec  3 18:20 [01;36mptp_hyperv[0m -> [40;33;01mptp0[0m
+crw------- 1 root root    247,   0 Dec  3 18:20 [40;33;01mptp0[0m
+crw------- 1 root root    108,   0 Dec  3 18:20 [40;33;01mppp[0m
+crw-rw---- 1 root tty       7,  70 Dec  3 18:20 [40;33;01mvcsu6[0m
+crw-rw---- 1 root tty       7, 134 Dec  3 18:20 [40;33;01mvcsa6[0m
+crw-rw---- 1 root tty       7,   6 Dec  3 18:20 [40;33;01mvcs6[0m
+crw-rw---- 1 root tty       7,  68 Dec  3 18:20 [40;33;01mvcsu4[0m
+crw-rw---- 1 root tty       7,  67 Dec  3 18:20 [40;33;01mvcsu3[0m
+crw-rw---- 1 root tty       7,  66 Dec  3 18:20 [40;33;01mvcsu2[0m
+crw-rw---- 1 root tty       7, 132 Dec  3 18:20 [40;33;01mvcsa4[0m
+crw-rw---- 1 root tty       7, 131 Dec  3 18:20 [40;33;01mvcsa3[0m
+crw-rw---- 1 root tty       7, 130 Dec  3 18:20 [40;33;01mvcsa2[0m
+crw-rw---- 1 root tty       7,   4 Dec  3 18:20 [40;33;01mvcs4[0m
+crw-rw---- 1 root tty       7,   3 Dec  3 18:20 [40;33;01mvcs3[0m
+crw-rw---- 1 root tty       7,   2 Dec  3 18:20 [40;33;01mvcs2[0m
+crw-rw---- 1 root tty       7, 133 Dec  3 18:20 [40;33;01mvcsa5[0m
+crw-rw---- 1 root tty       7,   5 Dec  3 18:20 [40;33;01mvcs5[0m
+crw-rw---- 1 root tty       7,  69 Dec  3 18:20 [40;33;01mvcsu5[0m
+crw-rw---- 1 root kvm      10, 232 Dec  3 18:20 [40;33;01mkvm[0m
+drwxr-xr-x 2 root root        2.8K Dec  3 18:20 [01;34mchar[0m
+crw------- 1 root root    229,   1 Dec  3 18:36 [40;33;01mhvc1[0m
+crw-rw-rw- 1 root tty       5,   0 Dec  3 18:36 [40;33;01mtty[0m
+crw-rw-rw- 1 root tty       5,   2 Dec  3 18:36 [40;33;01mptmx[0m
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# ls -lrht /data[K[K[K[K[Kdata/
+[?2004lls: cannot access 'data/': No such file or directory
+[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# 
+[?2004l[?2004h]0;root@manu: /root@manu:/# exit
+[?2004lexit
+
+Script done on 2025-12-03 18:36:49+00:00 [COMMAND_EXIT_CODE="2"]

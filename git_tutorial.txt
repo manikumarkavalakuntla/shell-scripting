@@ -1,0 +1,84 @@
+Script started on 2026-02-03 18:02:16+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="133" LINES="33"]
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git --version
+[?2004lgit version 2.43.0
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git s[K[K[K[K[Kls -lrht
+[?2004ltotal 256K
+-rw-r--r-- 1 root root 139K Dec  3 18:36 folder_structure.txt
+-rw-r--r-- 1 root root  46K Dec  3 19:03 user_management.txt
+-rw-r--r-- 1 root root  57K Dec  3 19:27 file_management.txt
+-rw-r--r-- 1 root root    0 Feb  3 18:02 git_tutorial.txt
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# sta[K[K[Kgit status [K
+[?2004lOn branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31m.sh[m
+	[31mfile_management.txt[m
+	[31mfolder_structure.txt[m
+	[31mgit_tutorial.txt[m
+	[31muser_management.txt[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git add file_management.txt 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git status
+[?2004lOn branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	[32mnew file:   file_management.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31m.sh[m
+	[31mfolder_structure.txt[m
+	[31mgit_tutorial.txt[m
+	[31muser_management.txt[m
+
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git rm --chached file_management.txt 
+[?2004lerror: unknown option `chached'
+usage: git rm [-f | --force] [-n] [-r] [--cached] [--ignore-unmatch]
+              [--quiet] [--pathspec-from-file=<file> [--pathspec-file-nul]]
+              [--] [<pathspec>...]
+
+    -n, --[no-]dry-run    dry run
+    -q, --[no-]quiet      do not list removed files
+    --[no-]cached         only remove from the index
+    -f, --[no-]force      override the up-to-date check
+    -r                    allow recursive removal
+    --[no-]ignore-unmatch exit with a zero status even if nothing matched
+    --[no-]sparse         allow updating entries outside of the sparse-checkout cone
+    --[no-]pathspec-from-file <file>
+                          read pathspec from file
+    --[no-]pathspec-file-nul
+                          with --pathspec-from-file, pathspec elements are separated with NUL character
+
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git staat[K[Ktus
+[?2004lOn branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	[32mnew file:   file_management.txt[m
+
+Untracked files:
+  (u
