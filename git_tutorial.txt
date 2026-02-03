@@ -2353,4 +2353,69 @@ nogroup:x:65534:[38;5;81m^M[m[4;19H[K[5;1Hsystemd-journal:x:999:[38;5;81m^
 [1;33r[31;64H[K[32;1H[46m][m[33;116H[K[33;116H1115,1[8CBot[32;1H[?25h[?25l[31;64H[46m][m
 [94m~                                                                                                                                    [m[33;119H4,64[31;64H[?25h[?25l[33;122H5[31;65H[?25h[?25l[31;42H[[21C][32;1H[K[33;119H5,1 [32;1H[?25h[?25l[1;32r[32;1H
 [1;33r[33;116H[K[33;116H1116,1[8CBot[32;1H[?25h[?25l[1;32r[32;1H
-[1;33r[33;116H[K[33;116H1117,1[8CBot[32;1H[?25h[?25lT[33;121H2[32;2H[?25h[?25li[33;121H3[32;3H[?25h[?25ls[33;121H4[32;4H[?25h[?25l[33;121H5[32;5H[?25h[?25l[33;121H4[32;4H[?25h[?25l[32;3H[K[33;121H3[32;3H[?25h[?25l[32;2H[K[33;121H2[32;2H[?25h[?25lh[33;121H3[32;3H[?25h[?25li[33;121H4[32;4H[?25h[?25ls[33;121H5[32;5H[?25h[?25l[33;121H6[32;6H[?25h[?25l[33;121H5[32;5H[?25h[?25l[32;4H[K[33;121H4[32;4H[?25h[?25l[32;3H[K[33;121H3[32;3H[?25h[?25l[32;2H[K[33;121H2[32;2H[?25h[?25lh[33;121H3[32;3H[?25h[?25li[33;121H4[32;4H[?25h[?25l[33;121H5[32;5H[?25h[?25ls[33;121H6[32;6H[?25h[?25l[32;5H[K[33;121H5[32;5H[?25h[?25l[33;121H4[32;4H[?25h[?25ls[33;121H5[32;5H[?25h[?25l[33;121H6[32;6H[?25h[?25lf[33;121H7[32;7H[?25h[?25li[33;121H8[32;8H[?25h[?25ll[33;121H9[32;9H[?25h[?25le[33;121H10[32;10H[?25h[?25l[33;122H1[32;11H[?25h[?25li[33;122H2[32;12H[?25h[?25ls[33;122H3[32;13H[?25h[?25l[33;122H4[32;14H[?25h[?25lc[33;122H5[32;15H[?25h[?25lh[33;122H6[32;16H[?
+[1;33r[33;116H[K[33;116H1117,1[8CBot[32;1H[?25h[?25lT[33;121H2[32;2H[?25h[?25li[33;121H3[32;3H[?25h[?25ls[33;121H4[32;4H[?25h[?25l[33;121H5[32;5H[?25h[?25l[33;121H4[32;4H[?25h[?25l[32;3H[K[33;121H3[32;3H[?25h[?25l[32;2H[K[33;121H2[32;2H[?25h[?25lh[33;121H3[32;3H[?25h[?25li[33;121H4[32;4H[?25h[?25ls[33;121H5[32;5H[?25h[?25l[33;121H6[32;6H[?25h[?25l[33;121H5[32;5H[?25h[?25l[32;4H[K[33;121H4[32;4H[?25h[?25l[32;3H[K[33;121H3[32;3H[?25h[?25l[32;2H[K[33;121H2[32;2H[?25h[?25lh[33;121H3[32;3H[?25h[?25li[33;121H4[32;4H[?25h[?25l[33;121H5[32;5H[?25h[?25ls[33;121H6[32;6H[?25h[?25l[32;5H[K[33;121H5[32;5H[?25h[?25l[33;121H4[32;4H[?25h[?25ls[33;121H5[32;5H[?25h[?25l[33;121H6[32;6H[?25h[?25lf[33;121H7[32;7H[?25h[?25li[33;121H8[32;8H[?25h[?25ll[33;121H9[32;9H[?25h[?25le[33;121H10[32;10H[?25h[?25l[33;122H1[32;11H[?25h[?25li[33;122H2[32;12H[?25h[?25ls[33;122H3[32;13H[?25h[?25l[33;122H4[32;14H[?25h[?25lc[33;122H5[32;15H[?25h[?25lh[33;122H6[32;16H[?25h[?25la[33;122H7[32;17H[?25h[?25ln[33;122H8[32;18H[?25h[?25lg[33;122H9[32;19H[?25h[?25le[33;121H20[32;20H[?25h[?25ls[33;122H1[32;21H[?25h[?25l[33;122H2[32;22H[?25h[?25l[33;122H1[32;21H[?25h[?25l[32;20H[K[33;122H0[32;20H[?25h[?25ld[33;122H1[32;21H[?25h[?25l[33;122H2[32;22H[?25h[?25lf[33;122H3[32;23H[?25h[?25lo[33;122H4[32;24H[?25h[?25lr[33;122H5[32;25H[?25h[?25l[33;122H6[32;26H[?25h[?25lc[33;122H7[32;27H[?25h[?25lh[33;122H8[32;28H[?25h[?25le[33;122H9[32;29H[?25h[?25lc[33;121H30[32;30H[?25h[?25lk[33;122H1[32;31H[?25h[?25li[33;122H2[32;32H[?25h[?25ln[33;122H3[32;33H[?25h[?25lg[33;122H4[32;34H[?25h[?25l[33;122H5[32;35H[?25h[?25lt[33;122H6[32;36H[?25h[?25lh[33;122H7[32;37H[?25h[?25le[33;122H8[32;38H[?25h[?25l[33;122H9[32;39H[?25h[?25lg[33;121H40[32;40H[?25h[?25li[33;122H1[32;41H[?25h[?25lt[33;122H2[32;42H[?25h[?25l[33;122H3[32;43H[?25h[?25lw[33;122H4[32;44H[?25h[?25lo[33;122H5[32;45H[?25h[?25lr[33;122H6[32;46H[?25h[?25lk[33;122H7[32;47H[?25h[?25li[33;122H8[32;48H[?25h[?25ln[33;122H9[32;49H[?25h[?25lg[33;121H50[32;50H[?25h[33;1H[K[32;49H[?25l[33;106H^[[32;49H[33;106H  [32;50H[33;116H1117,49[7CBot[32;49H[?25h[?25l[33;106H:[32;49H[33;106H[K[33;1H:[?25hWq[?25l[97m[41mE492: Not an editor command: Wq[32;49H[m[33;116H1117,49[7CBot[32;49H[?25h[?25l[33;106H:[32;49H[33;1H[K[33;1H:[?25hwq![?25l[?2004l[>4;m"user_management.txt" 1117L, 46198B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# tou[Kuch demo.txt
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# ls -lrht
+[?2004ltotal 440K
+-rw-r--r-- 1 root root 139K Dec  3 18:36 folder_structure.txt
+-rw-r--r-- 1 root root  57K Dec  3 19:27 file_management.txt
+-rw-r--r-- 1 root root 188K Feb  3 18:08 git_tutorial.txt
+-rw-r--r-- 1 root root  46K Feb  3 18:09 user_management.txt
+-rw-r--r-- 1 root root    0 Feb  3 18:09 demo.txt
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# gi [Kt staatus
+[?2004lgit: 'staatus' is not a git command. See 'git --help'.
+
+The most similar command is
+	status
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   git_tutorial.txt[m
+	[31mmodified:   user_management.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mdemo.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git add.[K .
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mnew file:   demo.txt[m
+	[32mmodified:   git_tutorial.txt[m
+	[32mmodified:   user_management.txt[m
+
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git commit -m "The user_management.txt fie[Kle is modified and demo.txt file is created newly"
+[?2004l[master 64f120c] The user_management.txt file is modified and demo.txt file is created newly
+ 3 files changed, 2277 insertions(+), 3 deletions(-)
+ create mode 100644 demo.txt
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# git staatu[K[K[Ktus
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   git_tutorial.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# 
+[?2004l[?2004h]0;root@manu: /home/devops/Linuxroot@manu:/home/devops/Linux# exit
+[?2004lexit
+
+Script done on 2026-02-03 18:10:59+00:00 [COMMAND_EXIT_CODE="0"]
