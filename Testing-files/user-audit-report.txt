@@ -1,0 +1,6 @@
+USERNAME UID
+ubuntu 1000
+kavalakuntla 1001
+manikumar 1002
+manu 1004
+devops 1005

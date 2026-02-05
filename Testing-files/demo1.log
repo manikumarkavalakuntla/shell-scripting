@@ -1,0 +1,13 @@
+2026-01-15 10:00:01 INFO  Application started
+2026-01-15 10:00:05 INFO  Loading configuration
+2026-01-15 10:00:10 ERROR Database connection failed
+2026-01-15 10:00:12 WARN  Retrying database connection
+2026-01-15 10:00:15 ERROR Database connection failed
+2026-01-15 10:00:20 INFO  User login successful
+2026-01-15 10:00:25 ERROR Unable to read config file
+2026-01-15 10:00:30 INFO  Scheduled job started
+2026-01-15 10:00:35 ERROR Timeout while calling API
+2026-01-15 10:00:40 WARN  High memory usage
+2026-01-15 10:00:45 ERROR Disk space low
+2026-01-15 10:00:50 INFO  Application running
+
